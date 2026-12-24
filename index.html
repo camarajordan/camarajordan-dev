@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jordan Câmara — camarajordan.dev</title>
+  <meta name="description" content="Portfólio de Jordan Câmara — Engenharia de Dados, BI &amp; Dashboards, Cloud &amp; AWS e Machine Learning.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('color-scheme');
+      document.documentElement.dataset.theme = savedScheme === 'dark'
+        ? 'dark'
+        : savedScheme === 'light'
+          ? 'paper'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'paper';
+    } catch (error) {
+      document.documentElement.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'paper';
+    }
+  </script>
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/base.css">
+  <link rel="stylesheet" href="./styles/components.css">
+</head>
+<body id="topo">
+  <a href="#projetos" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+
+  <!-- ========================================================================
+       1. BARRA SUPERIOR (4 LINKS + ALTERNADOR DE PAPEL)
+       ======================================================================== -->
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#topo" class="brand-link">Jordan Câmara</a>
+      <nav class="topbar-nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#faculdade">Faculdade</a>
+        <a href="#sobre">Sobre</a>
+        <button type="button" id="openResumeNav">Currículo</button>
+        <button type="button" id="themeToggleTop">( escuro )</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         2. HERO — PAPEL DE ALGODÃO COM NOME PRENSADO EM BAIXO-RELEVO SECO
+         ====================================================================== -->
+    <section class="hero-paper" id="heroPaper" aria-label="Apresentação">
+      <h1 class="visually-hidden">Jordan Câmara — Engenharia de Dados, BI &amp; Dashboards, Cloud AWS e Machine Learning</h1>
+      <canvas id="heroDebossCanvas" class="hero-deboss-canvas" role="img" aria-label="Jordan Câmara e quatro especialidades prensados em baixo-relevo seco no papel"></canvas>
+
+      <div class="hero-foreground">
+        <p class="hero-statement">
+          Pipelines em nuvem, modelagem analítica e sistemas de dados desenhados para clareza e escala.
+        </p>
+
+        <nav class="hero-nav" aria-label="Navegação principal">
+          <a href="#projetos">Projetos</a>
+          <a href="#faculdade">Faculdade</a>
+          <a href="#sobre">Sobre</a>
+          <button type="button" id="openResumeHero">Currículo</button>
+          <button type="button" id="themeToggle">( escuro )</button>
+        </nav>
+
+        <div class="hero-cue">
+          <a href="#projetos">( projetos ↓ )</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. [Projetos Selecionados]   001 / 005
+         ====================================================================== -->
+    <section id="projetos" class="section-pad projects-section" aria-labelledby="h-selecionados">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="h-selecionados" class="section-tag">[Projetos Selecionados]   001 / 005</h2>
+          <p class="section-lead">
+            Arquiteturas de dados, modelagem dimensional e pipelines analíticos documentados do dado bruto ao consumo.
+          </p>
+        </div>
+
+        <div class="editorial-spreads">
+
+          <!-- 001 — LARGURA TOTAL: DATA LAKE MEDALHÃO INTERATIVO -->
+          <article class="spread-full">
+            <div class="plate">
+              <svg class="plate-svg" viewBox="0 0 880 174" role="img" aria-label="Diagrama técnico interativo da Arquitetura Medalhão: Fontes INMET/BigQuery, Bronze, Silver, Gold e Consumo BI/ML">
+                <defs>
+                  <filter id="svgDeboss" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+                    <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="blur" />
+                    <feOffset in="blur" dx="1.25" dy="1.25" result="dark-offset" />
+                    <feComposite in="dark-offset" in2="SourceAlpha" operator="in" result="dark-inner" />
+                    <feFlood flood-color="#000000" flood-opacity="0.22" result="dark-color" />
+                    <feComposite in="dark-color" in2="dark-inner" operator="in" result="dark-bevel" />
+                    <feOffset in="blur" dx="-1.25" dy="-1.25" result="light-offset" />
+                    <feComposite in="light-offset" in2="SourceAlpha" operator="in" result="light-inner" />
+                    <feFlood flood-color="#ffffff" flood-opacity="0.42" result="light-color" />
+                    <feComposite in="light-color" in2="light-inner" operator="in" result="light-bevel" />
+                    <feMerge>
+                      <feMergeNode in="SourceGraphic" />
+                      <feMergeNode in="dark-bevel" />
+                      <feMergeNode in="light-bevel" />
+                    </feMerge>
+                  </filter>
+                  <pattern id="crayonBoxPattern" patternUnits="objectBoundingBox" patternContentUnits="objectBoundingBox" width="1" height="1"><image id="crayonBoxImg" x="0" y="0" width="1" height="1" preserveAspectRatio="none" /></pattern>
+                  <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 0 1 L 7 4 L 0 7 z" fill="currentColor" />
+                  </marker>
+                </defs>
+
+                <!-- Linhas de fluxo -->
+                <line x1="158" y1="84" x2="188" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
+                <line x1="330" y1="84" x2="360" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
+                <line x1="502" y1="84" x2="532" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
+                <line x1="674" y1="84" x2="704" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
+
+                <!-- 01. FONTES -->
+                <g class="m-stage" data-stage="fontes" tabindex="0" role="button" aria-label="Inspecionar Fontes INMET e BigQuery">
+                  <rect class="m-box" x="14" y="34" width="144" height="100" />
+                  <text class="m-sub" x="24" y="54" font-size="9.5">01</text>
+                  <text class="m-title" x="24" y="76" font-size="12.5" font-weight="600">Fontes</text>
+                  <text class="m-sub" x="24" y="96" font-size="10">INMET / BigQuery</text>
+                  <text class="m-sub" x="24" y="112" font-size="10">CSV e APIs</text>
+                </g>
+
+                <!-- 02. BRONZE -->
+                <g class="m-stage" data-stage="bronze" tabindex="0" role="button" aria-label="Inspecionar Camada Bronze Raw">
+                  <rect class="m-box" x="188" y="34" width="142" height="100" />
+                  <text class="m-sub" x="198" y="54" font-size="9.5">02</text>
+                  <text class="m-title" x="198" y="76" font-size="12.5" font-weight="600">Bronze (Raw)</text>
+                  <text class="m-sub" x="198" y="96" font-size="10">Amazon S3</text>
+                  <text class="m-sub" x="198" y="112" font-size="10">Dados imutáveis</text>
+                </g>
+
+                <!-- 03. SILVER -->
+                <g class="m-stage is-active" data-stage="silver" tabindex="0" role="button" aria-label="Inspecionar Camada Silver Curated">
+                  <rect class="m-box" x="360" y="34" width="142" height="100" />
+                  <text class="m-sub" x="370" y="54" font-size="9.5">03</text>
+                  <text class="m-title" x="370" y="76" font-size="12.5" font-weight="600">Silver (Curated)</text>
+                  <text class="m-sub" x="370" y="96" font-size="10">AWS Glue / Parquet</text>
+                  <text class="m-sub" x="370" y="112" font-size="10">Limpeza e schema</text>
+                </g>
+
+                <!-- 04. GOLD -->
+                <g class="m-stage" data-stage="gold" tabindex="0" role="button" aria-label="Inspecionar Camada Gold Analytics">
+                  <rect class="m-box" x="532" y="34" width="142" height="100" />
+                  <text class="m-sub" x="542" y="54" font-size="9.5">04</text>
+                  <text class="m-title" x="542" y="76" font-size="12.5" font-weight="600">Gold (Analytics)</text>
+                  <text class="m-sub" x="542" y="96" font-size="10">Amazon Athena</text>
+                  <text class="m-sub" x="542" y="112" font-size="10">Agregações SQL</text>
+                </g>
+
+                <!-- 05. CONSUMO -->
+                <g class="m-stage" data-stage="consumo" tabindex="0" role="button" aria-label="Inspecionar Consumo BI e ML">
+                  <rect class="m-box" x="704" y="34" width="162" height="100" />
+                  <text class="m-sub" x="714" y="54" font-size="9.5">05</text>
+                  <text class="m-title" x="714" y="76" font-size="12.5" font-weight="600">Consumo BI/ML</text>
+                  <text class="m-sub" x="714" y="96" font-size="10">Dashboards e KPIs</text>
+                  <text class="m-sub" x="714" y="112" font-size="10">Features preditivas</text>
+                </g>
+
+                <text x="14" y="160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.55">
+                  Fig. 01 — Arquitetura Medalhão em AWS. Clique em qualquer estágio para inspecionar a especificação técnica.
+                </text>
+              </svg>
+
+              <div class="medallion-controls" role="tablist" aria-label="Estágios do Data Lake">
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="fontes">01 Fontes</button>
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="bronze">02 Bronze (Raw)</button>
+                <button type="button" role="tab" aria-selected="true" tabindex="0" class="m-link is-active" data-stage="silver">03 Silver (Curated)</button>
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="gold">04 Gold (Analytics)</button>
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="consumo">05 Consumo BI/ML</button>
+              </div>
+
+              <div id="medallionReadout" class="medallion-readout" aria-live="polite"></div>
+            </div>
+
+            <div class="work-caption">
+              <div class="work-caption-row">
+                <button type="button" class="work-title" data-open-case="energia-datalake">001 — Energia &amp; Clima — Data Lake Medalhão (AWS) + Estudo de Caso</button>
+                <span class="work-area">2026/1 · Cloud &amp; AWS</span>
+              </div>
+              <div class="work-meta">
+                <span>Python, AWS S3, AWS Glue, Amazon Athena, Apache Parquet</span>
+                <button type="button" data-open-case="energia-datalake">abrir estudo de caso →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 002 & 003 — PROPORÇÃO ASSIMÉTRICA ~58% / 42% -->
+          <div class="spread-58-42">
+            <!-- 002: MACHINE LEARNING -->
+            <article>
+              <div class="plate plate-trigger" data-open-case="energia-ml" role="button" tabindex="0" aria-label="Abrir estudo de caso Energia e Clima Modelagem Preditiva">
+                <svg class="plate-svg" viewBox="0 0 540 245" role="img" aria-label="Gráfico de série temporal estilo Tufte: Real versus Previsto">
+                  <!-- Eixos finos -->
+                  <line x1="44" y1="26" x2="44" y2="194" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+                  <line x1="44" y1="194" x2="462" y2="194" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+
+                  <!-- Linha vertical de corte treino / validação -->
+                  <line x1="286" y1="26" x2="286" y2="194" stroke="currentColor" stroke-width="0.85" stroke-dasharray="3 3" opacity="0.55" />
+                  <text x="165" y="20" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.55">Treino</text>
+                  <text x="374" y="20" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.85">Validação temporal</text>
+
+                  <!-- Ticks Y -->
+                  <text x="36" y="42" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">100</text>
+                  <text x="36" y="94" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">75</text>
+                  <text x="36" y="146" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">50</text>
+                  <text x="36" y="196" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">25</text>
+
+                  <!-- Ticks X -->
+                  <text x="52" y="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">t-12</text>
+                  <text x="168" y="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">t-8</text>
+                  <text x="280" y="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">t-4</text>
+                  <text x="392" y="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">t-1</text>
+                  <text x="452" y="210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.55">t0</text>
+
+                  <!-- Real (linha contínua) -->
+                  <polyline fill="none" stroke="currentColor" stroke-width="1.6"
+                    points="52,158 88,140 124,148 160,114 196,122 232,96 268,104 286,92 322,74 358,84 394,56 430,66 460,46" />
+
+                  <!-- Previsto (linha tracejada) -->
+                  <polyline fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.65"
+                    points="286,92 322,80 358,78 394,63 430,71 460,54" />
+
+                  <!-- Legenda seca -->
+                  <text x="468" y="48" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="currentColor">Real</text>
+                  <text x="468" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="currentColor" opacity="0.65">Previsto</text>
+
+                  <text x="44" y="234" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.55">
+                    Fig. 02 — Série temporal energética alimentada pela camada Gold.
+                  </text>
+                </svg>
+              </div>
+
+              <div class="work-caption">
+                <div class="work-caption-row">
+                  <button type="button" class="work-title" data-open-case="energia-ml">002 — Energia &amp; Clima — Modelagem Preditiva (ML) + Estudo de Caso</button>
+                  <span class="work-area">2026/2 · Machine Learning</span>
+                </div>
+                <div class="work-meta">
+                  <span>Python, Séries Temporais, Validação Temporal</span>
+                  <button type="button" data-open-case="energia-ml">abrir estudo de caso →</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 003: BUSINESS INTELLIGENCE (STAR SCHEMA) -->
+            <article class="offset-down">
+              <div class="plate plate-trigger" data-open-case="eixo3-bi" role="button" tabindex="0" aria-label="Abrir estudo de caso Operações Data Warehouse e Business Intelligence">
+                <svg class="plate-svg" viewBox="0 0 380 245" role="img" aria-label="Diagrama Star Schema: FATO_OPERACOES conectada 1:N a DIM_TEMPO, DIM_CLIENTE, DIM_PRODUTO e DIM_LOCAL">
+                  <!-- Conexões 1:N -->
+                  <path d="M 102 54 L 118 54 L 118 96 L 132 96" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+                  <path d="M 102 178 L 118 178 L 118 136 L 132 136" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+                  <path d="M 278 54 L 262 54 L 262 96 L 248 96" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+                  <path d="M 278 178 L 262 178 L 262 136 L 248 136" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+
+                  <!-- Cardinalidades -->
+                  <text x="106" y="49" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">1</text>
+                  <text x="122" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">N</text>
+                  <text x="106" y="173" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">1</text>
+                  <text x="122" y="132" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">N</text>
+                  <text x="268" y="49" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">1</text>
+                  <text x="252" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">N</text>
+                  <text x="268" y="173" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">1</text>
+                  <text x="252" y="132" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.55">N</text>
+
+                  <!-- FATO_OPERACOES -->
+                  <rect x="132" y="64" width="116" height="106" fill="none" stroke="currentColor" stroke-width="1.2" />
+                  <line x1="132" y1="86" x2="248" y2="86" stroke="currentColor" stroke-width="0.9" />
+                  <text x="190" y="79" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="currentColor">FATO_OPERACOES</text>
+                  <text x="140" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor">PK id_operacao</text>
+                  <text x="140" y="116" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">FK sk_tempo</text>
+                  <text x="140" y="130" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">FK sk_cliente</text>
+                  <text x="140" y="144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">FK sk_produto</text>
+                  <text x="140" y="158" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">FK sk_local</text>
+
+                  <!-- DIM_TEMPO -->
+                  <rect x="8" y="24" width="94" height="58" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
+                  <line x1="8" y1="42" x2="102" y2="42" stroke="currentColor" stroke-width="0.7" opacity="0.5" />
+                  <text x="55" y="36" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="currentColor">DIM_TEMPO</text>
+                  <text x="14" y="56" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.75">PK sk_tempo</text>
+                  <text x="14" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.6">ano, mes, dia</text>
+
+                  <!-- DIM_LOCAL -->
+                  <rect x="8" y="150" width="94" height="58" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
+                  <line x1="8" y1="168" x2="102" y2="168" stroke="currentColor" stroke-width="0.7" opacity="0.5" />
+                  <text x="55" y="162" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="currentColor">DIM_LOCAL</text>
+                  <text x="14" y="182" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.75">PK sk_local</text>
+                  <text x="14" y="196" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.6">regiao, uf</text>
+
+                  <!-- DIM_CLIENTE -->
+                  <rect x="278" y="24" width="94" height="58" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
+                  <line x1="278" y1="42" x2="372" y2="42" stroke="currentColor" stroke-width="0.7" opacity="0.5" />
+                  <text x="325" y="36" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="currentColor">DIM_CLIENTE</text>
+                  <text x="284" y="56" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.75">PK sk_cliente</text>
+                  <text x="284" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.6">segmento, perfil</text>
+
+                  <!-- DIM_PRODUTO -->
+                  <rect x="278" y="150" width="94" height="58" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
+                  <line x1="278" y1="168" x2="372" y2="168" stroke="currentColor" stroke-width="0.7" opacity="0.5" />
+                  <text x="325" y="162" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="currentColor">DIM_PRODUTO</text>
+                  <text x="284" y="182" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.75">PK sk_produto</text>
+                  <text x="284" y="196" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="currentColor" opacity="0.6">categoria, sku</text>
+
+                  <text x="8" y="234" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.55">
+                    Fig. 03 — Modelo dimensional em esquema estrela (1:N).
+                  </text>
+                </svg>
+              </div>
+
+              <div class="work-caption">
+                <div class="work-caption-row">
+                  <button type="button" class="work-title" data-open-case="eixo3-bi">003 — Operações — Data Warehouse &amp; Business Intelligence + Estudo de Caso</button>
+                  <span class="work-area">2025/1–2025/2 · BI &amp; Dashboards</span>
+                </div>
+                <div class="work-meta">
+                  <span>Data Warehouse, Modelagem Dimensional, ETL</span>
+                  <button type="button" data-open-case="eixo3-bi">abrir estudo de caso →</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 004 & 005 — PROPORÇÃO ASSIMÉTRICA ~42% / 58% -->
+          <div class="spread-42-58">
+            <!-- 004: OLIST -->
+            <article>
+              <div class="plate plate-trigger" data-open-case="olist" role="button" tabindex="0" aria-label="Abrir detalhes E-commerce Olist Pipeline de Tratamento de Dados">
+                <svg class="plate-svg" viewBox="0 0 380 218" role="img" aria-label="Fluxo de limpeza, deduplicação, padronização de chaves e validação de pedidos e entregas Olist">
+                  <rect x="20" y="16" width="144" height="32" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="92" y="36" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="currentColor">CSV Bruto (Olist)</text>
+
+                  <line x1="92" y1="48" x2="92" y2="64" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
+
+                  <rect x="20" y="66" width="144" height="32" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="92" y="86" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="currentColor">Deduplicação &amp; Chaves</text>
+
+                  <line x1="92" y1="98" x2="92" y2="114" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
+
+                  <rect x="20" y="116" width="144" height="32" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="92" y="136" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="currentColor">Validação de Entregas</text>
+
+                  <line x1="164" y1="132" x2="196" y2="132" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
+
+                  <rect x="200" y="66" width="160" height="82" fill="none" stroke="currentColor" stroke-width="1.2" />
+                  <line x1="200" y1="88" x2="360" y2="88" stroke="currentColor" stroke-width="0.8" />
+                  <text x="280" y="81" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="currentColor">Base Analítica</text>
+                  <text x="212" y="106" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.75">pedidos &amp; itens</text>
+                  <text x="212" y="122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.75">prazo real vs. estimado</text>
+                  <text x="212" y="138" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.75">integridade referencial</text>
+
+                  <text x="20" y="200" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.55">
+                    Fig. 04 — Pipeline de saneamento e validação Olist.
+                  </text>
+                </svg>
+              </div>
+
+              <div class="work-caption">
+                <div class="work-caption-row">
+                  <button type="button" class="work-title" data-open-case="olist">004 — E-commerce Olist — Pipeline de Tratamento de Dados</button>
+                  <span class="work-area">Dados &amp; SQL</span>
+                </div>
+                <div class="work-meta">
+                  <span>Python, SQL, Limpeza e Validação</span>
+                  <button type="button" data-open-case="olist">ver detalhes →</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 005: EIXO 2 BD RELACIONAL -->
+            <article class="offset-down">
+              <div class="plate plate-trigger" data-open-case="eixo2-bd" role="button" tabindex="0" aria-label="Abrir detalhes Sistema Relacional Modelagem e SQL Eixo 2">
+                <svg class="plate-svg" viewBox="0 0 500 218" role="img" aria-label="Diagrama Entidade-Relacionamento normalizado em 3FN com cardinalidades">
+                  <!-- CLIENTE -->
+                  <rect x="20" y="26" width="128" height="94" fill="none" stroke="currentColor" stroke-width="1" />
+                  <line x1="20" y1="48" x2="148" y2="48" stroke="currentColor" stroke-width="0.8" />
+                  <text x="84" y="41" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="currentColor">CLIENTE</text>
+                  <text x="30" y="66" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor">PK id_cliente</text>
+                  <text x="30" y="82" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.72">nome</text>
+                  <text x="30" y="98" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.72">documento</text>
+
+                  <line x1="148" y1="73" x2="188" y2="73" stroke="currentColor" stroke-width="0.9" />
+                  <text x="154" y="67" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.6">1</text>
+                  <text x="176" y="67" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.6">N</text>
+
+                  <!-- PEDIDO -->
+                  <rect x="188" y="26" width="132" height="94" fill="none" stroke="currentColor" stroke-width="1.2" />
+                  <line x1="188" y1="48" x2="320" y2="48" stroke="currentColor" stroke-width="0.8" />
+                  <text x="254" y="41" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="currentColor">PEDIDO</text>
+                  <text x="198" y="66" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor">PK id_pedido</text>
+                  <text x="198" y="82" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor">FK id_cliente</text>
+                  <text x="198" y="98" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.72">data_emissao</text>
+
+                  <line x1="320" y1="73" x2="360" y2="73" stroke="currentColor" stroke-width="0.9" />
+                  <text x="326" y="67" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.6">1</text>
+                  <text x="348" y="67" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.6">N</text>
+
+                  <!-- ITEM_PEDIDO -->
+                  <rect x="360" y="26" width="120" height="94" fill="none" stroke="currentColor" stroke-width="1" />
+                  <line x1="360" y1="48" x2="480" y2="48" stroke="currentColor" stroke-width="0.8" />
+                  <text x="420" y="41" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="currentColor">ITEM_PEDIDO</text>
+                  <text x="370" y="66" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor">PK id_item</text>
+                  <text x="370" y="82" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor">FK id_pedido</text>
+                  <text x="370" y="98" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.72">quantidade, valor</text>
+
+                  <line x1="20" y1="146" x2="480" y2="146" stroke="currentColor" stroke-width="0.6" opacity="0.3" />
+                  <text x="20" y="168" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.72">
+                    Normalização 3FN · Integridade PK, FK e CHECK · Scripts DDL/DML documentados em LaTeX
+                  </text>
+                  <text x="20" y="200" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.55">
+                    Fig. 05 — Esquema Entidade-Relacionamento normalizado (Eixo 2).
+                  </text>
+                </svg>
+              </div>
+
+              <div class="work-caption">
+                <div class="work-caption-row">
+                  <button type="button" class="work-title" data-open-case="eixo2-bd">005 — Sistema Relacional — Modelagem e SQL (Eixo 2)</button>
+                  <span class="work-area">2024/2 · Dados &amp; SQL</span>
+                </div>
+                <div class="work-meta">
+                  <span>SQL, Modelagem Relacional, 3FN, LaTeX</span>
+                  <button type="button" data-open-case="eixo2-bd">ver detalhes →</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. CATÁLOGO COMPLETO (12 PROJETOS)
+         ====================================================================== -->
+    <section id="catalogo" class="section-pad light-section" aria-labelledby="h-catalogo">
+      <div class="wrap">
+        <div class="section-header" style="margin-bottom: 40px;">
+          <h2 id="h-catalogo" class="section-tag">[Catálogo Completo]   12 projetos</h2>
+          <p class="section-lead">
+            Índice completo por área e tecnologia. Clique em qualquer linha para expandir os detalhes inline.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div id="filterStrip" class="filter-strip" role="group" aria-label="Filtrar projetos por área"></div>
+
+          <div class="search-and-archive">
+            <input
+              type="search"
+              id="searchInput"
+              class="search-line"
+              placeholder="Buscar projeto ou tecnologia..."
+              aria-label="Buscar projeto ou tecnologia"
+            >
+            <label class="archive-check">
+              <input type="checkbox" id="archiveCheckbox">
+              <span>Exibir projetos em preparação / arquivo web (6)</span>
+            </label>
+          </div>
+        </div>
+
+        <table class="catalog-table">
+          <caption class="visually-hidden">Catálogo completo de projetos</caption>
+          <thead>
+            <tr>
+              <th class="col-year" scope="col">Ano</th>
+              <th scope="col">Projeto</th>
+              <th class="col-area" scope="col">Área</th>
+              <th class="col-action" scope="col">Ação</th>
+            </tr>
+          </thead>
+          <tbody id="catalogBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. FACULDADE — PUC MINAS (BANCO DE DADOS, 2024–2026)
+         ====================================================================== -->
+    <section id="faculdade" class="section-pad light-section" aria-labelledby="h-faculdade">
+      <div class="wrap">
+        <div class="section-header" style="margin-bottom: 40px;">
+          <h2 id="h-faculdade" class="section-tag">[Faculdade]   PUC Minas</h2>
+          <p class="section-lead">
+            Tecnologia em Banco de Dados (2024–2026) — 56 disciplinas estruturadas em 5 eixos práticos conectados a entregas reais.
+          </p>
+        </div>
+
+        <table class="eixo-table">
+          <caption class="visually-hidden">Eixos da graduação na PUC Minas</caption>
+          <tbody>
+            <tr>
+              <td class="eixo-col-id">Eixo 1 · 2024/1</td>
+              <td class="eixo-col-title">Tratamento e Visualização de Dados</td>
+              <td class="eixo-col-desc">Ingestão, saneamento de bases tabulares e visualização exploratória.</td>
+              <td class="eixo-col-link"><button type="button" data-open-case="eixo1-dados">ver projeto →</button></td>
+            </tr>
+            <tr>
+              <td class="eixo-col-id">Eixo 2 · 2024/2</td>
+              <td class="eixo-col-title">Sistema de Banco de Dados Relacional</td>
+              <td class="eixo-col-desc">Modelagem conceitual, lógica e física (3FN), scripts SQL e documentação em LaTeX.</td>
+              <td class="eixo-col-link"><button type="button" data-open-case="eixo2-bd">ver projeto →</button></td>
+            </tr>
+            <tr>
+              <td class="eixo-col-id">Eixo 3 · 2025/1–2</td>
+              <td class="eixo-col-title">Business Intelligence &amp; Data Warehouse</td>
+              <td class="eixo-col-desc">Modelagem dimensional em esquema estrela, integração ETL e indicadores gerenciais.</td>
+              <td class="eixo-col-link"><button type="button" data-open-case="eixo3-bi">ver estudo de caso →</button></td>
+            </tr>
+            <tr>
+              <td class="eixo-col-id">Eixo 4 · 2026/1</td>
+              <td class="eixo-col-title">Cloud &amp; Data Lake Medalhão (AWS)</td>
+              <td class="eixo-col-desc">Pipeline em nuvem na AWS com camadas Bronze, Silver (Parquet) e Gold (Athena).</td>
+              <td class="eixo-col-link"><button type="button" data-open-case="energia-datalake">ver estudo de caso →</button></td>
+            </tr>
+            <tr>
+              <td class="eixo-col-id">Eixo 5 · 2026/2</td>
+              <td class="eixo-col-title">Machine Learning &amp; Séries Temporais</td>
+              <td class="eixo-col-desc">Modelagem preditiva sobre dados de energia e clima consumidos da camada Gold.</td>
+              <td class="eixo-col-link"><button type="button" data-open-case="energia-ml">ver estudo de caso →</button></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="puc-quals">
+          <span>Qualificações intermediárias:</span>
+          <span>Administração de Banco de Dados</span>
+          <span>BI &amp; Big Data Analytics</span>
+          <span>Engenharia de Dados</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. SOBRE & CONTATO
+         ====================================================================== -->
+    <section id="sobre" class="section-pad light-section" aria-labelledby="h-sobre">
+      <div class="wrap">
+        <div class="section-header" style="margin-bottom: 40px;">
+          <h2 id="h-sobre" class="section-tag">[Sobre &amp; Contato]</h2>
+          <p class="section-lead">
+            Mariana / Ouro Preto, MG — Engenharia de Dados, BI &amp; Cloud.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <p class="about-text">
+              Sou Jordan Câmara, estudante de Tecnologia em Banco de Dados pela PUC Minas (2024–2026), com foco em Engenharia de Dados, SQL, Python, Business Intelligence e arquiteturas analíticas em nuvem (AWS).
+            </p>
+            <p class="about-text">
+              Meu trabalho prioriza clareza estrutural: transformar dados brutos e heterogêneos em pipelines auditáveis, modelos relacionais/dimensionais bem definidos e bases confiáveis para dashboards e modelos preditivos — sem complexidade gratuita.
+            </p>
+            <div style="margin-top: 20px; font-size: 13px;">
+              <button type="button" id="openResumeAbout">( ver currículo )</button>
+            </div>
+          </div>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/camarajordan" target="_blank" rel="noopener noreferrer">@camarajordan</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/camarajordan" target="_blank" rel="noopener noreferrer">linkedin.com/in/camarajordan</a>
+            </li>
+            <li>
+              <span class="contact-label">Domínio</span>
+              <a href="https://camarajordan.dev" target="_blank" rel="noopener noreferrer">camarajordan.dev</a>
+            </li>
+            <li>
+              <span class="contact-label">E-mail</span>
+              <a href="mailto:contato@camarajordan.dev">contato@camarajordan.dev</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       7. RODAPÉ COLOFÃO
+       ======================================================================== -->
+  <footer class="site-footer">
+    <canvas id="footerDebossCanvas" class="footer-deboss-canvas" role="img" aria-label="Jordan Câmara prensado em baixo-relevo seco no papel carvão"></canvas>
+    <div class="wrap footer-inner">
+      <span>© 2026 Jordan Câmara · HTML, CSS e JavaScript puro</span>
+      <nav class="footer-links" aria-label="Links de contato">
+        <a href="https://github.com/camarajordan" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/camarajordan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://camarajordan.dev" target="_blank" rel="noopener noreferrer">camarajordan.dev</a>
+        <a href="mailto:contato@camarajordan.dev">E-mail</a>
+        <a href="#topo">( voltar ao topo ↑ )</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       8. FOLHA EDITORIAL: ESTUDO DE CASO
+       ======================================================================== -->
+  <dialog id="caseSheet" class="editorial-sheet" closedby="any" aria-labelledby="caseTitle">
+    <div class="sheet-inner">
+      <div class="sheet-topbar">
+        <span id="caseRef">Estudo de Caso</span>
+        <button type="button" id="closeCaseBtn">( fechar )</button>
+      </div>
+      <div id="caseContent"></div>
+    </div>
+  </dialog>
+
+  <!-- ========================================================================
+       9. FOLHA EDITORIAL: CURRÍCULO IMPRIMÍVEL
+       ======================================================================== -->
+  <dialog id="resumeSheet" class="editorial-sheet" closedby="any" aria-labelledby="resumeTitle">
+    <div class="sheet-inner">
+      <div class="sheet-topbar no-print">
+        <span>Currículo — camarajordan.dev</span>
+        <div class="sheet-topbar-actions">
+          <button type="button" id="printResumeBtn">( imprimir / PDF )</button>
+          <button type="button" id="closeResumeBtn">( fechar )</button>
+        </div>
+      </div>
+
+      <h2 id="resumeTitle" class="sheet-title">Jordan Câmara</h2>
+      <div class="sheet-meta">
+        Engenharia de Dados, BI &amp; Cloud · Mariana / Ouro Preto, MG · github.com/camarajordan · camarajordan.dev
+      </div>
+
+      <div class="sheet-block">
+        <h3 class="sheet-label">Resumo</h3>
+        <p>
+          Graduando em Tecnologia em Banco de Dados pela PUC Minas (2024–2026), com foco em construção de pipelines analíticos em nuvem (AWS), modelagem relacional e dimensional (Data Warehouse / Star Schema), tratamento de dados em SQL/Python, Business Intelligence e Machine Learning aplicado a séries temporais.
+        </p>
+      </div>
+
+      <div class="sheet-block">
+        <h3 class="sheet-label">Projetos Principais</h3>
+        <ol class="sheet-steps">
+          <li>
+            <span class="sheet-step-num">2026</span>
+            <span><strong>Energia &amp; Clima — Data Lake Medalhão (AWS) &amp; Machine Learning:</strong> Ingestão de dados climáticos e energéticos (INMET/BigQuery) em camadas Bronze (S3 Raw), Silver (AWS Glue / Parquet) e Gold (Amazon Athena), alimentando pipeline preditivo em Python com validação temporal.</span>
+          </li>
+          <li>
+            <span class="sheet-step-num">2025</span>
+            <span><strong>Operações — Data Warehouse &amp; Business Intelligence:</strong> Modelagem dimensional em esquema estrela (FATO_OPERACOES e 4 dimensões com chaves substitutas), integração ETL e camada analítica de KPIs.</span>
+          </li>
+          <li>
+            <span class="sheet-step-num">2024</span>
+            <span><strong>Sistema Relacional (Eixo 2) &amp; Tratamento de Dados Olist:</strong> Modelagem normalizada em 3FN, scripts SQL DDL/DML documentados em LaTeX e pipeline de saneamento/validação de chaves do dataset Olist.</span>
+          </li>
+        </ol>
+      </div>
+
+      <div class="sheet-block">
+        <h3 class="sheet-label">Formação Acadêmica</h3>
+        <p>
+          <strong>PUC Minas — Tecnologia em Banco de Dados (2024–2026)</strong><br>
+          56 disciplinas · 5 eixos práticos · Qualificações em Administração de Banco de Dados, BI &amp; Big Data Analytics e Engenharia de Dados.
+        </p>
+      </div>
+
+      <div class="sheet-block">
+        <h3 class="sheet-label">Competências Técnicas</h3>
+        <p>
+          SQL (DDL, DML, consultas analíticas) · Python (tratamento de dados, ingestão, séries temporais) · AWS (S3, Glue, Athena, Arquitetura Medalhão, Parquet) · Modelagem Relacional (3FN) e Dimensional (Star Schema / Data Warehouse) · ETL · Business Intelligence · Git/GitHub · LaTeX.
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <script defer src="./scripts/paper.js"></script>
+  <script defer src="./scripts/theme.js"></script>
+  <script defer src="./scripts/app.js"></script>
+</body>
+</html>
