@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+  <title id="title">Pedidos da Olist por status</title>
+  <desc id="desc">Contagem direta das 99.441 linhas de pedidos do conjunto público. 96.478 estão entregues; os demais status são exibidos em escala própria.</desc>
+  <rect width="1000" height="760" fill="#faf9f6"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#252c32">
+    <text x="48" y="58" font-size="28" font-weight="600">Pedidos por status</text>
+    <text x="48" y="88" font-size="15" fill="#65717a">Arquivo original da Olist · 99.441 pedidos · 2016–2018</text>
+    <line x1="48" y1="112" x2="952" y2="112" stroke="#d8d6cf"/>
+
+    <rect x="48" y="136" width="904" height="164" rx="4" fill="#f0eee8"/>
+    <text x="76" y="176" font-size="13" letter-spacing="1.2" fill="#65717a">ENTREGUE</text>
+    <text x="76" y="222" font-size="34" font-weight="600">96.478</text>
+    <text x="216" y="220" font-size="16" fill="#65717a">97,0% dos pedidos</text>
+    <rect x="76" y="250" width="848" height="12" rx="6" fill="#ddd9d0"/>
+    <rect x="76" y="250" width="823" height="12" rx="6" fill="#8d684f"/>
+
+    <text x="48" y="348" font-size="13" letter-spacing="1.2" fill="#65717a">DEMAIS STATUS</text>
+    <text x="760" y="348" font-size="12" text-anchor="end" fill="#65717a">escala própria · máximo 1.200</text>
+
+    <g font-size="15">
+      <text x="48" y="393">Enviado</text>
+      <rect x="240" y="377" width="520" height="14" rx="7" fill="#e4e5e2"/>
+      <rect x="240" y="377" width="479" height="14" rx="7" fill="#536f83"/>
+      <text x="790" y="393" font-weight="600">1.107</text>
+
+      <text x="48" y="437">Cancelado</text>
+      <rect x="240" y="421" width="520" height="14" rx="7" fill="#e4e5e2"/>
+      <rect x="240" y="421" width="271" height="14" rx="7" fill="#536f83"/>
+      <text x="790" y="437" font-weight="600">625</text>
+
+      <text x="48" y="481">Indisponível</text>
+      <rect x="240" y="465" width="520" height="14" rx="7" fill="#e4e5e2"/>
+      <rect x="240" y="465" width="264" height="14" rx="7" fill="#536f83"/>
+      <text x="790" y="481" font-weight="600">609</text>
+
+      <text x="48" y="525">Faturado</text>
+      <rect x="240" y="509" width="520" height="14" rx="7" fill="#e4e5e2"/>
+      <rect x="240" y="509" width="136" height="14" rx="7" fill="#536f83"/>
+      <text x="790" y="525" font-weight="600">314</text>
+
+      <text x="48" y="569">Em processamento</text>
+      <rect x="240" y="553" width="520" height="14" rx="7" fill="#e4e5e2"/>
+      <rect x="240" y="553" width="131" height="14" rx="7" fill="#536f83"/>
+      <text x="790" y="569" font-weight="600">301</text>
+
+      <text x="48" y="613">Criado</text>
+      <rect x="240" y="597" width="520" height="14" rx="7" fill="#e4e5e2"/>
+      <rect x="240" y="597" width="3" height="14" rx="1.5" fill="#536f83"/>
+      <text x="790" y="613" font-weight="600">5</text>
+
+      <text x="48" y="657">Aprovado</text>
+      <rect x="240" y="641" width="520" height="14" rx="7" fill="#e4e5e2"/>
+      <rect x="240" y="641" width="2" height="14" rx="1" fill="#536f83"/>
+      <text x="790" y="657" font-weight="600">2</text>
+    </g>
+
+    <line x1="48" y1="690" x2="952" y2="690" stroke="#d8d6cf"/>
+    <text x="48" y="722" font-size="12" fill="#65717a">Fonte: olist_orders_dataset.csv · contagem por linha do pedido, sem junção com itens ou pagamentos.</text>
+  </g>
+</svg>

@@ -28,10 +28,6 @@
       button.textContent = dark ? '( papel )' : '( escuro )';
     });
     meta.content = colorScheme || 'light dark';
-    const image = document.getElementById('crayonBoxImg');
-    if (image) {
-      image.setAttribute('href', dark ? './assets/crayon-box-dark.webp' : './assets/crayon-box-light.webp');
-    }
     site.paper.setTheme(mode);
   }
 

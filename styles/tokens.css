@@ -16,7 +16,6 @@
   --deboss-bg: rgba(24, 21, 16, 0.024);
   --deboss-border: rgba(24, 21, 16, 0.09);
   --deboss-shadow: inset 1.5px 1.5px 3px rgba(24, 21, 16, 0.14), inset 0.5px 0.5px 0 rgba(24, 21, 16, 0.22), inset -1.5px -1.5px 3px rgba(255, 253, 248, 0.72), inset -0.5px -0.5px 0 rgba(255, 253, 248, 0.88), 1px 1px 0 rgba(255, 253, 248, 0.65);
-  --deboss-shadow-hover: inset 2px 2px 4px rgba(24, 21, 16, 0.19), inset 0.5px 0.5px 0 rgba(24, 21, 16, 0.28), inset -1.5px -1.5px 3px rgba(255, 253, 248, 0.78), inset -0.5px -0.5px 0 rgba(255, 253, 248, 0.92), 1px 1px 0 rgba(255, 253, 248, 0.7);
   --grid-minor: rgba(24, 21, 16, 0.048);
   --grid-size: 20px;
   --paper-image: none;
@@ -46,7 +45,6 @@
   --deboss-bg: rgba(0, 0, 0, 0.18);
   --deboss-border: rgba(231, 227, 218, 0.07);
   --deboss-shadow: inset 1.5px 1.5px 4px rgba(0, 0, 0, 0.68), inset 0.5px 0.5px 0 rgba(0, 0, 0, 0.82), inset -1.5px -1.5px 3px rgba(255, 250, 240, 0.07), inset -0.5px -0.5px 0 rgba(255, 250, 240, 0.12), 1px 1px 0 rgba(255, 250, 240, 0.055);
-  --deboss-shadow-hover: inset 2px 2px 5px rgba(0, 0, 0, 0.78), inset 0.5px 0.5px 0 rgba(0, 0, 0, 0.9), inset -1.5px -1.5px 3px rgba(255, 250, 240, 0.09), inset -0.5px -0.5px 0 rgba(255, 250, 240, 0.15), 1px 1px 0 rgba(255, 250, 240, 0.07);
   --grid-minor: rgba(231, 227, 218, 0.042);
   --grid-size: 20px;
   --accent: #89aac9;
@@ -70,7 +68,6 @@
     --deboss-bg: rgba(0, 0, 0, 0.18);
     --deboss-border: rgba(231, 227, 218, 0.07);
     --deboss-shadow: inset 1.5px 1.5px 4px rgba(0, 0, 0, 0.68), inset 0.5px 0.5px 0 rgba(0, 0, 0, 0.82), inset -1.5px -1.5px 3px rgba(255, 250, 240, 0.07), inset -0.5px -0.5px 0 rgba(255, 250, 240, 0.12), 1px 1px 0 rgba(255, 250, 240, 0.055);
-    --deboss-shadow-hover: inset 2px 2px 5px rgba(0, 0, 0, 0.78), inset 0.5px 0.5px 0 rgba(0, 0, 0, 0.9), inset -1.5px -1.5px 3px rgba(255, 250, 240, 0.09), inset -0.5px -0.5px 0 rgba(255, 250, 240, 0.15), 1px 1px 0 rgba(255, 250, 240, 0.07);
     --grid-minor: rgba(231, 227, 218, 0.042);
     --grid-size: 20px;
   }
