@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">Variação do preço médio por combustível</title>
+  <desc id="desc">Comparação da média dos levantamentos de janeiro e fevereiro de 2018 com janeiro e fevereiro de 2020: diesel menos 2,8 por cento, diesel S10 menos 2,6 por cento, etanol mais 1,1 por cento, gasolina menos 3,7 por cento e GNV mais 15,2 por cento.</desc>
+  <rect width="960" height="560" fill="#fff"/>
+  <g font-family="Arial, sans-serif" fill="#181715">
+    <text x="48" y="48" font-size="23" font-weight="600">Variação do preço médio por combustível</text>
+    <text x="48" y="78" font-size="14" fill="#5d5952">Jan–Fev/2018 vs Jan–Fev/2020 · médias recalculadas dos CSVs da ANP</text>
+    <text x="820" y="108" font-size="12" text-anchor="end" fill="#7c776e">variação (%)</text>
+  </g>
+  <g stroke="#dedbd4" stroke-width="1">
+    <line x1="340" y1="126" x2="340" y2="475"/>
+    <line x1="436" y1="126" x2="436" y2="475" stroke="#777168" stroke-width="1.5"/>
+    <line x1="532" y1="126" x2="532" y2="475"/>
+    <line x1="628" y1="126" x2="628" y2="475"/>
+    <line x1="724" y1="126" x2="724" y2="475"/>
+    <line x1="820" y1="126" x2="820" y2="475"/>
+    <line x1="48" y1="194" x2="820" y2="194"/>
+    <line x1="48" y1="263" x2="820" y2="263"/>
+    <line x1="48" y1="332" x2="820" y2="332"/>
+    <line x1="48" y1="401" x2="820" y2="401"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#2c2a27">
+    <text x="48" y="160">Diesel</text>
+    <text x="48" y="229">Diesel S10</text>
+    <text x="48" y="298">Etanol</text>
+    <text x="48" y="367">Gasolina</text>
+    <text x="48" y="436">GNV</text>
+  </g>
+  <g>
+    <rect x="382" y="139" width="54" height="28" rx="2" fill="#8a634b"/>
+    <rect x="386" y="208" width="50" height="28" rx="2" fill="#8a634b"/>
+    <rect x="436" y="277" width="20" height="28" rx="2" fill="#4e6d8a"/>
+    <rect x="365" y="346" width="71" height="28" rx="2" fill="#8a634b"/>
+    <rect x="436" y="415" width="291" height="28" rx="2" fill="#4e6d8a"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="600">
+    <text x="374" y="158" text-anchor="end" fill="#76513d">−2,8%</text>
+    <text x="378" y="227" text-anchor="end" fill="#76513d">−2,6%</text>
+    <text x="466" y="296" fill="#3f5c76">+1,1%</text>
+    <text x="357" y="365" text-anchor="end" fill="#76513d">−3,7%</text>
+    <text x="739" y="434" fill="#3f5c76">+15,2%</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#5d5952" text-anchor="middle">
+    <text x="340" y="496">−5%</text>
+    <text x="436" y="496">0%</text>
+    <text x="532" y="496">+5%</text>
+    <text x="628" y="496">+10%</text>
+    <text x="724" y="496">+15%</text>
+    <text x="820" y="496">+20%</text>
+  </g>
+  <text x="48" y="535" font-family="Arial, sans-serif" font-size="12" fill="#7c776e">Média simples das médias mensais; apenas combustíveis presentes nos quatro arquivos. Comparação descritiva, sem atribuição causal.</text>
+</svg>
