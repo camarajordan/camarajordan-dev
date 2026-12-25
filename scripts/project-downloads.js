@@ -140,14 +140,6 @@ window.CamaraSite.projectDownloads = {
       "external": false
     },
     {
-      "href": "./downloads/2024-1/PBIX-adicionais/Brazilian%20E-Commerce%20Public%20Dataset%20by%20Olistd.pbix",
-      "label": "PBIX adicional — Brazilian E-Commerce Public Dataset by Olistd.pbix",
-      "fileName": "Brazilian E-Commerce Public Dataset by Olistd.pbix",
-      "kind": "PBIX adicional",
-      "size": 38188127,
-      "external": false
-    },
-    {
       "href": "./assets/olist-arquitetura.png",
       "label": "Diagrama de arquitetura Olist",
       "fileName": "olist-arquitetura.png",
@@ -283,22 +275,6 @@ window.CamaraSite.projectDownloads = {
       "href": "./downloads/2025-1/233247_eixo_3_projeto_desenvolvimento_de_projeto_de_business_intelligence_bi_turma_01_2/1078154_entrega_da_tarefa_da_etapa_6/t1_14319501_GrupoPetropolis_BI.pbix",
       "label": "Etapa 6 — t1_14319501_GrupoPetropolis_BI.pbix",
       "fileName": "t1_14319501_GrupoPetropolis_BI.pbix",
-      "kind": "Entrega da etapa",
-      "size": 3001853,
-      "external": false
-    },
-    {
-      "href": "./downloads/2025-1/233247_eixo_3_projeto_desenvolvimento_de_projeto_de_business_intelligence_bi_turma_01_2/1078154_entrega_da_tarefa_da_etapa_6/t2_14320269_Grupo%20Petr%C3%B3polis%20-%20Estrat%C3%A9gias%20de%20Maximiza%C3%A7%C3%A3o%20%281%29-1.docx",
-      "label": "Etapa 6 — t2_14320269_Grupo Petrópolis - Estratégias de Maximização (1)-1.docx",
-      "fileName": "t2_14320269_Grupo Petrópolis - Estratégias de Maximização (1)-1.docx",
-      "kind": "Entrega da etapa",
-      "size": 243260,
-      "external": false
-    },
-    {
-      "href": "./downloads/2025-1/233247_eixo_3_projeto_desenvolvimento_de_projeto_de_business_intelligence_bi_turma_01_2/1078154_entrega_da_tarefa_da_etapa_6/t2_14320270_GrupoPetropolis_BI-1.pbix",
-      "label": "Etapa 6 — t2_14320270_GrupoPetropolis_BI-1.pbix",
-      "fileName": "t2_14320270_GrupoPetropolis_BI-1.pbix",
       "kind": "Entrega da etapa",
       "size": 3001853,
       "external": false
