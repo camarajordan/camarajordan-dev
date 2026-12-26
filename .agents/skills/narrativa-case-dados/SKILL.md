@@ -2,9 +2,9 @@
 name: narrativa-case-dados
 description: >-
   Estrutura e escreve estudos de caso de Dados, BI, SQL, Cloud e Machine Learning
-  para o portfólio camarajordan.dev em fluxo natural de artigo (estilo Valerie Junk +
-  Kerry Kolosko + Vidi Corp), com entrevista prévia, blocos de decisão pareados com
-  recortes visuais, honestidade técnica e embed opcional de Power BI sob demanda.
+  para o portfólio camarajordan.dev em fluxo natural de artigo (estilo Valerie Junk),
+  fiéis ao que foi originalmente construído, com entrevista prévia, layout em 2 colunas
+  e largura total, blocos de código reais e embed opcional de Power BI sob demanda.
   Use sempre ao planejar, revisar ou redigir a apresentação de qualquer projeto do portfólio.
 ---
 
@@ -24,8 +24,9 @@ Nunca invente narrativa nem redija o texto inteiro antes de confirmar os fatos r
 2. Antes de escrever a versão final do texto, faça uma entrevista rápida com o usuário (ou aproveite o fluxo de `/grill-me` / `brainstorming`) cobrindo:
    - Qual pergunta prática ou incômodo real motivou o projeto?
    - O que foi deixado de fora de propósito (escopo, janela de tempo, métricas descartadas)?
-   - Quais 3 a 4 decisões, erros encontrados ou achados de auditoria merecem um recorte visual próprio?
+   - Quais 3 a 4 etapas ou escolhas de construção merecem um recorte visual ou trecho de código próprio?
 3. Nunca invente métricas, resultados ou autoria individual em projetos feitos em equipe.
+4. **Fidelidade ao que foi feito originalmente:** publique cada projeto fielmente como foi construído e entregue na época. **Não** inclua seções de auditoria, caça a bugs ou recálculos que corrijam a entrega original — eventuais refatorações ficarão para uma etapa futura separada, para mostrar a evolução profissional ao longo do tempo.
 
 ---
 
@@ -35,23 +36,26 @@ Nunca invente narrativa nem redija o texto inteiro antes de confirmar os fatos r
 
 1. **Abertura humana + recorte de escopo:** 2–3 linhas diretas em primeira pessoa explicando por que o projeto existe e 1 frase honesta dizendo o que ele **não** cobre.
 2. **Visão geral cedo:** 1 imagem do todo (tela principal ou arquitetura completa) para situar o leitor.
-3. **3 a 4 blocos com títulos específicos daquele projeto:** use perguntas ou decisões reais (ex.: *"O erro que encontrei ao auditar o painel original (soma vs. média)"*). Em cada bloco siga o ritmo:
-   - **Pergunta ou decisão** → **Raciocínio curto (2–3 parágrafos)** → **Recorte visual focado logo abaixo** (legenda curta explicando o que observar).
+3. **3 a 4 blocos numerados com títulos específicos daquele projeto (`1)`, `2)`, `3)`):** descreva como o projeto foi construído e o que foi entregue (ex.: *"2) Como levamos os CSVs até o PostgreSQL"*). Em cada bloco siga o ritmo:
+   - **Etapa ou escolha** → **Raciocínio curto (2–3 parágrafos)** → **Recorte visual ou bloco de código real** (legenda curta explicando o que observar).
    - Se houver embed interativo, inclua 2–3 dicas curtas do tipo *"Teste clicar em X para filtrar Y"*.
-4. **Fechamento honesto:** subseção **Limitações & Próximas melhorias** (gancho para futuros posts no Medium) + embed Power BI recolhido por padrão (`loading="lazy"`, somente dados públicos/sintéticos) + downloads no rodapé.
+4. **Fechamento direto:** subseção **Próximos passos** (como desenhado no próprio projeto) + embed Power BI recolhido por padrão ou espaço reservado (`loading="lazy"`, somente dados públicos/sintéticos) + downloads no rodapé.
 
 ---
 
-## Regra 3 — Filtro anti-clichê e honestidade radical
+## Regra 3 — Filtro anti-clichê, zero `·` e código real
 
-- **Proibido:** aberturas genéricas (*"No cenário atual orientado a dados..."*, *"Este projeto visa demonstrar..."*), adjetivos vazios (*"robusto"*, *"inovador"*, *"solução completa"*), listas secas de ferramentas sem explicar o motivo da escolha e excesso de travessões (`—`).
-- **Obrigatório:** tratar achados de auditoria (grão duplicado, soma vs. média, janela temporal curta, falta de constraints) como **evidência de maturidade técnica**, mostrando o problema e como você corrigiu ou recalculou.
+- **Proibido o uso de `·` (ponto mediano / interpunct):** não use `·` em nenhum lugar do site, títulos, metadados, rodapés, legendas ou gráficos (é um marcador forte de texto gerado por IA). Use numeração simples `1)`, `2)`, `3)` nos títulos das seções (referência `valeriejunk.nl/profit-and-loss-statement-in-power-bi/`) e separadores naturais como `, `, ` / `, `|` ou parênteses.
+- **Proibido SVG artificial (código ou gráfico com cara de IA):** nunca crie SVGs infográficos simulando código Python, SQL, DAX ou Power Query M, nem gráficos sintéticos recalculados que não existiam na entrega original. Use **blocos de código reais** (`<pre><code>` em fundo escuro com destaque de sintaxe sóbrio). Imagens ficam reservadas para **prints reais, recortes focados e diagramas originais** do projeto.
+- **Proibido clichês:** aberturas genéricas (*"No cenário atual orientado a dados..."*, *"Este projeto visa demonstrar..."*), adjetivos vazios (*"robusto"*, *"inovador"*, *"solução completa"*), listas secas de ferramentas sem motivo e excesso de travessões (`—`).
+- **Proibido adicionar auditoria ou correções não pedidas:** não reescreva o projeto com tom de auditoria nem crie seções do tipo *"O que encontrei ao auditar depois"*. Descreva com transparência o que foi feito na época; a versão refatorada vem depois em projeto separado.
 - Parágrafos curtos (2–4 linhas), leitura leve e direta.
 
 ---
 
-## Regra 4 — Pareamento texto + visual + QA
+## Regra 4 — Layout editorial 2 colunas + largura total e QA
 
-- Toda seção técnica deve indicar qual **recorte visual** a acompanha (zoom de gráfico, captura de erro/antes-depois, trecho de pipeline/SQL ou diagrama limpo). Nunca empurre todas as imagens para o final separadas do texto.
-- Ao implementar alterações na página, revise no navegador (Chrome DevTools) o ritmo de leitura, contraste claro/escuro e visualização em mobile (`375px`).
+- **Alternância visual (referência Valerie Junk):** em desktop, combine blocos **lado a lado** (texto curto à esquerda + recorte focado ou bloco de código real à direita, empilhando no mobile) com imagens em **largura total** abaixo do texto quando o visual for largo (dashboards completos, séries temporais, gráficos comparativos). Nunca empurre todas as imagens para o final separadas do texto.
+- Toda seção técnica deve indicar qual recorte visual ou bloco de código a acompanha (zoom de gráfico, recorte de painel, trecho real de código ou diagrama original).
+- Ao implementar alterações na página, revise no navegador (Chrome DevTools ou browser QA) o ritmo de leitura, contraste claro/escuro e visualização em mobile (`375px`).
 - Respeite as regras de privacidade e LGPD antes de publicar qualquer imagem, texto ou embed (especialmente no *Publish to web* do Power BI, que expõe o modelo semântico inteiro).

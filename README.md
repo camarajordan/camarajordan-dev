@@ -41,7 +41,7 @@ Uma interface editorial inspirada em papel impresso: textura procedural sutil, t
 - **Tipografia:** Helvetica Neue, Helvetica e Arial; textos de apoio mantêm contraste e opacidade integral.
 - **Materiais:** papel de algodão com textura procedural, pranchas quadriculadas e baixo-relevo seco.
 - **Destaques:** marca-texto azul em títulos e amarelo nos itens ativos; sem textura de crayon.
-- **Estudos de caso:** capítulos The Brief, The Thinking, The Making e The Result, com navegação lateral responsiva.
+- **Estudos de caso:** leitura contínua em coluna única, no formato de artigo, sem navegação lateral nem rótulos fixos de capítulo.
 - **Acessibilidade:** foco visível, navegação por teclado, suporte a movimento reduzido e preferência de tema do sistema.
 
 Veja os detalhes e tokens em [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md).

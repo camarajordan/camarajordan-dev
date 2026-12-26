@@ -20,7 +20,7 @@ Toda a interface usa Helvetica Neue, Helvetica e Arial como fallbacks. Não há 
 
 ## Componentes
 
-A página contém navegação superior, hero, projetos selecionados, catálogo de 13 projetos com busca e filtros, tabela da PUC Minas, seção sobre e contato, colofão e folhas editoriais nativas para estudos de caso e currículo. Os estudos de caso usam quatro capítulos com navegação lateral no desktop e em grade no celular, seguidos por uma lista de arquivos para inspeção ao final. Evidências visuais usam figuras originais em placas brancas sem moldura; demonstrações externas podem ser abertas em uma área incorporada, recolhida por padrão, com link alternativo.
+A página contém navegação superior, hero, projetos selecionados, catálogo de 13 projetos com busca e filtros, tabela da PUC Minas, seção sobre e contato, colofão e folhas editoriais nativas para estudos de caso e currículo. Os estudos de caso usam fluxo contínuo de leitura em coluna única editorial, seguido por uma lista de arquivos para inspeção ao final. Evidências visuais usam figuras originais em placas brancas sem moldura; demonstrações externas podem ser abertas em uma área incorporada, recolhida por padrão, com link alternativo.
 
 No hover, as pranchas perdem a borda e o baixo-relevo; o título indica a interação. O foco de teclado mantém o contorno azul visível. Metadados e subtítulos usam tinta de contraste integral, sem esmaecimento.
 

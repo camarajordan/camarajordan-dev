@@ -64,14 +64,6 @@ window.CamaraSite.projectDownloads = {
       "kind": "Código-fonte redigido",
       "size": 4552,
       "external": false
-    },
-    {
-      "href": "./assets/combustiveis-variacao-precos.svg",
-      "label": "Gráfico comparativo de preços",
-      "fileName": "combustiveis-variacao-precos.svg",
-      "kind": "Imagem da ficha",
-      "size": 3074,
-      "external": false
     }
   ],
   "olist": [
@@ -156,11 +148,19 @@ window.CamaraSite.projectDownloads = {
       "external": false
     },
     {
-      "href": "./assets/olist-status-pedidos.svg",
-      "label": "Distribuição de pedidos por status",
-      "fileName": "olist-status-pedidos.svg",
+      "href": "./assets/olist-esquema-dados.png",
+      "label": "Esquema de dados Olist (8 tabelas)",
+      "fileName": "olist-esquema-dados.png",
       "kind": "Imagem da ficha",
-      "size": 3458,
+      "size": 144095,
+      "external": false
+    },
+    {
+      "href": "./assets/olist-dashboard-feedback.jpeg",
+      "label": "Captura original da página Feedback/Status",
+      "fileName": "olist-dashboard-feedback.jpeg",
+      "kind": "Imagem da ficha",
+      "size": 133192,
       "external": false
     }
   ],
@@ -448,6 +448,30 @@ window.CamaraSite.projectDownloads = {
       "kind": "Imagem da ficha",
       "size": 128260,
       "external": false
+    },
+    {
+      "href": "./assets/eixo3-saude-star-schema.jpg",
+      "label": "Diagrama Star Schema consolidado (Figura 4)",
+      "fileName": "eixo3-saude-star-schema.jpg",
+      "kind": "Imagem da ficha",
+      "size": 58511,
+      "external": false
+    },
+    {
+      "href": "./assets/eixo3-saude-dashboard-visao-geral.png",
+      "label": "Captura do painel Visão Geral (Etapa 7)",
+      "fileName": "eixo3-saude-dashboard-visao-geral.png",
+      "kind": "Imagem da ficha",
+      "size": 135183,
+      "external": false
+    },
+    {
+      "href": "./assets/eixo3-saude-dashboard-media-tempo.png",
+      "label": "Captura do painel Média Tempo (Etapa 7)",
+      "fileName": "eixo3-saude-dashboard-media-tempo.png",
+      "kind": "Imagem da ficha",
+      "size": 150419,
+      "external": false
     }
   ],
   "energia-datalake": [
@@ -516,6 +540,30 @@ window.CamaraSite.projectDownloads = {
       "external": false
     },
     {
+      "href": "./assets/energia-clima-arquitetura-medalhao.png",
+      "label": "Arquitetura do pipeline Medalhão (Figura 1)",
+      "fileName": "energia-clima-arquitetura-medalhao.png",
+      "kind": "Imagem da ficha",
+      "size": 222940,
+      "external": false
+    },
+    {
+      "href": "./assets/energia-clima-athena-queries.png",
+      "label": "Consultas recentes no Amazon Athena (pág. 19)",
+      "fileName": "energia-clima-athena-queries.png",
+      "kind": "Imagem da ficha",
+      "size": 354048,
+      "external": false
+    },
+    {
+      "href": "./assets/energia-clima-finops-aws.png",
+      "label": "Painel de custos e uso da AWS (Figura 11)",
+      "fileName": "energia-clima-finops-aws.png",
+      "kind": "Imagem da ficha",
+      "size": 167102,
+      "external": false
+    },
+    {
       "href": "https://github.com/camarajordan/projeto-puc-energia-clima-2026/archive/refs/heads/main.zip",
       "label": "Código-fonte completo — repositório do Eixo 4",
       "fileName": "projeto-puc-energia-clima-2026-main.zip",
@@ -534,35 +582,43 @@ window.CamaraSite.projectDownloads = {
       "external": false
     },
     {
-      "href": "./assets/energia-clima-comparacao-modelos.png",
-      "label": "Comparação dos modelos",
-      "fileName": "energia-clima-comparacao-modelos.png",
+      "href": "./assets/energia-ml-mapa-brasil.png",
+      "label": "Mapa do Brasil por subsistema (sensibilidade térmica e MAPE)",
+      "fileName": "energia-ml-mapa-brasil.png",
       "kind": "Imagem da ficha",
-      "size": 47506,
+      "size": 474379,
       "external": false
     },
     {
-      "href": "./assets/energia-clima-gradient-boosting-2024.png",
-      "label": "Previsão real x prevista em 2024",
-      "fileName": "energia-clima-gradient-boosting-2024.png",
+      "href": "./assets/energia-ml-comparacao-3d.png",
+      "label": "Comparação 3D dos modelos no Sudeste (2024)",
+      "fileName": "energia-ml-comparacao-3d.png",
       "kind": "Imagem da ficha",
-      "size": 472972,
+      "size": 824471,
       "external": false
     },
     {
-      "href": "./assets/energia-clima-importancia-variaveis.png",
-      "label": "Importância das variáveis",
-      "fileName": "energia-clima-importancia-variaveis.png",
+      "href": "./assets/energia-ml-zoom-carnaval-verao.png",
+      "label": "Zoom de Carnaval e ondas de calor (fev a mar/2024)",
+      "fileName": "energia-ml-zoom-carnaval-verao.png",
       "kind": "Imagem da ficha",
-      "size": 60603,
+      "size": 775177,
       "external": false
     },
     {
-      "href": "./assets/energia-clima-resposta-temperatura.png",
-      "label": "Resposta do modelo à temperatura",
-      "fileName": "energia-clima-resposta-temperatura.png",
+      "href": "./assets/energia-ml-ablacao-receita.png",
+      "label": "Ablação, importância por permutação e decomposição (12/03/2024)",
+      "fileName": "energia-ml-ablacao-receita.png",
       "kind": "Imagem da ficha",
-      "size": 70514,
+      "size": 351717,
+      "external": false
+    },
+    {
+      "href": "./assets/energia-ml-efeito-ar-condicionado.png",
+      "label": "Estratificação semanal e resposta não linear à temperatura",
+      "fileName": "energia-ml-efeito-ar-condicionado.png",
+      "kind": "Imagem da ficha",
+      "size": 688967,
       "external": false
     },
     {
