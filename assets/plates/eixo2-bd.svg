@@ -63,7 +63,7 @@
 
     <!-- VENDAS (bloco focal poroso) -->
     <rect x="156" y="112" width="108" height="68" fill="#242321" filter="url(#risoGrain)"/>
-    <rect x="156" y="112" width="108" height="68" fill="none" stroke="#181715" stroke-width="1.4"/>
+    <rect x="156" y="112" width="108" height="68" fill="none" stroke="#181715" stroke-width="0.9"/>
     <line x1="156" y1="132" x2="264" y2="132" stroke="rgba(241,237,228,0.3)" stroke-width="0.7"/>
     <text x="210" y="125" text-anchor="middle" font-size="9" font-weight="600" fill="#f1ede4">VENDAS</text>
     <text x="164" y="147" font-size="7.8" fill="rgba(241,237,228,0.88)">PK id_venda</text>

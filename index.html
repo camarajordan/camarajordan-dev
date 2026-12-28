@@ -90,6 +90,9 @@
           <symbol id="logoCHat" viewBox="0 0 60 86">
             <path fill="#000" d="M44.5 43.4Q43.5 38.5 40.3 35.8Q37.1 33.1 31.7 33.1Q27.1 33.1 24 34.8Q20.9 36.5 19.05 39.3Q17.2 42.1 16.4 45.75Q15.6 49.4 15.6 53.3Q15.6 56.9 16.45 60.3Q17.3 63.7 19.1 66.35Q20.9 69 23.75 70.6Q26.6 72.2 30.7 72.2Q37 72.2 40.55 68.9Q44.1 65.6 44.9 59.6H53.6Q52.2 69.2 46.45 74.45Q40.7 79.7 30.8 79.7Q24.9 79.7 20.35 77.75Q15.8 75.8 12.75 72.3Q9.7 68.8 8.15 63.95Q6.6 59.1 6.6 53.3Q6.6 47.5 8.1 42.45Q9.6 37.4 12.65 33.65Q15.7 29.9 20.25 27.75Q24.8 25.6 31 25.6Q35.4 25.6 39.25 26.65Q43.1 27.7 46.05 29.9Q49 32.1 50.9 35.45Q52.8 38.8 53.3 43.4ZM26.8 5.3H36.1L46.5 19.6H38.1L31.2 10L24.2 19.6H16.5Z"/>
           </symbol>
+          <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 7 4 L 0 7 z" fill="currentColor" />
+          </marker>
         </defs>
       </svg>
       <canvas id="heroDebossCanvas" class="hero-deboss-canvas" role="img" aria-label="Jordan Câmara e quatro especialidades prensados em baixo-relevo seco no papel"></canvas>
@@ -136,100 +139,197 @@
 
         <div class="editorial-spreads">
 
-          <!-- 001 — LARGURA TOTAL: SAÚDE (UPA LAGOA SANTA) INTERATIVO -->
+          <!-- 001 — LARGURA TOTAL: DASHBOARD HOSPITALAR EDITORIAL P&B -->
           <article class="spread-full">
-            <div class="plate">
-              <svg class="plate-svg" viewBox="0 0 880 174" role="img" aria-label="Arquitetura interativa de BI operacional da UPA de Lagoa Santa: Origem, ETL em Power Query M, Star Schema, Protocolo de Manchester e Painel Power BI">
-                <defs>
-                  <filter id="svgDeboss" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
-                    <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="blur" />
-                    <feOffset in="blur" dx="1.25" dy="1.25" result="dark-offset" />
-                    <feComposite in="dark-offset" in2="SourceAlpha" operator="in" result="dark-inner" />
-                    <feFlood flood-color="#000000" flood-opacity="0.22" result="dark-color" />
-                    <feComposite in="dark-color" in2="dark-inner" operator="in" result="dark-bevel" />
-                    <feOffset in="blur" dx="-1.25" dy="-1.25" result="light-offset" />
-                    <feComposite in="light-offset" in2="SourceAlpha" operator="in" result="light-inner" />
-                    <feFlood flood-color="#ffffff" flood-opacity="0.42" result="light-color" />
-                    <feComposite in="light-color" in2="light-inner" operator="in" result="light-bevel" />
-                    <feMerge>
-                      <feMergeNode in="SourceGraphic" />
-                      <feMergeNode in="dark-bevel" />
-                      <feMergeNode in="light-bevel" />
-                    </feMerge>
-                  </filter>
-                  <pattern id="matRiso" patternUnits="objectBoundingBox" patternContentUnits="objectBoundingBox" width="1" height="1">
-                    <image id="matRisoImg" x="0" y="0" width="1" height="1" preserveAspectRatio="xMidYMid slice" />
-                  </pattern>
-                  <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
-                    <path d="M 0 1 L 7 4 L 0 7 z" fill="currentColor" />
-                  </marker>
-                </defs>
+            <div class="plate plate-trigger" data-open-case="eixo3-saude" role="button" tabindex="0" aria-label="Abrir estudo de caso Saúde BI Operacional da UPA de Lagoa Santa">
+              <svg class="plate-svg" viewBox="0 0 880 436" role="img" aria-label="Dashboard hospitalar monocromático da UPA de Lagoa Santa (Hospital Lindouro Avelar, base 2024): 81 mil atendimentos, 6,72 mil por mês, 110 por dia, 61 min de espera média, série mensal, especialidades e classificação de risco de Manchester">
+                <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+                  <!-- SIDEBAR HOSPITALAR -->
+                  <rect x="16" y="16" width="168" height="380" fill="var(--paper-tint)" stroke="currentColor" stroke-width="0.9" opacity="0.92" />
 
-                <!-- Linhas de fluxo -->
-                <line x1="158" y1="84" x2="188" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
-                <line x1="330" y1="84" x2="360" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
-                <line x1="502" y1="84" x2="532" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
-                <line x1="674" y1="84" x2="704" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
+                  <!-- Cruz médica + nome da unidade -->
+                  <rect x="30" y="34" width="24" height="24" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <path d="M 39 39 H 45 V 43 H 49 V 49 H 45 V 53 H 39 V 49 H 35 V 43 H 39 Z" fill="currentColor" />
+                  <text x="62" y="41" font-size="8.2" font-weight="700" fill="currentColor" letter-spacing="0.02em">HOSPITAL</text>
+                  <text x="62" y="51" font-size="8.2" font-weight="700" fill="currentColor" letter-spacing="0.02em">LINDOURO</text>
+                  <text x="62" y="61" font-size="7.4" fill="currentColor" opacity="0.7">UPA Lagoa Santa</text>
 
-                <!-- 01. ORIGEM -->
-                <g class="m-stage" data-stage="origem" tabindex="0" role="button" aria-label="Inspecionar Origem dos dados">
-                  <rect class="m-box" x="14" y="34" width="144" height="100" />
-                  <text class="m-sub" x="24" y="54" font-size="9.5">01</text>
-                  <text class="m-title" x="24" y="76" font-size="12.5" font-weight="600">Origem</text>
-                  <text class="m-sub" x="24" y="96" font-size="10">SharePoint .xlsx</text>
-                  <text class="m-sub" x="24" y="112" font-size="10">Base 2024 (~81 mil)</text>
+                  <line x1="28" y1="76" x2="172" y2="76" stroke="currentColor" stroke-width="0.7" opacity="0.22" />
+
+                  <!-- Navegação de páginas do painel -->
+                  <rect x="28" y="88" width="144" height="28" fill="currentColor" opacity="0.9" />
+                  <text x="40" y="106" font-size="10.5" font-weight="500" fill="var(--paper)">Visão Geral</text>
+
+                  <rect x="28" y="122" width="144" height="28" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.55" />
+                  <text x="40" y="140" font-size="10.5" fill="currentColor" opacity="0.82">Média Tempo</text>
+
+                  <!-- Seletor de período -->
+                  <text x="28" y="176" font-size="8.5" font-weight="600" fill="currentColor" opacity="0.72">PERÍODO</text>
+                  <rect x="28" y="184" width="68" height="22" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <text x="62" y="198" text-anchor="middle" font-size="8" fill="currentColor" opacity="0.78">01/01/2024</text>
+                  <rect x="104" y="184" width="68" height="22" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <text x="138" y="198" text-anchor="middle" font-size="8" fill="currentColor" opacity="0.78">31/12/2024</text>
+                  <line x1="34" y1="218" x2="166" y2="218" stroke="currentColor" stroke-width="1" opacity="0.45" />
+                  <circle cx="34" cy="218" r="3.5" fill="var(--paper)" stroke="currentColor" stroke-width="0.9" />
+                  <circle cx="166" cy="218" r="3.5" fill="var(--paper)" stroke="currentColor" stroke-width="0.9" />
+
+                  <!-- Filtros -->
+                  <text x="28" y="246" font-size="8.5" font-weight="600" fill="currentColor" opacity="0.72">CLASS. DE RISCO</text>
+                  <rect x="28" y="253" width="144" height="24" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <text x="36" y="268.5" font-size="9" fill="currentColor" opacity="0.78">Todos</text>
+                  <path d="M 159 264 L 162.5 268 L 166 264" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+
+                  <text x="28" y="294" font-size="8.5" font-weight="600" fill="currentColor" opacity="0.72">ESPECIALIDADE</text>
+                  <rect x="28" y="301" width="144" height="24" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <text x="36" y="316.5" font-size="9" fill="currentColor" opacity="0.78">Todos</text>
+                  <path d="M 159 312 L 162.5 316 L 166 312" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+
+                  <text x="28" y="342" font-size="8.5" font-weight="600" fill="currentColor" opacity="0.72">MÉDICO</text>
+                  <rect x="28" y="349" width="144" height="24" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+                  <text x="36" y="364.5" font-size="9" fill="currentColor" opacity="0.78">Todos</text>
+                  <path d="M 159 360 L 162.5 364 L 166 360" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.65" />
+
+                  <!-- KPI CARDS (4 cartões com borda uniforme 0.9) -->
+                  <rect x="198" y="16" width="157" height="68" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="212" y="36" font-size="9" fill="currentColor" opacity="0.68">Total de Atendimentos</text>
+                  <text x="212" y="67" font-size="25" font-weight="600" fill="currentColor" letter-spacing="-0.02em">81 Mil</text>
+
+                  <rect x="367" y="16" width="157" height="68" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="381" y="36" font-size="9" fill="currentColor" opacity="0.68">Média Mensal</text>
+                  <text x="381" y="67" font-size="25" font-weight="600" fill="currentColor" letter-spacing="-0.02em">6,72 Mil</text>
+
+                  <rect x="536" y="16" width="157" height="68" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="550" y="36" font-size="9" fill="currentColor" opacity="0.68">Média Diária</text>
+                  <text x="550" y="67" font-size="25" font-weight="600" fill="currentColor" letter-spacing="-0.02em">110</text>
+
+                  <rect x="705" y="16" width="159" height="68" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="719" y="36" font-size="9" fill="currentColor" opacity="0.68">Tempo Médio de Espera</text>
+                  <text x="719" y="67" font-size="25" font-weight="600" fill="currentColor" letter-spacing="-0.02em">61 min</text>
+
+                  <!-- GRÁFICO PRINCIPAL: 12 BARRAS MENSAIS (2024) -->
+                  <rect x="198" y="96" width="666" height="142" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="214" y="114" font-size="10.5" font-weight="600" fill="currentColor">Quantidade de Atendimentos (2024)</text>
+                  <line x1="212" y1="216" x2="848" y2="216" stroke="currentColor" stroke-width="0.7" opacity="0.35" />
+
+                  <!-- jan..dez -->
+                  <g text-anchor="middle" font-size="8" fill="currentColor">
+                    <rect x="216" y="137.7" width="34" height="78.3" fill="currentColor" opacity="0.78" />
+                    <text x="233" y="133" opacity="0.7">7.369</text>
+                    <text x="233" y="229" opacity="0.68">jan</text>
+
+                    <rect x="268.5" y="136.4" width="34" height="79.6" fill="currentColor" opacity="0.78" />
+                    <text x="285.5" y="131.5" opacity="0.7">7.488</text>
+                    <text x="285.5" y="229" opacity="0.68">fev</text>
+
+                    <rect x="321" y="134" width="34" height="82" fill="currentColor" opacity="0.96" />
+                    <text x="338" y="129.5" font-weight="600">7.714</text>
+                    <text x="338" y="229" font-weight="600">mar</text>
+
+                    <rect x="373.5" y="138.2" width="34" height="77.8" fill="currentColor" opacity="0.78" />
+                    <text x="390.5" y="133.5" opacity="0.7">7.321</text>
+                    <text x="390.5" y="229" opacity="0.68">abr</text>
+
+                    <rect x="426" y="145.2" width="34" height="70.8" fill="currentColor" opacity="0.78" />
+                    <text x="443" y="140.5" opacity="0.7">6.663</text>
+                    <text x="443" y="229" opacity="0.68">mai</text>
+
+                    <rect x="478.5" y="152.3" width="34" height="63.7" fill="currentColor" opacity="0.78" />
+                    <text x="495.5" y="147.5" opacity="0.7">5.990</text>
+                    <text x="495.5" y="229" opacity="0.68">jun</text>
+
+                    <rect x="531" y="158.4" width="34" height="57.6" fill="currentColor" opacity="0.78" />
+                    <text x="548" y="153.5" opacity="0.7">5.418</text>
+                    <text x="548" y="229" opacity="0.68">jul</text>
+
+                    <rect x="583.5" y="147.2" width="34" height="68.8" fill="currentColor" opacity="0.78" />
+                    <text x="600.5" y="142.5" opacity="0.7">6.468</text>
+                    <text x="600.5" y="229" opacity="0.68">ago</text>
+
+                    <rect x="636" y="142" width="34" height="74" fill="currentColor" opacity="0.78" />
+                    <text x="653" y="137.5" opacity="0.7">6.964</text>
+                    <text x="653" y="229" opacity="0.68">set</text>
+
+                    <rect x="688.5" y="146.4" width="34" height="69.6" fill="currentColor" opacity="0.78" />
+                    <text x="705.5" y="141.5" opacity="0.7">6.550</text>
+                    <text x="705.5" y="229" opacity="0.68">out</text>
+
+                    <rect x="741" y="147.4" width="34" height="68.6" fill="currentColor" opacity="0.78" />
+                    <text x="758" y="142.5" opacity="0.7">6.455</text>
+                    <text x="758" y="229" opacity="0.68">nov</text>
+
+                    <rect x="793.5" y="149.8" width="34" height="66.2" fill="currentColor" opacity="0.78" />
+                    <text x="810.5" y="145" opacity="0.7">6.226</text>
+                    <text x="810.5" y="229" opacity="0.68">dez</text>
+                  </g>
+
+                  <!-- INFERIOR ESQUERDO: ESPECIALIDADE (ROSCA MONOCROMÁTICA) -->
+                  <rect x="198" y="250" width="320" height="146" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="214" y="270" font-size="10.5" font-weight="600" fill="currentColor">Atendimentos por Especialidade</text>
+
+                  <g transform="translate(274 334) rotate(-90)">
+                    <circle r="38" fill="none" stroke="currentColor" stroke-width="18" stroke-dasharray="149.75 89.01" stroke-dashoffset="0" opacity="0.92" />
+                    <circle r="38" fill="none" stroke="currentColor" stroke-width="18" stroke-dasharray="44.00 194.76" stroke-dashoffset="-149.75" opacity="0.58" />
+                    <circle r="38" fill="none" stroke="currentColor" stroke-width="18" stroke-dasharray="25.93 212.83" stroke-dashoffset="-193.75" opacity="0.34" />
+                    <circle r="38" fill="none" stroke="currentColor" stroke-width="18" stroke-dasharray="19.08 219.68" stroke-dashoffset="-219.68" opacity="0.18" />
+                  </g>
+                  <text x="274" y="331" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">81 Mil</text>
+                  <text x="274" y="343" text-anchor="middle" font-size="7.5" fill="currentColor" opacity="0.65">total</text>
+
+                  <!-- Legenda especialidades -->
+                  <g font-size="8.6" fill="currentColor">
+                    <rect x="336" y="294" width="8" height="8" fill="currentColor" opacity="0.92" />
+                    <text x="350" y="301" font-weight="600">Clínica Médica</text>
+                    <text x="350" y="311" font-size="7.8" opacity="0.7">51 Mil (62,72%)</text>
+
+                    <rect x="336" y="321" width="8" height="8" fill="currentColor" opacity="0.58" />
+                    <text x="350" y="328">Pediatria</text>
+                    <text x="350" y="338" font-size="7.8" opacity="0.7">15 Mil (18,43%)</text>
+
+                    <rect x="336" y="348" width="8" height="8" fill="currentColor" opacity="0.34" />
+                    <text x="350" y="355">Cirurgia Geral</text>
+                    <text x="350" y="365" font-size="7.8" opacity="0.7">9 Mil (10,86%)</text>
+
+                    <rect x="336" y="375" width="8" height="8" fill="currentColor" opacity="0.18" />
+                    <text x="350" y="382">Ortopedia</text>
+                    <text x="415" y="382" font-size="7.8" opacity="0.7">6 Mil (7,99%)</text>
+                  </g>
+
+                  <!-- INFERIOR DIREITO: MANCHESTER (ESCALA LOGARÍTMICA) -->
+                  <rect x="530" y="250" width="334" height="146" fill="none" stroke="currentColor" stroke-width="0.9" />
+                  <text x="546" y="270" font-size="10.5" font-weight="600" fill="currentColor">Classificação de Risco (Manchester)</text>
+
+                  <g font-size="8.4" fill="currentColor">
+                    <text x="634" y="294" text-anchor="end" opacity="0.82">Emergência</text>
+                    <rect x="642" y="286" width="70.6" height="11" fill="currentColor" opacity="0.95" />
+                    <text x="718" y="294.5" font-size="8" opacity="0.75">113</text>
+
+                    <text x="634" y="312" text-anchor="end" opacity="0.82">Não Urgente</text>
+                    <rect x="642" y="304" width="84.2" height="11" fill="currentColor" opacity="0.76" />
+                    <text x="732" y="312.5" font-size="8" opacity="0.75">281</text>
+
+                    <text x="634" y="330" text-anchor="end" opacity="0.82">Muito Urgente</text>
+                    <rect x="642" y="322" width="108.3" height="11" fill="currentColor" opacity="0.62" />
+                    <text x="756" y="330.5" font-size="8" opacity="0.75">1.406</text>
+
+                    <text x="634" y="348" text-anchor="end" opacity="0.82">Procedimentos</text>
+                    <rect x="642" y="340" width="124.9" height="11" fill="currentColor" opacity="0.48" />
+                    <text x="773" y="348.5" font-size="8" opacity="0.75">4.277</text>
+
+                    <text x="634" y="366" text-anchor="end" opacity="0.82">Urgente</text>
+                    <rect x="642" y="358" width="149.5" height="11" fill="currentColor" opacity="0.36" />
+                    <text x="798" y="366.5" font-size="8" opacity="0.75">22.211</text>
+
+                    <text x="634" y="384" text-anchor="end" opacity="0.82">Pouco Urgente</text>
+                    <rect x="642" y="376" width="162.3" height="11" fill="currentColor" opacity="0.24" />
+                    <text x="811" y="384.5" font-size="8" opacity="0.75">52.338</text>
+                  </g>
+
+                  <!-- Legenda da Prancha -->
+                  <text x="16" y="421" font-size="9.5" fill="currentColor" opacity="0.68">
+                    Fig. 01 — Painel operacional da UPA de Lagoa Santa (Hospital Lindouro Avelar, base 2024). Escala logarítmica no Protocolo de Manchester.
+                  </text>
                 </g>
-
-                <!-- 02. ETL (M) -->
-                <g class="m-stage" data-stage="etl" tabindex="0" role="button" aria-label="Inspecionar ETL em Power Query M">
-                  <rect class="m-box" x="188" y="34" width="142" height="100" />
-                  <text class="m-sub" x="198" y="54" font-size="9.5">02</text>
-                  <text class="m-title" x="198" y="76" font-size="12.5" font-weight="600">ETL (M)</text>
-                  <text class="m-sub" x="198" y="96" font-size="10">Power Query M</text>
-                  <text class="m-sub" x="198" y="112" font-size="10">Grão de diagnóstico</text>
-                </g>
-
-                <!-- 03. STAR SCHEMA -->
-                <g class="m-stage is-active" data-stage="schema" tabindex="0" role="button" aria-label="Inspecionar Star Schema">
-                  <rect class="m-box" x="360" y="34" width="142" height="100" />
-                  <text class="m-sub" x="370" y="54" font-size="9.5">03</text>
-                  <text class="m-title" x="370" y="76" font-size="12.5" font-weight="600">Star Schema</text>
-                  <text class="m-sub" x="370" y="96" font-size="10">f_metricas + 6 dims</text>
-                  <text class="m-sub" x="370" y="112" font-size="10">Modelo dimensional</text>
-                </g>
-
-                <!-- 04. MANCHESTER -->
-                <g class="m-stage" data-stage="manchester" tabindex="0" role="button" aria-label="Inspecionar Protocolo de Manchester">
-                  <rect class="m-box" x="532" y="34" width="142" height="100" />
-                  <text class="m-sub" x="542" y="54" font-size="9.5">04</text>
-                  <text class="m-title" x="542" y="76" font-size="12.5" font-weight="600">Manchester</text>
-                  <text class="m-sub" x="542" y="96" font-size="10">Protocolo de risco</text>
-                  <text class="m-sub" x="542" y="112" font-size="10">Meta 90% no prazo</text>
-                </g>
-
-                <!-- 05. PAINEL BI -->
-                <g class="m-stage" data-stage="painel" tabindex="0" role="button" aria-label="Inspecionar Painel Power BI">
-                  <rect class="m-box" x="704" y="34" width="162" height="100" />
-                  <text class="m-sub" x="714" y="54" font-size="9.5">05</text>
-                  <text class="m-title" x="714" y="76" font-size="12.5" font-weight="600">Painel BI</text>
-                  <text class="m-sub" x="714" y="96" font-size="10">Power BI (2 páginas)</text>
-                  <text class="m-sub" x="714" y="112" font-size="10">Visão Geral e Espera</text>
-                </g>
-
-                <text x="14" y="160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.72">
-                  Fig. 01 — Arquitetura de BI operacional da UPA de Lagoa Santa (base 2024). Clique em qualquer estágio para inspecionar.
-                </text>
               </svg>
-
-              <div class="medallion-controls" role="tablist" aria-label="Estágios do BI da UPA de Lagoa Santa">
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="origem">01 Origem</button>
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="etl">02 ETL (M)</button>
-                <button type="button" role="tab" aria-selected="true" tabindex="0" class="m-link is-active" data-stage="schema">03 Star Schema</button>
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="manchester">04 Manchester</button>
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="painel">05 Painel BI</button>
-              </div>
-
-              <div id="medallionReadout" class="medallion-readout" aria-live="polite"></div>
             </div>
 
             <div class="work-caption">
@@ -267,13 +367,13 @@
                   <text x="148" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Amazon S3</text>
                   <text x="148" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">9 anos brutos</text>
 
-                  <rect x="266" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="266" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
                   <text x="274" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">03</text>
                   <text x="274" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Silver</text>
                   <text x="274" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">AWS Glue</text>
                   <text x="274" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Parquet Snappy</text>
 
-                  <rect x="392" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="392" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
                   <text x="400" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">04</text>
                   <text x="400" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Gold</text>
                   <text x="400" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Athena SQL</text>
@@ -377,13 +477,13 @@
 
                   <line x1="97" y1="128" x2="97" y2="144" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
 
-                  <rect x="20" y="146" width="154" height="50" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="20" y="146" width="154" height="50" fill="none" stroke="currentColor" stroke-width="0.9" />
                   <text x="97" y="167" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="currentColor">Padronização SQL</text>
                   <text x="97" y="183" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.72">schema olistcsv</text>
 
                   <line x1="174" y1="171" x2="212" y2="118" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
 
-                  <rect x="216" y="58" width="180" height="114" fill="none" stroke="currentColor" stroke-width="1.2" />
+                  <rect x="216" y="58" width="180" height="114" fill="none" stroke="currentColor" stroke-width="0.9" />
                   <line x1="216" y1="84" x2="396" y2="84" stroke="currentColor" stroke-width="0.8" opacity="0.5" />
                   <text x="306" y="75" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Power BI (2 páginas)</text>
                   <text x="232" y="108" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.78">- Pedidos e Receita</text>
@@ -450,7 +550,7 @@
                   <text x="28" y="180" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.78">PK id_funcionario</text>
                   <text x="28" y="193" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.65">cargo, salario</text>
 
-                  <rect x="152" y="104" width="110" height="68" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="152" y="104" width="110" height="68" fill="none" stroke="currentColor" stroke-width="0.9" />
                   <line x1="152" y1="124" x2="262" y2="124" stroke="currentColor" stroke-width="0.8" opacity="0.45" />
                   <text x="207" y="117" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="currentColor">VENDAS</text>
                   <text x="160" y="139" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.88">PK id_venda</text>

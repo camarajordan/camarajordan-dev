@@ -40,12 +40,12 @@
 
     <!-- FATO_NIELSEN (bloco focal poroso) -->
     <rect x="132" y="108" width="112" height="46" fill="#242321" filter="url(#risoGrain)"/>
-    <rect x="132" y="108" width="112" height="46" fill="none" stroke="#181715" stroke-width="1.4"/>
+    <rect x="132" y="108" width="112" height="46" fill="none" stroke="#181715" stroke-width="0.9"/>
     <text x="188" y="127" text-anchor="middle" font-size="9" font-weight="600" fill="#f1ede4">FATO_NIELSEN</text>
     <text x="188" y="142" text-anchor="middle" font-size="7.5" fill="rgba(241,237,228,0.82)">vendas e share</text>
 
     <!-- FATO_MONITOR -->
-    <rect x="256" y="108" width="112" height="46" fill="rgba(24,21,16,0.05)" stroke="#181715" stroke-width="1.2"/>
+    <rect x="256" y="108" width="112" height="46" fill="rgba(24,21,16,0.05)" stroke="#181715" stroke-width="0.9"/>
     <text x="312" y="127" text-anchor="middle" font-size="9" font-weight="600" fill="#181715">FATO_MONITOR</text>
     <text x="312" y="142" text-anchor="middle" font-size="7.5" fill="#4e4b45">investimento mídia</text>
 

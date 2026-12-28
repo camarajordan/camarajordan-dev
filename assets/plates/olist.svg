@@ -38,7 +38,7 @@
 
     <!-- 3. Padronização SQL (bloco focal poroso) -->
     <rect x="24" y="162" width="154" height="50" fill="#242321" filter="url(#risoGrain)"/>
-    <rect x="24" y="162" width="154" height="50" fill="none" stroke="#181715" stroke-width="1.4"/>
+    <rect x="24" y="162" width="154" height="50" fill="none" stroke="#181715" stroke-width="0.9"/>
     <text x="101" y="183" text-anchor="middle" font-size="10" font-weight="600" fill="#f1ede4">Padronização SQL</text>
     <text x="101" y="199" text-anchor="middle" font-size="9" fill="rgba(241,237,228,0.84)">schema olistcsv</text>
 
@@ -46,7 +46,7 @@
     <line x1="178" y1="187" x2="216" y2="132" stroke="#181715" stroke-width="1" marker-end="url(#arr)"/>
 
     <!-- 4. Power BI (2 páginas) -->
-    <rect x="220" y="72" width="176" height="114" fill="rgba(24,21,16,0.03)" stroke="#181715" stroke-width="1.2"/>
+    <rect x="220" y="72" width="176" height="114" fill="rgba(24,21,16,0.03)" stroke="#181715" stroke-width="0.9"/>
     <line x1="220" y1="98" x2="396" y2="98" stroke="rgba(24,21,16,0.35)" stroke-width="0.9"/>
     <text x="308" y="89" text-anchor="middle" font-size="10.5" font-weight="600" fill="#181715">Power BI (2 páginas)</text>
     <text x="236" y="122" font-size="9.5" fill="#4e4b45">- Pedidos e Receita</text>

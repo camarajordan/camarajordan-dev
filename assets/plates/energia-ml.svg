@@ -48,22 +48,22 @@
     <text x="38" y="159" text-anchor="end" font-size="8.5" fill="#5c5850">base</text>
 
     <!-- Curva Real (ilustração conceitual da janela temporal) -->
-    <polyline fill="none" stroke="#181715" stroke-width="1.6"
+    <polyline fill="none" stroke="#181715" stroke-width="0.9"
       points="48,158 76,142 104,150 132,124 160,136 188,108 216,128 244,104 272,114 300,92 330,98 358,78 386,86 414,66 452,72"/>
 
     <!-- Curva Previsto (HistGradientBoosting) -->
-    <polyline fill="none" stroke="#4e6d8a" stroke-width="1.6" stroke-dasharray="4 3"
+    <polyline fill="none" stroke="#4e6d8a" stroke-width="0.9" stroke-dasharray="4 3"
       points="330,98 358,82 386,89 414,70 452,75"/>
 
     <!-- Legenda -->
-    <line x1="464" y1="68" x2="480" y2="68" stroke="#181715" stroke-width="1.6"/>
+    <line x1="464" y1="68" x2="480" y2="68" stroke="#181715" stroke-width="0.9"/>
     <text x="485" y="71" font-size="9.5" font-weight="600" fill="#181715">Real</text>
-    <line x1="464" y1="86" x2="480" y2="86" stroke="#4e6d8a" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <line x1="464" y1="86" x2="480" y2="86" stroke="#4e6d8a" stroke-width="0.9" stroke-dasharray="4 3"/>
     <text x="485" y="89" font-size="9.5" fill="#4e4b45">Previsto</text>
 
     <!-- Cartão focal poroso com métricas reais MAPE 2024 -->
     <rect x="48" y="226" width="468" height="26" fill="#242321" filter="url(#risoGrain)"/>
-    <rect x="48" y="226" width="468" height="26" fill="none" stroke="#181715" stroke-width="1.4"/>
+    <rect x="48" y="226" width="468" height="26" fill="none" stroke="#181715" stroke-width="0.9"/>
     <text x="60" y="242.5" font-size="9.5" fill="#f1ede4" font-weight="500">
       MAPE 2024 (HistGradientBoosting): NE 1,86% / N 1,96% / SE-CO 1,98% / S 2,99%
     </text>
