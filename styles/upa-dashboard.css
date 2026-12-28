@@ -1,7 +1,10 @@
 /* =====================================================================
-   Dashboard Interativo Web — UPA de Lagoa Santa (Base Anonimizada)
-   Estilização isolada sob .upa-dash (compatível com modal <dialog> e
-   página standalone, paper e dark mode). Zero overflow em 375px.
+   Dashboard Interativo Web — UPA de Lagoa Santa (Visual Fiel ao Power BI)
+   Estilização isolada sob .upa-dash (compatível com modal <dialog>,
+   página dedicada e standalone, nos temas paper e dark).
+   Duas sombras internas azuladas:
+   - Perfil A (azul-ciano): sidebar, pílulas de navegação e cards de filtro.
+   - Perfil B (azul-aço/royal): cartões de KPI e cartões de gráficos.
    ===================================================================== */
 
 .upa-embed-wrapper {
@@ -58,15 +61,19 @@
   border-bottom-color: var(--ink);
 }
 
-/* Container principal do painel (superfície clínica clara de alto contraste) */
+/* =====================================================================
+   Canvas externo do dashboard (superfície branca fiel ao Power BI)
+   ===================================================================== */
 .upa-dash {
   position: relative;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-variant-numeric: tabular-nums;
-  background: #F4F6F9;
-  color: #16202A;
-  border: 1px solid var(--hairline-strong, #B8BCC2);
-  padding: 14px;
+  background: #FFFFFF;
+  color: #252423;
+  border-radius: 16px !important;
+  border: 1px solid rgba(30, 80, 170, 0.14);
+  box-shadow: 0 4px 20px rgba(30, 80, 170, 0.06);
+  padding: 10px;
   box-sizing: border-box;
   width: 100%;
   max-width: 100%;
@@ -81,200 +88,402 @@
 
 .upa-dash-grid {
   display: grid;
-  grid-template-columns: 218px minmax(0, 1fr);
-  gap: 12px;
-  align-items: start;
+  grid-template-columns: 204px minmax(0, 1fr);
+  gap: 8px;
+  align-items: stretch;
 }
 
-/* Sidebar */
+/* =====================================================================
+   Perfil A — Sidebar e controles com sombra interna azul-ciano
+   ===================================================================== */
 .upa-sidebar {
   background: #FFFFFF;
-  border: 1px solid #D5DCE4;
-  padding: 14px 12px;
+  border-radius: 16px !important;
+  border: 1px solid rgba(46, 172, 223, 0.24);
+  box-shadow:
+    inset 0 0 18px 2px rgba(46, 172, 223, 0.28),
+    inset 0 0 6px 0 rgba(46, 172, 223, 0.16);
+  padding: 12px 10px 10px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
+  min-width: 0;
 }
 
+/* Cabeçalho com logo Hospital Lindouro Avelar */
 .upa-brand {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #E5EAF0;
+  gap: 8px;
+  padding: 2px 4px 4px;
 }
 
 .upa-brand-mark {
-  width: 30px;
-  height: 30px;
-  flex: 0 0 30px;
-  border: 1px solid #1B4F9C;
-  display: grid;
-  place-items: center;
-  background: #F2F6FC;
-}
-
-.upa-brand-mark svg {
-  width: 18px;
-  height: 18px;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
   display: block;
 }
 
-.upa-brand-name {
-  font-size: 10.5px;
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.02em;
-  color: #143A75;
+.upa-brand-mark svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.upa-brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.upa-brand-line {
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
 }
 
-.upa-brand-sub {
-  font-size: 10px;
-  color: #566370;
-  margin-top: 2px;
+.upa-brand-line--cyan {
+  color: #2EACDF;
 }
 
-/* Navegação entre páginas */
+.upa-brand-line--royal {
+  color: #1E50AA;
+}
+
+/* Botões de navegação em pílula (mantêm fundo branco com inner glow ciano) */
 .upa-nav {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .upa-nav-btn {
   appearance: none;
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  gap: 9px;
   width: 100%;
-  padding: 8px 10px;
+  padding: 8px 14px;
   font-family: inherit;
-  font-size: 12px;
+  font-size: 14.5px;
   font-weight: 500;
-  color: #24313E;
+  color: #4A4D52;
   background: #FFFFFF;
-  border: 1px solid #C9D2DC;
+  border-radius: 999px !important;
+  border: 1px solid rgba(46, 172, 223, 0.26);
+  box-shadow:
+    inset 0 0 14px 1px rgba(46, 172, 223, 0.28),
+    0 1px 2px rgba(30, 80, 170, 0.05);
   cursor: pointer;
-  text-align: left;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  text-align: center;
+  transition: border-color 150ms ease, box-shadow 150ms ease, color 150ms ease;
+}
+
+.upa-nav-btn svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  display: block;
 }
 
 .upa-nav-btn:hover {
-  background: #F2F6FC;
-  border-color: #1B4F9C;
+  border-color: rgba(46, 172, 223, 0.55);
+  box-shadow:
+    inset 0 0 16px 2px rgba(46, 172, 223, 0.36),
+    0 1px 3px rgba(30, 80, 170, 0.08);
+  color: #1E50AA;
 }
 
 .upa-nav-btn.is-active {
-  background: #1B4F9C;
-  border-color: #1B4F9C;
-  color: #FFFFFF;
+  background: #FFFFFF;
+  border-color: rgba(30, 80, 170, 0.42);
+  color: #1E50AA;
+  font-weight: 600;
+  box-shadow:
+    inset 0 0 16px 2px rgba(46, 172, 223, 0.40),
+    0 1px 4px rgba(30, 80, 170, 0.12);
 }
 
 .upa-nav-btn:focus-visible,
 .upa-select:focus-visible,
 .upa-clear-btn:focus-visible,
-.upa-chip:focus-visible {
-  outline: 2px solid #1B4F9C;
-  outline-offset: 1px;
+.upa-chip:focus-visible,
+.upa-legend-btn:focus-visible,
+.upa-scatter-legend-btn:focus-visible {
+  outline: 2px solid #1E50AA;
+  outline-offset: 2px;
 }
 
-/* Controles de filtro */
-.upa-filters {
+/* Seletor de Período estilo Power BI Between Slicer */
+.upa-period-box {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding-top: 6px;
-  border-top: 1px solid #E5EAF0;
+  gap: 6px;
+  padding: 2px 2px 4px;
 }
 
-.upa-field {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  min-width: 0;
-}
-
-.upa-field-label {
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #4A5866;
-}
-
-.upa-period-row {
+.upa-period-inputs {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 6px;
+}
+
+.upa-date-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid #CFD6DE;
+  border-radius: 3px !important;
+  padding-right: 4px;
+}
+
+.upa-date-field:hover {
+  border-color: #2EACDF;
+}
+
+.upa-date-select {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  width: 100%;
+  min-width: 0;
+  padding: 5px 18px 5px 6px;
+  font-family: inherit;
+  font-size: 11px;
+  color: #3D434A;
+  background: transparent;
+  background-image: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.upa-date-select::-ms-expand {
+  display: none;
+}
+
+.upa-date-select:focus-visible {
+  outline: 2px solid #1E50AA;
+  outline-offset: -1px;
+  border-radius: 2px;
+}
+
+.upa-date-icon {
+  position: absolute;
+  right: 5px;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  color: #8A939C;
+}
+
+/* Dual-thumb range slider fiel ao Between Slicer do Power BI */
+.upa-range-slider {
+  position: relative;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  margin: 0 2px;
+}
+
+.upa-range-track {
+  position: relative;
+  width: 100%;
+  height: 2.5px;
+  background: #C9CFD6;
+  border-radius: 999px !important;
+}
+
+.upa-range-fill {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background: #595959;
+  border-radius: 999px !important;
+}
+
+.upa-range-input {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  height: 22px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.upa-range-input::-webkit-slider-runnable-track {
+  height: 2.5px;
+  background: transparent;
+}
+
+.upa-range-input::-moz-range-track {
+  height: 2.5px;
+  background: transparent;
+}
+
+.upa-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 16px;
+  height: 16px;
+  margin-top: -7px;
+  border-radius: 50% !important;
+  background: #FFFFFF;
+  border: 2px solid #595959;
+  cursor: grab;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+  transition: border-color 120ms ease, transform 120ms ease;
+}
+
+.upa-range-input::-webkit-slider-thumb:hover {
+  border-color: #1E50AA;
+  transform: scale(1.08);
+}
+
+.upa-range-input::-webkit-slider-thumb:active {
+  cursor: grabbing;
+}
+
+.upa-range-input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 14px;
+  height: 14px;
+  border-radius: 50% !important;
+  background: #FFFFFF;
+  border: 2px solid #595959;
+  cursor: grab;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+  transition: border-color 120ms ease, transform 120ms ease;
+}
+
+.upa-range-input::-moz-range-thumb:hover {
+  border-color: #1E50AA;
+  transform: scale(1.08);
+}
+
+.upa-range-input:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid #1E50AA;
+  outline-offset: 2px;
+}
+
+.upa-range-input:focus-visible::-moz-range-thumb {
+  outline: 2px solid #1E50AA;
+  outline-offset: 2px;
+}
+
+/* Cards de slicer arredondados com inner glow ciano */
+.upa-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1 1 auto;
+}
+
+.upa-slicer-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 11px 12px 13px;
+  background: #FFFFFF;
+  border-radius: 18px !important;
+  border: 1px solid rgba(46, 172, 223, 0.22);
+  box-shadow:
+    inset 0 0 18px 2px rgba(46, 172, 223, 0.28),
+    inset 0 0 5px 0 rgba(46, 172, 223, 0.14);
+}
+
+.upa-slicer-label {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #3D434A;
+  line-height: 1.2;
 }
 
 .upa-select {
   appearance: auto;
   width: 100%;
   min-width: 0;
-  padding: 6px 8px;
+  padding: 5px 8px;
   font-family: inherit;
   font-size: 11.5px;
-  color: #16202A;
+  color: #3D434A;
   background: #FFFFFF;
-  border: 1px solid #C2CCD6;
+  border: 1px solid #CFD6DE;
+  border-radius: 3px !important;
   cursor: pointer;
 }
 
 .upa-select:hover {
-  border-color: #1B4F9C;
+  border-color: #2EACDF;
 }
 
+/* Botão pílula Limpar Filtros */
 .upa-clear-btn {
   appearance: none;
+  margin-top: auto;
   width: 100%;
-  padding: 7px 10px;
+  padding: 9px 12px;
   font-family: inherit;
-  font-size: 11.5px;
-  font-weight: 600;
-  color: #1B4F9C;
-  background: #F2F6FC;
-  border: 1px solid #9CB6DB;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #1E50AA;
+  background: #FFFFFF;
+  border-radius: 999px !important;
+  border: 1px solid rgba(30, 80, 170, 0.45);
+  box-shadow:
+    inset 0 0 16px 2px rgba(46, 172, 223, 0.42),
+    0 1px 3px rgba(30, 80, 170, 0.08);
   cursor: pointer;
-  transition: background-color 140ms ease, color 140ms ease, opacity 140ms ease;
+  transition: border-color 150ms ease, box-shadow 150ms ease, color 150ms ease, opacity 150ms ease;
 }
 
 .upa-clear-btn:hover:not(:disabled) {
-  background: #1B4F9C;
-  color: #FFFFFF;
-  border-color: #1B4F9C;
+  border-color: #1E50AA;
+  box-shadow:
+    inset 0 0 18px 2px rgba(46, 172, 223, 0.52),
+    0 2px 5px rgba(30, 80, 170, 0.14);
 }
 
 .upa-clear-btn:disabled {
-  color: #7D8996;
-  background: #F4F6F9;
-  border-color: #D5DCE4;
+  color: #3D434A;
+  border-color: rgba(46, 172, 223, 0.26);
+  box-shadow: inset 0 0 15px 1px rgba(46, 172, 223, 0.28);
+  opacity: 0.78;
   cursor: default;
 }
 
-/* Área principal */
+/* =====================================================================
+   Área principal — KPIs e Gráficos (Perfil B: inner glow azul-aço/royal)
+   ===================================================================== */
 .upa-main {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
   min-width: 0;
 }
 
-/* Barra de chips de filtros ativos */
+/* Barra de filtros ativos — só existe quando há filtros selecionados */
 .upa-active-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  min-height: 22px;
-  font-size: 11px;
-  color: #4A5866;
-}
-
-.upa-active-bar-hint {
-  font-size: 11px;
-  color: #566370;
+  padding: 2px 2px 0;
 }
 
 .upa-chip {
@@ -282,103 +491,124 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 3px 8px;
+  padding: 3px 10px;
   font-family: inherit;
   font-size: 11px;
   font-weight: 500;
-  color: #143A75;
-  background: #E8F0FA;
-  border: 1px solid #9CB6DB;
+  color: #1E50AA;
+  background: #FFFFFF;
+  border-radius: 999px !important;
+  border: 1px solid rgba(30, 80, 170, 0.28);
+  box-shadow: inset 0 0 10px rgba(46, 172, 223, 0.26);
   cursor: pointer;
 }
 
 .upa-chip:hover {
-  background: #D8E6F7;
+  border-color: #1E50AA;
+  box-shadow: inset 0 0 12px rgba(46, 172, 223, 0.38);
 }
 
 /* KPI Row */
 .upa-kpis {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
+  gap: 8px;
 }
 
 .upa-kpis--3 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.upa-kpis--3 .upa-kpi {
+  flex: 0 1 28%;
+  min-width: 170px;
 }
 
 .upa-kpi {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 94px;
+  padding: 12px 12px 12px 20px;
   background: #FFFFFF;
-  border: 1px solid #D5DCE4;
-  border-left: 3px solid #1B4F9C;
-  padding: 11px 13px;
+  border-radius: 14px !important;
+  border: 1px solid rgba(30, 80, 170, 0.16);
+  box-shadow:
+    inset 0 0 22px 2px rgba(30, 80, 170, 0.16),
+    inset 0 0 7px 0 rgba(30, 80, 170, 0.10),
+    0 1px 3px rgba(30, 80, 170, 0.05);
   min-width: 0;
+  cursor: default;
+}
+
+/* Barra vertical azul estilo New Card do Power BI */
+.upa-kpi::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 14%;
+  bottom: 14%;
+  width: 3.5px;
+  background: #1E50AA;
+  border-radius: 0 4px 4px 0 !important;
+  clip-path: polygon(0 0, 100% 7%, 100% 93%, 0 100%);
 }
 
 .upa-kpi-label {
-  font-size: 10.5px;
-  font-weight: 600;
-  color: #4A5866;
-  margin-bottom: 5px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  font-size: 12px;
+  font-weight: 500;
+  color: #252423;
+  line-height: 1.25;
+  margin-bottom: 4px;
+  min-height: 2.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .upa-kpi-value {
-  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
-  font-weight: 700;
-  line-height: 1.1;
-  color: #1B4F9C;
+  font-size: clamp(1.7rem, 2.5vw, 2.35rem);
+  font-weight: 500;
+  line-height: 1.08;
+  color: #1E50AA;
   letter-spacing: -0.02em;
-}
-
-.upa-kpi-sub {
-  margin-top: 4px;
-  font-size: 10.5px;
-  color: #606F7E;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 /* Cartões de gráfico */
 .upa-card {
   background: #FFFFFF;
-  border: 1px solid #D5DCE4;
+  border-radius: 14px !important;
+  border: 1px solid rgba(30, 80, 170, 0.16);
+  box-shadow:
+    inset 0 0 22px 2px rgba(30, 80, 170, 0.16),
+    inset 0 0 7px 0 rgba(30, 80, 170, 0.10),
+    0 1px 3px rgba(30, 80, 170, 0.05);
   padding: 12px 14px 10px;
   min-width: 0;
 }
 
-.upa-card-head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 4px 12px;
-  margin-bottom: 8px;
-}
-
 .upa-card-title {
-  margin: 0;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: #16202A;
-}
-
-.upa-card-hint {
-  font-size: 10.5px;
-  color: #606F7E;
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #252423;
+  line-height: 1.25;
 }
 
 .upa-chart-row {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-  gap: 12px;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: 8px;
 }
 
 .upa-chart-row--tempo {
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
 }
 
 .upa-svg-wrap {
@@ -396,7 +626,7 @@
 /* Estados interativos nos SVGs */
 .upa-interactive {
   cursor: pointer;
-  transition: opacity 150ms ease, transform 150ms ease;
+  transition: opacity 150ms ease;
 }
 
 .upa-interactive:hover {
@@ -413,15 +643,31 @@
 
 .upa-interactive.is-selected {
   stroke: #111820;
-  stroke-width: 1.5px;
+  stroke-width: 1.4px;
 }
 
-/* Donut + legenda interativa */
+/* Donut — Legenda à esquerda, rosca com callouts à direita */
 .upa-donut-layout {
   display: grid;
-  grid-template-columns: 162px minmax(0, 1fr);
-  gap: 12px;
+  grid-template-columns: 122px minmax(0, 1fr);
+  gap: 6px;
   align-items: center;
+}
+
+.upa-donut-legend-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-self: start;
+  padding-top: 2px;
+  min-width: 0;
+}
+
+.upa-donut-legend-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #3D434A;
+  margin-bottom: 1px;
 }
 
 .upa-donut-legend {
@@ -430,36 +676,36 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 3px;
 }
 
 .upa-legend-btn {
   appearance: none;
-  display: grid;
-  grid-template-columns: 10px minmax(0, 1fr) auto;
-  gap: 7px;
+  display: flex;
   align-items: center;
+  gap: 6px;
   width: 100%;
-  padding: 5px 6px;
+  padding: 2px 3px;
   font-family: inherit;
-  font-size: 11px;
-  color: #24313E;
+  font-size: 9.8px;
+  font-weight: 500;
+  color: #4A4D52;
   background: transparent;
-  border: 1px solid transparent;
+  border: 0;
+  border-radius: 4px;
   cursor: pointer;
   text-align: left;
-  transition: background-color 140ms ease, border-color 140ms ease, opacity 140ms ease;
+  transition: opacity 140ms ease, background-color 140ms ease;
 }
 
 .upa-legend-btn:hover {
-  background: #F4F6F9;
-  border-color: #D5DCE4;
+  background: rgba(30, 80, 170, 0.06);
 }
 
 .upa-legend-btn.is-active {
-  background: #E8F0FA;
-  border-color: #1B4F9C;
-  font-weight: 600;
+  background: rgba(30, 80, 170, 0.1);
+  color: #1E50AA;
+  font-weight: 700;
 }
 
 .upa-legend-btn.is-dimmed {
@@ -467,8 +713,10 @@
 }
 
 .upa-legend-dot {
-  width: 9px;
-  height: 9px;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50% !important;
   display: block;
 }
 
@@ -479,120 +727,63 @@
   white-space: nowrap;
 }
 
-.upa-legend-val {
-  font-size: 10.5px;
-  color: #4A5866;
-  white-space: nowrap;
-}
-
-/* Barras horizontais (Manchester) */
-.upa-hbars {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.upa-hbar-row {
-  appearance: none;
-  display: grid;
-  grid-template-columns: 112px minmax(0, 1fr) 54px;
-  gap: 8px;
-  align-items: center;
-  width: 100%;
-  padding: 2px 4px;
-  font-family: inherit;
-  background: transparent;
-  border: 1px solid transparent;
-  cursor: pointer;
-  text-align: left;
-  transition: opacity 150ms ease, background-color 140ms ease, border-color 140ms ease;
-}
-
-.upa-hbar-row:hover {
-  background: #F4F6F9;
-}
-
-.upa-hbar-row.is-active {
-  background: #EEF3FA;
-  border-color: #1B4F9C;
-}
-
-.upa-hbar-row.is-dimmed {
-  opacity: 0.28;
-}
-
-.upa-hbar-label {
-  font-size: 10px;
-  font-weight: 600;
-  color: #2C3946;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  text-align: right;
-}
-
-.upa-hbar-track {
-  position: relative;
-  height: 18px;
-  background: #F1F4F8;
-  border: 1px solid #E2E7EE;
-}
-
-.upa-hbar-fill {
-  height: 100%;
-  transition: width 220ms ease;
-}
-
-.upa-hbar-value {
-  font-size: 11px;
-  font-weight: 600;
-  color: #16202A;
-  text-align: right;
-  white-space: nowrap;
-}
-
-.upa-axis-ticks {
-  display: flex;
-  justify-content: space-between;
-  margin-left: 120px;
-  margin-right: 62px;
-  margin-top: 2px;
-  font-size: 9.5px;
-  color: #6B7785;
-}
-
-/* Legenda de formas do scatter */
+/* Legenda de formas do scatter (quebra limpa quando o card fica estreito) */
 .upa-scatter-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 14px;
-  margin-bottom: 6px;
-  font-size: 10.5px;
-  color: #364554;
+  align-items: center;
+  gap: 4px 10px;
+  margin-bottom: 4px;
 }
 
-.upa-scatter-legend-item {
+.upa-scatter-legend-btn {
+  appearance: none;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
+  padding: 2px 3px;
+  font-family: inherit;
+  font-size: 9.4px;
+  font-weight: 500;
+  color: #4A4D52;
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 140ms ease, background-color 140ms ease;
 }
 
-/* Rodapé de conformidade */
+.upa-scatter-legend-btn:hover {
+  background: rgba(30, 80, 170, 0.06);
+}
+
+.upa-scatter-legend-btn.is-active {
+  background: rgba(30, 80, 170, 0.1);
+  color: #1E50AA;
+  font-weight: 700;
+}
+
+.upa-scatter-legend-btn.is-dimmed {
+  opacity: 0.35;
+}
+
+/* Rodapé discreto de conformidade */
 .upa-footer {
-  margin-top: 10px;
-  padding-top: 8px;
-  border-top: 1px solid #D5DCE4;
+  margin-top: 8px;
+  padding: 7px 6px 2px;
+  border-top: 1px solid rgba(30, 80, 170, 0.12);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 6px 14px;
   font-size: 10.5px;
-  color: #566370;
+  color: #6B7785;
 }
 
 .upa-footer a {
-  color: #1B4F9C;
+  color: #1E50AA;
   text-decoration: none;
   font-weight: 500;
 }
@@ -602,7 +793,7 @@
   text-decoration: underline;
 }
 
-/* Tooltip dentro do .upa-dash (funciona inclusive dentro de <dialog> top-layer) */
+/* Tooltip flutuante (funciona inclusive dentro de <dialog> top-layer) */
 .upa-tooltip {
   position: fixed;
   z-index: 9999;
@@ -612,7 +803,9 @@
   padding: 8px 10px;
   font-size: 11px;
   line-height: 1.45;
-  border: 1px solid #3A4654;
+  border-radius: 6px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
   max-width: 240px;
   opacity: 0;
   transform: translate3d(0, 0, 0);
@@ -637,24 +830,39 @@
   color: #566370;
 }
 
-/* Responsividade */
+/* =====================================================================
+   Responsividade
+   ===================================================================== */
 @media (max-width: 980px) {
   .upa-dash-grid {
     grid-template-columns: 1fr;
   }
 
-  .upa-sidebar {
-    gap: 10px;
-  }
-
   .upa-nav {
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
   }
 
   .upa-filters {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px 10px;
+    gap: 8px;
+  }
+
+  .upa-clear-btn {
+    grid-column: 1 / -1;
+    margin-top: 2px;
+  }
+
+  .upa-kpis--3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .upa-kpis--3 .upa-kpi {
+    min-width: 0;
   }
 
   .upa-chart-row,
@@ -665,44 +873,78 @@
 
 @media (max-width: 640px) {
   .upa-dash {
-    padding: 10px;
+    padding: 8px;
+    border-radius: 14px !important;
   }
 
-  .upa-kpi-label {
-    white-space: normal;
-    line-height: 1.25;
+  .upa-sidebar {
+    padding: 10px 9px;
+    border-radius: 14px !important;
   }
 
-  .upa-kpis,
-  .upa-kpis--3 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+  .upa-nav-btn,
+  .upa-clear-btn {
+    font-size: 13px;
+    padding: 8px 10px;
   }
 
   .upa-filters {
     grid-template-columns: 1fr;
   }
 
+  .upa-kpis,
+  .upa-kpis--3 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .upa-kpi {
+    min-height: 78px;
+    padding: 10px 10px 10px 16px;
+  }
+
+  .upa-kpi::before {
+    left: 7px;
+    width: 3px;
+  }
+
+  .upa-kpi-label {
+    font-size: 11px;
+  }
+
+  .upa-kpi-value {
+    font-size: 1.45rem;
+  }
+
+  .upa-kpis--3 .upa-kpi:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .upa-card {
+    padding: 10px 10px 8px;
+  }
+
   .upa-donut-layout {
     grid-template-columns: 1fr;
-    justify-items: center;
+    gap: 6px;
   }
 
   .upa-donut-legend {
-    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 8px;
   }
 
-  .upa-hbar-row {
-    grid-template-columns: 92px minmax(0, 1fr) 48px;
-  }
-
-  .upa-axis-ticks {
-    margin-left: 100px;
-    margin-right: 56px;
+  .upa-scatter-legend {
+    flex-wrap: wrap;
+    gap: 4px 10px;
   }
 }
 
-/* Página standalone */
+/* =====================================================================
+   Página standalone
+   ===================================================================== */
 .upa-standalone-body {
   margin: 0;
   min-height: 100vh;
