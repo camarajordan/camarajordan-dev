@@ -8,6 +8,7 @@
           id: 'energia-datalake',
           archived: false,
           caseStudy: true,
+          plate: './assets/plates/energia-datalake.svg',
           year: '2026/1',
           title: 'Energia & Clima — Data Lake Medalhão (AWS) + Estudo de Caso',
           area: 'Big Data Analytics & AWS',
@@ -191,6 +192,7 @@
           id: 'energia-ml',
           archived: false,
           caseStudy: true,
+          plate: './assets/plates/energia-ml.svg',
           year: '2026/2',
           title: 'Energia & Clima — Modelagem Preditiva (ML) + Estudo de Caso',
           area: 'Machine Learning',
@@ -361,6 +363,7 @@
           id: 'eixo3-bi',
           archived: false,
           caseStudy: true,
+          plate: './assets/plates/eixo3-bi.svg',
           year: '2025/1',
           title: 'Grupo Petrópolis — Data Warehouse & Business Intelligence',
           area: 'BI & Dashboards',
@@ -512,6 +515,7 @@
           id: 'eixo3-saude',
           archived: false,
           caseStudy: true,
+          plate: './assets/plates/eixo3-saude.svg',
           year: '2025/2',
           title: 'Saúde — BI Operacional da UPA de Lagoa Santa',
           area: 'TI em Saúde',
@@ -631,6 +635,7 @@
           id: 'olist',
           archived: false,
           caseStudy: true,
+          plate: './assets/plates/olist.svg',
           year: '2024/1',
           title: 'Olist — Análise de Vendas com SQL e Power BI',
           area: 'Dados & SQL',
@@ -792,6 +797,7 @@
           id: 'eixo2-bd',
           archived: false,
           caseStudy: true,
+          plate: './assets/plates/eixo2-bd.svg',
           year: '2024/2',
           title: 'Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)',
           area: 'Dados & SQL',
@@ -902,6 +908,7 @@
           id: 'combustiveis-anp',
           archived: false,
           caseStudy: true,
+          plate: './assets/plates/combustiveis-anp.svg',
           year: '2023/1',
           title: 'Combustíveis — ETL e Análise Comparativa de Preços (ANP)',
           area: 'Dados & SQL',
@@ -1229,7 +1236,9 @@
 
   catalogBody.addEventListener('click', function (event) {
     if (event.target.closest('[data-open-case]') || event.target.closest('a')) return;
-    const button = event.target.closest('button[data-toggle-row]');
+    const row = event.target.closest('tr.cat-row');
+    if (!row) return;
+    const button = row.querySelector('button[data-toggle-row]');
     if (!button) return;
     const id = button.dataset.toggleRow;
     catalogState.expandedId = catalogState.expandedId === id ? null : id;
@@ -1482,6 +1491,115 @@
     observer.observe(hero);
   }
 
+  function initMedallion() {
+    const stages = Array.from(document.querySelectorAll('.m-stage'));
+    const stageLinks = Array.from(document.querySelectorAll('.m-link'));
+    const readout = document.getElementById('medallionReadout');
+    if (!readout || !stages.length || !stageLinks.length) return;
+
+    let activeStage = 'silver';
+    const stageOrder = ['fontes', 'bronze', 'silver', 'gold', 'consumo'];
+    const stageSpecs = {
+      fontes: {
+        camada: '01 Fontes (ONS, INMET e IBGE)',
+        formato: 'Parquet e tabelas públicas',
+        particao: 'Extração anual via Arrow em memória',
+        servicos: 'Python, BigQuery, CloudShell',
+        qualidade: 'Validação de dicionários e schema na entrada'
+      },
+      bronze: {
+        camada: '02 Bronze (Raw)',
+        formato: 'Parquet e CSV originais imutáveis',
+        particao: 'bronze/<fonte>/ano=YYYY/',
+        servicos: 'Amazon S3 (raw)',
+        qualidade: 'Preservação integral de 9 anos (2016 a 2024)'
+      },
+      silver: {
+        camada: '03 Silver (Curated)',
+        formato: 'Apache Parquet (Snappy)',
+        particao: 'year=YYYY/month=MM/',
+        servicos: 'AWS Glue (PySpark), Crawler',
+        qualidade: 'Lean Silver: UTC para America/Sao_Paulo e agregação diária'
+      },
+      gold: {
+        camada: '04 Gold (Analytics)',
+        formato: 'Constelação de Fatos (Athena)',
+        particao: 'CTAS 2016 + backfill anual 2017–2024',
+        servicos: 'Amazon Athena, Glue Catalog',
+        qualidade: '3 dimensões, 4 fatos e 2 tabelas analíticas (1 a 5,6 s)'
+      },
+      consumo: {
+        camada: '05 Consumo BI/ML',
+        formato: 'Modelo Power BI e features diárias',
+        particao: 'Leitura particionada na Gold',
+        servicos: 'Power BI, Python, scikit-learn',
+        qualidade: 'Painel integrado (Eixo 4) e previsão de carga (Eixo 5)'
+      }
+    };
+
+    function renderMedallion() {
+      const spec = stageSpecs[activeStage];
+      stages.forEach(stage => stage.classList.toggle('is-active', stage.dataset.stage === activeStage));
+      stageLinks.forEach(link => {
+        const selected = link.dataset.stage === activeStage;
+        link.classList.toggle('is-active', selected);
+        link.setAttribute('aria-selected', String(selected));
+        link.tabIndex = selected ? 0 : -1;
+      });
+      readout.innerHTML =
+        `<div><strong>Camada &amp; Formato</strong>${spec.camada} — ${spec.formato}</div>` +
+        `<div><strong>Particionamento</strong>${spec.particao}</div>` +
+        `<div><strong>Serviços AWS</strong>${spec.servicos}</div>` +
+        `<div><strong>Regra de Qualidade</strong>${spec.qualidade}</div>`;
+    }
+
+    function selectStage(stage) {
+      if (!stageSpecs[stage]) return;
+      activeStage = stage;
+      renderMedallion();
+    }
+
+    stages.forEach(stage => {
+      stage.addEventListener('click', () => selectStage(stage.dataset.stage));
+      stage.addEventListener('keydown', function (event) {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        selectStage(stage.dataset.stage);
+      });
+    });
+
+    stageLinks.forEach(link => {
+      link.addEventListener('click', () => selectStage(link.dataset.stage));
+      link.addEventListener('keydown', function (event) {
+        const currentIndex = stageOrder.indexOf(link.dataset.stage);
+        if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          const next = stageOrder[(currentIndex + 1) % stageOrder.length];
+          selectStage(next);
+          const nextBtn = stageLinks.find(btn => btn.dataset.stage === next);
+          if (nextBtn) nextBtn.focus();
+        } else if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          const prev = stageOrder[(currentIndex - 1 + stageOrder.length) % stageOrder.length];
+          selectStage(prev);
+          const prevBtn = stageLinks.find(btn => btn.dataset.stage === prev);
+          if (prevBtn) prevBtn.focus();
+        }
+      });
+    });
+
+    if (site.paper && typeof site.paper.getRisoUrl === 'function') {
+      const theme = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'paper';
+      const url = site.paper.getRisoUrl(theme);
+      document.querySelectorAll('#matRisoImg, [data-riso-img]').forEach(image => {
+        image.setAttribute('href', url);
+      });
+    }
+
+    renderMedallion();
+  }
+
+  initMedallion();
   renderFilters();
   renderCatalog();
   site.app = { openCase, openResume, closeSheets };

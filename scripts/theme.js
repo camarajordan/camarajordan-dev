@@ -29,6 +29,12 @@
     });
     meta.content = colorScheme || 'light dark';
     site.paper.setTheme(mode);
+    if (typeof site.paper.getRisoUrl === 'function') {
+      const risoUrl = site.paper.getRisoUrl(mode);
+      document.querySelectorAll('#matRisoImg, [data-riso-img]').forEach(image => {
+        image.setAttribute('href', risoUrl);
+      });
+    }
   }
 
   function choose(theme) {
