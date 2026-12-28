@@ -1,0 +1,41 @@
+name: Sync Portfolio Cases
+
+on:
+  repository_dispatch:
+    types: [project-updated]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout camarajordan-dev
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run sync_projects.py
+        env:
+          PORTFOLIO_SYNC_TOKEN: ${{ secrets.PORTFOLIO_SYNC_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_projects.py
+
+      - name: Commit and push updates if changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nenhuma alteracao nos estudos de caso sincronizados."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/synced-projects.js assets/
+          git commit -m "chore(sync): atualiza estudos de caso sincronizados"
+          git push origin main

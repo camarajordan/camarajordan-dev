@@ -1145,6 +1145,15 @@
         }
       ];
 
+  // Override híbrido: projetos sincronizados via scripts/sync_projects.py
+  if (site.syncedProjects) {
+    projects.forEach((item, index) => {
+      if (site.syncedProjects[item.id]) {
+        projects[index] = Object.assign({}, item, site.syncedProjects[item.id]);
+      }
+    });
+  }
+
   const areas = ['Todos', 'Dados & SQL', 'BI & Dashboards', 'Cloud & AWS', 'Machine Learning', 'TI em Saúde', 'Web & Sistemas'];
   const catalogState = { area: 'Todos', search: '', showArchived: false, expandedId: null };
   const filterStrip = document.getElementById('filterStrip');
@@ -1275,7 +1284,9 @@
   function openCase(id) {
     const project = projects.find(item => item.id === id);
     if (!project) return;
-    const downloads = site.projectDownloads && site.projectDownloads[project.id] || [];
+    const downloads = (site.syncedDownloads && site.syncedDownloads[project.id])
+      || (site.projectDownloads && site.projectDownloads[project.id])
+      || [];
     if (project.caseStudy && downloads.length === 0) {
       console.error(`Missing downloads manifest for case study: ${project.id}`);
     }
@@ -1347,13 +1358,15 @@
         ? 'target="_blank" rel="noopener noreferrer"'
         : `download="${fileName}"`;
       const size = Number.isFinite(item.size) ? ` (${formatFileSize(item.size)})` : '';
+      const isZip = /\.zip$/i.test(item.fileName || '');
+      const actionLabel = item.external ? (isZip ? 'baixar ZIP ↗' : 'baixar ↗') : 'baixar ↓';
       return `<li><a class="case-download-link" href="${href}" ${linkAttributes}>` +
         `<span class="case-download-copy">` +
           `<span class="case-download-type">${escapeHtml(item.kind)}</span>` +
           `<span class="case-download-title">${escapeHtml(item.label)}</span>` +
           `<span class="case-download-meta">${fileName}${size}</span>` +
         `</span>` +
-        `<span class="case-download-action">${item.external ? 'baixar ZIP ↗' : 'baixar ↓'}</span>` +
+        `<span class="case-download-action">${actionLabel}</span>` +
       `</a></li>`;
     }).join('');
     const downloadsSection = downloads.length
