@@ -202,7 +202,7 @@ def build_page_html(project_id: str, slug: str, meta: dict) -> str:
         <a href="https://github.com/camarajordan" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://linkedin.com/in/camarajordan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://camarajordan.dev" target="_blank" rel="noopener noreferrer">camarajordan.dev</a>
-        <a href="mailto:contato@camarajordan.dev">E-mail</a>
+        <a href="mailto:jordanmachadocamara@gmail.com">E-mail</a>
         <a href="#topo">( voltar ao topo ↑ )</a>
       </nav>
     </div>
