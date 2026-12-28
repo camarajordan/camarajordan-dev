@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ignite — Jordan Câmara</title>
+  <meta name="description" content="Repositório público de um gerador de sites estáticos para desenvolvedores Swift.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://camarajordan.dev/projetos/ignite/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Ignite — Jordan Câmara">
+  <meta property="og:description" content="Repositório público de um gerador de sites estáticos para desenvolvedores Swift.">
+  <meta property="og:url" content="https://camarajordan.dev/projetos/ignite/">
+  <meta property="og:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ignite — Jordan Câmara">
+  <meta name="twitter:description" content="Repositório público de um gerador de sites estáticos para desenvolvedores Swift.">
+  <meta name="twitter:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('color-scheme');
+      document.documentElement.dataset.theme = savedScheme === 'dark'
+        ? 'dark'
+        : savedScheme === 'light'
+          ? 'paper'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'paper';
+    } catch (error) {
+      document.documentElement.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'paper';
+    }
+  </script>
+  <link rel="stylesheet" href="../../styles/tokens.css">
+  <link rel="stylesheet" href="../../styles/base.css">
+  <link rel="stylesheet" href="../../styles/components.css?v=20261228b">
+</head>
+<body id="topo">
+  <a href="#projectPageRoot" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
+
+  <header class="topbar is-scrolled" id="topbar">
+    <div class="wrap topbar-inner">
+      <a href="../../index.html" class="brand-link">Jordan Câmara</a>
+      <nav class="topbar-nav" aria-label="Navegação principal">
+        <a href="../../index.html#projetos">Projetos</a>
+        <a href="../../index.html#faculdade">Faculdade</a>
+        <a href="../../index.html#sobre">Sobre</a>
+        <a href="../../index.html#curriculo">Currículo</a>
+        <button type="button" id="themeToggleTop">( escuro )</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-page-main">
+    <div class="wrap">
+      <div class="project-breadcrumb">
+        <a href="../../index.html#projetos">← Voltar aos projetos</a>
+        <span>Projeto / Web &amp; Sistemas</span>
+      </div>
+      <div id="projectPageRoot" data-project-id="ignite">
+        <div class="case-layout case-layout--article">
+          <article class="case-story">
+            <header class="case-intro">
+              <h1 class="sheet-title">Ignite</h1>
+              <p class="case-summary">Repositório público de um gerador de sites estáticos para desenvolvedores Swift.</p>
+            </header>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <canvas id="footerDebossCanvas" class="footer-deboss-canvas" role="img" aria-label="Jordan Câmara prensado em baixo-relevo seco no papel carvão"></canvas>
+    <div class="wrap footer-inner">
+      <span>© 2026 Jordan Câmara. HTML, CSS e JavaScript puro</span>
+      <nav class="footer-links" aria-label="Links de contato">
+        <a href="https://github.com/camarajordan" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/camarajordan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://camarajordan.dev" target="_blank" rel="noopener noreferrer">camarajordan.dev</a>
+        <a href="mailto:contato@camarajordan.dev">E-mail</a>
+        <a href="#topo">( voltar ao topo ↑ )</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script defer src="../../scripts/paper.js?v=20261228b"></script>
+  <script defer src="../../scripts/theme.js?v=20261228b"></script>
+  <script defer src="../../scripts/project-downloads.js?v=20261228b"></script>
+  <script defer src="../../scripts/synced-projects.js?v=20261228b"></script>
+  <script defer src="../../scripts/projects-data.js?v=20261228b"></script>
+  <script defer src="../../scripts/case-renderer.js?v=20261228b"></script>
+</body>
+</html>

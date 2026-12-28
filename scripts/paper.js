@@ -318,9 +318,10 @@
     const activeImage = `url("${active.url}")`;
     root.style.setProperty('--paper-image', activeImage);
     document.body.style.backgroundImage = activeImage;
-    document.getElementById('topbar').style.backgroundImage = activeImage;
-    document.getElementById('caseSheet').style.backgroundImage = activeImage;
-    document.getElementById('resumeSheet').style.backgroundImage = activeImage;
+    ['topbar', 'caseSheet', 'resumeSheet'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.style.backgroundImage = activeImage;
+    });
     document.querySelectorAll('.light-section').forEach(section => section.style.setProperty('--paper-image', light));
     document.querySelectorAll('.site-footer').forEach(section => section.style.setProperty('--paper-image', dark));
   }

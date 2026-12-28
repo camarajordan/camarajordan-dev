@@ -166,6 +166,8 @@ def main() -> int:
     ]
     OUT_JS.write_text("\n".join(js_lines), encoding="utf-8")
     print(f"[DONE] Gerado {OUT_JS.relative_to(ROOT)} com {len(synced_projects)} projeto(s) sincronizado(s).")
+    import generate_project_pages
+    generate_project_pages.main()
     return 0
 
 
