@@ -214,6 +214,9 @@ def build_page_html(project_id: str, slug: str, meta: dict) -> str:
   <script defer src="../../scripts/synced-projects.js?v={CACHE_VER}"></script>
   <script defer src="../../scripts/projects-data.js?v={CACHE_VER}"></script>{extra_js}
   <script defer src="../../scripts/case-renderer.js?v={CACHE_VER}"></script>
+  <!-- Simple Analytics (privacy-first, sem cookies) -->
+  <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>
 </html>
 """
