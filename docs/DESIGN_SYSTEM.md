@@ -11,9 +11,9 @@ A preferência inicial respeita o sistema operacional e pode ser alternada entre
 ## Tipografia
 
 Toda a interface usa `Helvetica Neue`, `Helvetica` e `Arial` como fallbacks (com fonte monoespaçada apenas nos blocos reais de `<pre><code>` dentro dos estudos de caso). O hero apresenta:
-- Nome `Jordan Câmara` e 4 especialidades prensados em baixo-relevo seco (blind deboss).
-- Frase central `"Uma coleção de coisas que fiz."` em duas linhas prensadas no vão livre central do hero, mantendo a mesma luz/sombra física do nome.
-- Uma única frase de apoio em caixa normal na base do hero com acabamento letterpress (`v3.2`).
+- Nome `Jordan Câmara` e 4 especialidades prensados em baixo-relevo seco (blind deboss) no topo do papel.
+- Título principal grande `"Uma coleção de / coisas que fiz."` em Helvetica Neue com acabamento letterpress (`v3.2`).
+- Faixa marquee horizontal contínua de borda a borda (`@keyframes hero-marquee`, track duplicado deslocando `-50%`) alternando duas frases curtas com o monograma vetorial `ĉ` (`assets/logo-c-hat.svg`) como separador.
 
 Cantos são quadrados (`border-radius: 0`).
 

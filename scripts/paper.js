@@ -261,9 +261,7 @@
 
   function drawHero(theme) {
     const paper = ensurePaper(theme);
-    const heroForeground = document.querySelector('.hero-foreground');
-    const fgHeight = heroForeground ? heroForeground.getBoundingClientRect().height : 180;
-    renderDeboss(document.getElementById('heroDebossCanvas'), paper, theme, function (context, width, height) {
+    renderDeboss(document.getElementById('heroDebossCanvas'), paper, theme, function (context, width) {
       const mobile = width < 640;
       const maxWidth = width * (mobile ? 0.94 : 0.96);
       let nameSize = Math.min(width * 0.145, mobile ? 68 : 174);
@@ -293,33 +291,6 @@
         context.fillText(pair[0], x, y);
         context.fillText(pair[1], x, y + specialtySize * 1.12);
       });
-
-      // Frase central prensada em baixo-relevo seco no vão livre do Hero
-      const specialtiesBottom = startY + (mobile ? rowGap : 0) + specialtySize * 1.8;
-      const bottomLimit = height - fgHeight - (mobile ? 18 : 26);
-      const availableGap = bottomLimit - specialtiesBottom;
-      if (availableGap >= (mobile ? 90 : 110)) {
-        const line1 = 'Uma coleção de';
-        const line2 = 'coisas que fiz.';
-        let statementSize = mobile
-          ? Math.min(width * 0.088, availableGap * 0.27, 42)
-          : Math.min(width * 0.052, availableGap * 0.28, 74);
-        const stmtTrackingFactor = -0.024;
-        const maxLineWidth = width * (mobile ? 0.88 : 0.78);
-        context.font = `300 ${statementSize}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
-        const w1 = context.measureText(line1).width + statementSize * stmtTrackingFactor * (line1.length - 1);
-        const w2 = context.measureText(line2).width + statementSize * stmtTrackingFactor * (line2.length - 1);
-        const widest = Math.max(w1, w2);
-        if (widest > maxLineWidth) statementSize *= maxLineWidth / widest;
-        const stmtTracking = statementSize * stmtTrackingFactor;
-        const lineHeight = statementSize * 1.12;
-        const blockCenterY = specialtiesBottom + availableGap * 0.48;
-        context.font = `300 ${statementSize}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
-        context.textAlign = 'left';
-        context.textBaseline = 'middle';
-        drawTrackedText(context, line1, width / 2, blockCenterY - lineHeight / 2, stmtTracking);
-        drawTrackedText(context, line2, width / 2, blockCenterY + lineHeight / 2, stmtTracking);
-      }
     });
   }
 
