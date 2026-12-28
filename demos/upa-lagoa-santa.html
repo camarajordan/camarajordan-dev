@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UPA Lagoa Santa — Painel Interativo Anonimizado | Jordan Câmara</title>
+  <meta name="description" content="Painel interativo operacional da UPA de Lagoa Santa (2024) sobre base 100% anonimizada conforme ISO/IEC 20889:2018 e LGPD.">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/upa-dashboard.css">
+</head>
+<body class="upa-standalone-body">
+  <main class="upa-standalone-shell">
+    <header class="upa-standalone-top">
+      <div>
+        <div class="upa-standalone-kicker">Jordan Câmara / TI em Saúde / Demonstração Interativa</div>
+        <h1>Saúde — BI Operacional da UPA de Lagoa Santa (2024)</h1>
+      </div>
+      <a class="upa-standalone-back" href="../index.html#projetos">← Voltar ao portfólio</a>
+    </header>
+
+    <div id="upaStandaloneMount"></div>
+  </main>
+
+  <script src="../scripts/upa-dashboard.js"></script>
+  <script>
+    if (window.CamaraSite && typeof window.CamaraSite.mountUpaDashboard === 'function') {
+      window.CamaraSite.mountUpaDashboard(document.getElementById('upaStandaloneMount'), {
+        dataUrl: '../data/upa-lagoa-santa-cube.json',
+        fullscreenUrl: ''
+      });
+    }
+  </script>
+</body>
+</html>

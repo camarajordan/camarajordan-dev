@@ -1335,32 +1335,57 @@
           `<p class="case-presentation-fallback">Se a apresentação não carregar aqui, <a href="${project.apresentacao.url}" target="_blank" rel="noopener noreferrer">abra em uma nova aba</a>.</p>` +
         `</details>`
       : '';
-    const embedPowerBI = project.embedPowerBI
-      ? (project.embedPowerBI.url
-          ? `<details class="case-presentation">` +
-              `<summary>${project.embedPowerBI.titulo}</summary>` +
-              (Array.isArray(project.embedPowerBI.dicas) && project.embedPowerBI.dicas.length
-                ? `<ul class="case-bullets">${project.embedPowerBI.dicas.map(tip => `<li>${tip}</li>`).join('')}</ul>`
-                : '') +
-              `<div class="case-presentation-frame"><iframe src="${project.embedPowerBI.url}" title="${project.embedPowerBI.titulo}" loading="lazy" allowfullscreen="true"></iframe></div>` +
-              `<p class="case-presentation-fallback">Se o painel não carregar aqui, <a href="${project.embedPowerBI.url}" target="_blank" rel="noopener noreferrer">abra em uma nova aba →</a></p>` +
-            `</details>`
-          : `<div class="case-embed-slot" id="case-embed-slot">` +
-              `<p class="case-embed-slot-label">Embed Power BI</p>` +
-              `<p class="case-embed-slot-title">${project.embedPowerBI.titulo}</p>` +
-              `<p class="case-embed-slot-note">${project.embedPowerBI.nota}</p>` +
-            `</div>`)
-      : '';
+    const hasInteractiveUpa = project.id === 'eixo3-saude' && typeof site.mountUpaDashboard === 'function';
+    const embedPowerBI = hasInteractiveUpa
+      ? `<div class="upa-embed-wrapper" id="case-embed-slot">` +
+          `<div class="upa-embed-header">` +
+            `<div>` +
+              `<p class="upa-embed-label">Demonstração interativa (Web)</p>` +
+              `<p class="upa-embed-title">Painel operacional anonimizado (ISO/IEC 20889:2018)</p>` +
+            `</div>` +
+            `<a class="upa-embed-fullscreen-link" href="./demos/upa-lagoa-santa.html" target="_blank" rel="noopener noreferrer">Abrir em tela cheia ↗</a>` +
+          `</div>` +
+          `<p class="upa-embed-note">Versão web interativa alimentada pelo cubo agregado da base 100% anonimizada (zero registros de pacientes, 172 médicos sintéticos e 0% de deriva nos KPIs). O modelo Power BI original em Power Query M e DAX segue documentado acima e no repositório.</p>` +
+          `<div id="upaInteractiveMount"></div>` +
+        `</div>`
+      : project.embedPowerBI
+        ? (project.embedPowerBI.url
+            ? `<details class="case-presentation">` +
+                `<summary>${project.embedPowerBI.titulo}</summary>` +
+                (Array.isArray(project.embedPowerBI.dicas) && project.embedPowerBI.dicas.length
+                  ? `<ul class="case-bullets">${project.embedPowerBI.dicas.map(tip => `<li>${tip}</li>`).join('')}</ul>`
+                  : '') +
+                `<div class="case-presentation-frame"><iframe src="${project.embedPowerBI.url}" title="${project.embedPowerBI.titulo}" loading="lazy" allowfullscreen="true"></iframe></div>` +
+                `<p class="case-presentation-fallback">Se o painel não carregar aqui, <a href="${project.embedPowerBI.url}" target="_blank" rel="noopener noreferrer">abra em uma nova aba →</a></p>` +
+              `</details>`
+            : `<div class="case-embed-slot" id="case-embed-slot">` +
+                `<p class="case-embed-slot-label">Embed Power BI</p>` +
+                `<p class="case-embed-slot-title">${project.embedPowerBI.titulo}</p>` +
+                `<p class="case-embed-slot-note">${project.embedPowerBI.nota}</p>` +
+              `</div>`)
+        : '';
     const downloadItems = downloads.map(item => {
-      const href = escapeHtml(item.href);
       const fileName = escapeHtml(item.fileName);
+      const size = Number.isFinite(item.size) ? ` (${formatFileSize(item.size)})` : '';
+      if (item.requestOnly || !item.href) {
+        const waText = encodeURIComponent(`Olá Jordan, gostaria de solicitar o arquivo "${item.fileName}" do projeto "${project.title}".`);
+        const waHref = `https://wa.me/5531971601204?text=${waText}`;
+        return `<li><div class="case-download-row case-download-row--request">` +
+          `<span class="case-download-copy">` +
+            `<span class="case-download-type">${escapeHtml(item.kind)}</span>` +
+            `<span class="case-download-title">${escapeHtml(item.label)}</span>` +
+            `<span class="case-download-meta">${fileName}${size}</span>` +
+          `</span>` +
+          `<a class="case-download-request" href="${waHref}" target="_blank" rel="noopener noreferrer">Solicitar via WhatsApp (31) 97160-1204 ↗</a>` +
+        `</div></li>`;
+      }
+      const href = escapeHtml(item.href);
       const linkAttributes = item.external
         ? 'target="_blank" rel="noopener noreferrer"'
         : `download="${fileName}"`;
-      const size = Number.isFinite(item.size) ? ` (${formatFileSize(item.size)})` : '';
       const isZip = /\.zip$/i.test(item.fileName || '');
       const actionLabel = item.external ? (isZip ? 'baixar ZIP ↗' : 'baixar ↗') : 'baixar ↓';
-      return `<li><a class="case-download-link" href="${href}" ${linkAttributes}>` +
+      return `<li><a class="case-download-link case-download-link--primary" href="${href}" ${linkAttributes}>` +
         `<span class="case-download-copy">` +
           `<span class="case-download-type">${escapeHtml(item.kind)}</span>` +
           `<span class="case-download-title">${escapeHtml(item.label)}</span>` +
@@ -1372,7 +1397,7 @@
     const downloadsSection = downloads.length
       ? `<section class="case-section case-downloads" id="case-downloads" aria-labelledby="case-downloads-heading">` +
           `<h3 id="case-downloads-heading" class="case-section-title">Arquivos para inspeção</h3>` +
-          `<p class="case-summary">Entregas e materiais visuais deste período. Bases brutas não foram adicionadas; dependências específicas só serão incluídas se forem necessárias para abrir algum PBIX.</p>` +
+          `<p class="case-summary">Apenas a entrega final (documento executivo) fica disponível para download direto. Os demais arquivos intermediários, apresentações e painéis .pbix podem ser solicitados via WhatsApp (31) 97160-1204.</p>` +
           `<ul class="case-download-list">${downloadItems}</ul>` +
         `</section>`
       : '';
@@ -1454,6 +1479,15 @@
       `</div>`;
 
     document.getElementById('closeCaseBottom').addEventListener('click', closeSheets);
+    if (hasInteractiveUpa) {
+      const mount = document.getElementById('upaInteractiveMount');
+      if (mount) {
+        site.mountUpaDashboard(mount, {
+          dataUrl: './data/upa-lagoa-santa-cube.json',
+          fullscreenUrl: './demos/upa-lagoa-santa.html'
+        });
+      }
+    }
     if (resumeSheet.open) resumeSheet.close();
     if (!caseSheet.open) caseSheet.showModal();
     caseSheet.scrollTop = 0;

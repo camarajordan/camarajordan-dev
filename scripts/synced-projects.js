@@ -838,448 +838,495 @@ window.CamaraSite.syncedProjects = {
 window.CamaraSite.syncedDownloads = {
   "combustiveis-anp": [
     {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa1-Relatorio.pdf",
-      "label": "Etapa 1 — Relatório inicial",
-      "fileName": "Etapa1-Relatorio.pdf",
-      "kind": "Entrega da etapa",
-      "size": 120259,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa2-Tratamento-de-Dados.docx",
-      "label": "Etapa 2 — Desenvolvimento de aplicação para tratamento de dados",
-      "fileName": "Etapa2-Tratamento-de-Dados.docx",
-      "kind": "Entrega da etapa",
-      "size": 129404,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa3-Tratamento-de-Dados.docx",
-      "label": "Etapa 3 — Desenvolvimento de aplicação para tratamento de dados",
-      "fileName": "Etapa3-Tratamento-de-Dados.docx",
-      "kind": "Entrega da etapa",
-      "size": 133961,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa4-Tratamento-de-Dados.docx",
-      "label": "Etapa 4 — Desenvolvimento de aplicação para tratamento de dados",
-      "fileName": "Etapa4-Tratamento-de-Dados.docx",
-      "kind": "Entrega da etapa",
-      "size": 135338,
-      "external": true
-    },
-    {
       "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa5-Documentacao-do-Projeto.docx",
-      "label": "Etapa 5 — Documentação do projeto",
+      "label": "Etapa 5 — Documentação executiva final do projeto",
       "fileName": "Etapa5-Documentacao-do-Projeto.docx",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 106615,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa5-Tarefa5.pbix",
+      "href": null,
+      "label": "Etapa 1 — Relatório inicial",
+      "fileName": "Etapa1-Relatorio.pdf",
+      "kind": "Entrega da etapa",
+      "size": 120259,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 2 — Desenvolvimento de aplicação para tratamento de dados",
+      "fileName": "Etapa2-Tratamento-de-Dados.docx",
+      "kind": "Entrega da etapa",
+      "size": 129404,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 3 — Desenvolvimento de aplicação para tratamento de dados",
+      "fileName": "Etapa3-Tratamento-de-Dados.docx",
+      "kind": "Entrega da etapa",
+      "size": 133961,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — Desenvolvimento de aplicação para tratamento de dados",
+      "fileName": "Etapa4-Tratamento-de-Dados.docx",
+      "kind": "Entrega da etapa",
+      "size": 135338,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
       "label": "Etapa 5 — Painel Power BI (Tarefa 5.pbix)",
       "fileName": "Etapa5-Tarefa5.pbix",
       "kind": "Painel Power BI",
       "size": 3040662,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/anp-combustiveis-etl/releases/download/v1.0.0/Etapa6-Apresentacao-Precos-Combustiveis.pptx",
+      "href": null,
       "label": "Etapa 6 — Apresentação final (preços de combustíveis)",
       "fileName": "Etapa6-Apresentacao-Precos-Combustiveis.pptx",
       "kind": "Apresentação final",
       "size": 6194569,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ],
   "olist": [
     {
       "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/Etapa-5-e-6.docx",
-      "label": "Etapa 6 — t1_11703003_Etapa 5 e 6.docx",
+      "label": "Etapas 5 e 6 — Documento executivo final (Etapa 5 e 6.docx)",
       "fileName": "Etapa-5-e-6.docx",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 979276,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/Apresentacao1.pptx",
+      "href": null,
       "label": "Etapa 6 — t1_11703004_Apresentação1.pptx",
       "fileName": "Apresentacao1.pptx",
       "kind": "Entrega da etapa",
       "size": 5711366,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/DashboardOlistcsv.pbix",
+      "href": null,
       "label": "Etapa 6 — t1_11703006_DashboardOlistcsv.pbix",
       "fileName": "DashboardOlistcsv.pbix",
       "kind": "Entrega da etapa",
       "size": 198478,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional.docx",
+      "href": null,
       "label": "Etapa 1 — t1_10901985_Análise de Dados Mercadológicos como Ferramenta Organizacional.docx",
       "fileName": "Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional.docx",
       "kind": "Entrega da etapa",
       "size": 222465,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional-1.docx",
+      "href": null,
       "label": "Etapa 1 — t2_10902039_Análise de Dados Mercadológicos como Ferramenta Organizacional-1.docx",
       "fileName": "Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional-1.docx",
       "kind": "Entrega da etapa",
       "size": 222561,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional-2.docx",
+      "href": null,
       "label": "Etapa 1 — t3_10902067_Análise de Dados Mercadológicos como Ferramenta Organizacional-2.docx",
       "fileName": "Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional-2.docx",
       "kind": "Entrega da etapa",
       "size": 222542,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional-3.docx",
+      "href": null,
       "label": "Etapa 1 — t4_10902095_Análise de Dados Mercadológicos como Ferramenta Organizacional-3.docx",
       "fileName": "Analise-de-Dados-Mercadologicos-como-Ferramenta-Organizacional-3.docx",
       "kind": "Entrega da etapa",
       "size": 222581,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/olist-vendas-sql-bi/releases/download/v1.0.0/Brazilian-E-Commerce-Public-Dataset-by-Olist.pbix",
+      "href": null,
       "label": "PBIX adicional — Brazilian E-Commerce Public Dataset by Olist.pbix",
       "fileName": "Brazilian-E-Commerce-Public-Dataset-by-Olist.pbix",
       "kind": "PBIX adicional",
       "size": 38188127,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ],
   "eixo2-bd": [
     {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional.pdf",
-      "label": "Etapa 3 — t1_12630180_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional.pdf",
-      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional.pdf",
-      "kind": "Entrega da etapa",
-      "size": 461875,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-BD-SGV.pdf",
-      "label": "Etapa 1 — t1_12239020_Projeto BD SGV.pdf",
-      "fileName": "Projeto-BD-SGV.pdf",
-      "kind": "Entrega da etapa",
-      "size": 115216,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional-4.pdf",
-      "label": "Etapa 2 — t1_12485562_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional-4.pdf",
-      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional-4.pdf",
-      "kind": "Entrega da etapa",
-      "size": 401740,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_ETAPA4.docx",
-      "label": "Etapa 4 — t1_12853968_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional_ETAPA4.docx",
-      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_ETAPA4.docx",
-      "kind": "Entrega da etapa",
-      "size": 334393,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
-      "label": "Etapa 4 — t1_12853969_CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
-      "fileName": "CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
-      "kind": "Entrega da etapa",
-      "size": 4696,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/POPULACAO_BANCO_SISTEMA-VENDAS.sql",
-      "label": "Etapa 4 — t1_12853970_POPULACAO_BANCO_SISTEMA-VENDAS.sql",
-      "fileName": "POPULACAO_BANCO_SISTEMA-VENDAS.sql",
-      "kind": "Entrega da etapa",
-      "size": 4956,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/QUERYS_FUNCOES.sql",
-      "label": "Etapa 4 — t1_12853971_QUERYS_FUNCOES.sql",
-      "fileName": "QUERYS_FUNCOES.sql",
-      "kind": "Entrega da etapa",
-      "size": 5258,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
-      "label": "Notebook para inspeção — t1_13022220_NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
-      "fileName": "NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
-      "kind": "Notebook redigido",
-      "size": 24225,
-      "external": true
-    },
-    {
       "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_FINAL.pdf",
-      "label": "Etapa 5 — t1_13022222_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional_FINAL.pdf",
+      "label": "Etapa 5 — Documento executivo final (SGV)",
       "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_FINAL.pdf",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 581219,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/sgv-modelagem-relacional/releases/download/v1.0.0/Querys_Etapa4.pdf",
+      "href": null,
+      "label": "Etapa 3 — t1_12630180_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional.pdf",
+      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional.pdf",
+      "kind": "Entrega da etapa",
+      "size": 461875,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 1 — t1_12239020_Projeto BD SGV.pdf",
+      "fileName": "Projeto-BD-SGV.pdf",
+      "kind": "Entrega da etapa",
+      "size": 115216,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 2 — t1_12485562_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional-4.pdf",
+      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional-4.pdf",
+      "kind": "Entrega da etapa",
+      "size": 401740,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853968_Projeto e Desenvolvimento de Sistema de Banco de Dados Relacional_ETAPA4.docx",
+      "fileName": "Projeto-e-Desenvolvimento-de-Sistema-de-Banco-de-Dados-Relacional_ETAPA4.docx",
+      "kind": "Entrega da etapa",
+      "size": 334393,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853969_CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
+      "fileName": "CRIACAO_OBJETOS_SISTEMA_VENDAS.sql",
+      "kind": "Entrega da etapa",
+      "size": 4696,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853970_POPULACAO_BANCO_SISTEMA-VENDAS.sql",
+      "fileName": "POPULACAO_BANCO_SISTEMA-VENDAS.sql",
+      "kind": "Entrega da etapa",
+      "size": 4956,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_12853971_QUERYS_FUNCOES.sql",
+      "fileName": "QUERYS_FUNCOES.sql",
+      "kind": "Entrega da etapa",
+      "size": 5258,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Notebook para inspeção — t1_13022220_NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
+      "fileName": "NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4-para-inspecao.ipynb",
+      "kind": "Notebook redigido",
+      "size": 24225,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
       "label": "Etapa 5 — t1_13022225_Querys_Etapa4.pdf",
       "fileName": "Querys_Etapa4.pdf",
       "kind": "Entrega da etapa",
       "size": 851277,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ],
   "energia-datalake": [
     {
-      "href": "https://github.com/camarajordan/energia-clima-datalake-aws/releases/download/v1.0.0/Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics.pdf",
-      "label": "Etapa 3 — t1_16777591_Análise Integrada de Dados Climáticos e Elétricos Utilizando Big Data Analytics.pdf",
-      "fileName": "Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics.pdf",
-      "kind": "Entrega da etapa",
-      "size": 989490,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/energia-clima-datalake-aws/releases/download/v1.0.0/Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics-3.pdf",
-      "label": "Etapa 4 — t1_17004422_Análise Integrada de Dados Climáticos e Elétricos Utilizando Big Data Analytics (3).pdf",
-      "fileName": "Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics-3.pdf",
-      "kind": "Entrega da etapa",
-      "size": 1193159,
-      "external": true
-    },
-    {
       "href": "https://github.com/camarajordan/energia-clima-datalake-aws/releases/download/v1.0.0/Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics-2.pdf",
-      "label": "Etapa 5 — t1_17192416_Análise Integrada de Dados Climáticos e Elétricos Utilizando Big Data Analytics.pdf",
+      "label": "Etapa 5 — Documento executivo final (Big Data Analytics)",
       "fileName": "Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics-2.pdf",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 3416050,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/energia-clima-datalake-aws/releases/download/v1.0.0/Etapa-5.pbix",
+      "href": null,
+      "label": "Etapa 3 — t1_16777591_Análise Integrada de Dados Climáticos e Elétricos Utilizando Big Data Analytics.pdf",
+      "fileName": "Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics.pdf",
+      "kind": "Entrega da etapa",
+      "size": 989490,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 4 — t1_17004422_Análise Integrada de Dados Climáticos e Elétricos Utilizando Big Data Analytics (3).pdf",
+      "fileName": "Analise-Integrada-de-Dados-Climaticos-e-Eletricos-Utilizando-Big-Data-Analytics-3.pdf",
+      "kind": "Entrega da etapa",
+      "size": 1193159,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
       "label": "Etapa 5 — t1_17192419_Etapa 5.pbix",
       "fileName": "Etapa-5.pbix",
       "kind": "Entrega da etapa",
       "size": 76488852,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/energia-clima-datalake-aws/releases/download/v1.0.0/EIXO4.pbix",
+      "href": null,
       "label": "PBIX adicional — EIXO4.pbix",
       "fileName": "EIXO4.pbix",
       "kind": "PBIX/PBIT adicional",
       "size": 67609318,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/energia-clima-datalake-aws/releases/download/v1.0.0/EIXO4.pbit",
+      "href": null,
       "label": "Template Power BI — EIXO4.pbit",
       "fileName": "EIXO4.pbit",
       "kind": "PBIX/PBIT adicional",
       "size": 22837,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/projeto-puc-energia-clima-2026/archive/refs/heads/main.zip",
+      "href": null,
       "label": "Código-fonte completo — repositório do Eixo 4",
       "fileName": "projeto-puc-energia-clima-2026-main.zip",
       "kind": "ZIP do GitHub",
       "size": null,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ],
   "energia-ml": [
     {
-      "href": "https://github.com/camarajordan/energia-clima-ml-previsao/releases/download/v1.0.0/websnappr20260824-819869-w9sbmg.png",
+      "href": "https://github.com/Tecnologia-em-Banco-de-Dados-PUC-Minas/eixo5_equipe2_20262/archive/refs/heads/main.zip",
+      "label": "Entrega final — Repositório completo e relatórios técnicos (ZIP)",
+      "fileName": "eixo5_equipe2_20262-main.zip",
+      "kind": "Entrega final — Pacote executivo e código",
+      "size": null,
+      "external": true
+    },
+    {
+      "href": null,
       "label": "Etapa 1 — t1_17817691_websnappr20260824-819869-w9sbmg.png",
       "fileName": "websnappr20260824-819869-w9sbmg.png",
       "kind": "Entrega da etapa",
       "size": 524178,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/projeto-puc-energia-clima-2026/archive/refs/heads/main.zip",
+      "href": null,
       "label": "Código-fonte do Data Lake — ZIP do GitHub",
       "fileName": "projeto-puc-energia-clima-2026-main.zip",
       "kind": "ZIP do GitHub",
       "size": null,
-      "external": true
-    },
-    {
-      "href": "https://github.com/Tecnologia-em-Banco-de-Dados-PUC-Minas/eixo5_equipe2_20262/archive/refs/heads/main.zip",
-      "label": "Código e artefatos da equipe — ZIP do GitHub",
-      "fileName": "eixo5_equipe2_20262-main.zip",
-      "kind": "ZIP do GitHub",
-      "size": null,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ],
   "eixo3-bi": [
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/Grupo-Petropolis---Estrategias-de-Maximizacao-2.docx",
-      "label": "Etapa 5 — t1_14154584_Grupo Petrópolis - Estratégias de Maximização-2.docx",
-      "fileName": "Grupo-Petropolis---Estrategias-de-Maximizacao-2.docx",
-      "kind": "Entrega da etapa",
-      "size": 213087,
-      "external": true
-    },
-    {
       "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/Grupo-Petropolis---Estrategias-de-Maximizacao-1.docx",
-      "label": "Etapa 6 — t1_14319500_Grupo Petrópolis - Estratégias de Maximização (1).docx",
+      "label": "Etapa 6 — Documento executivo final (Estratégias de Maximização)",
       "fileName": "Grupo-Petropolis---Estrategias-de-Maximizacao-1.docx",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 243260,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/GrupoPetropolis_BI.pbix",
+      "href": null,
+      "label": "Etapa 5 — t1_14154584_Grupo Petrópolis - Estratégias de Maximização-2.docx",
+      "fileName": "Grupo-Petropolis---Estrategias-de-Maximizacao-2.docx",
+      "kind": "Entrega da etapa",
+      "size": 213087,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
       "label": "Etapa 6 — t1_14319501_GrupoPetropolis_BI.pbix",
       "fileName": "GrupoPetropolis_BI.pbix",
       "kind": "Entrega da etapa",
       "size": 3001853,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/BI-Fabricante-de-Bebidas-GP.pptx",
+      "href": null,
       "label": "Etapa 7 — t1_14399608_BI Fabricante de Bebidas GP.pptx",
       "fileName": "BI-Fabricante-de-Bebidas-GP.pptx",
       "kind": "Entrega da etapa",
       "size": 2153215,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/TemplateProjetoExtensao.docx",
+      "href": null,
       "label": "Etapa 7 — t1_14399609_TemplateProjetoExtensão.docx",
       "fileName": "TemplateProjetoExtensao.docx",
       "kind": "Entrega da etapa",
       "size": 51534,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/Grupo-Petropolis---Analise-Estrategica-de-Vendas-2.docx",
+      "href": null,
       "label": "Etapa 3 — t1_13764289_Grupo Petrópolis - Análise Estratégica de Vendas-2.docx",
       "fileName": "Grupo-Petropolis---Analise-Estrategica-de-Vendas-2.docx",
       "kind": "Entrega da etapa",
       "size": 270856,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/ArquiteturaBI.atualizado.png",
+      "href": null,
       "label": "Etapa 3 — t1_13764290_ArquiteturaBI.atualizado.png",
       "fileName": "ArquiteturaBI.atualizado.png",
       "kind": "Entrega da etapa",
       "size": 301571,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/Grupo-Petropolis---Estrategias-de-Maximizacao.docx",
+      "href": null,
       "label": "Etapa 3 — t2_13764799_Grupo Petrópolis - Estratégias de Maximização.docx",
       "fileName": "Grupo-Petropolis---Estrategias-de-Maximizacao.docx",
       "kind": "Entrega da etapa",
       "size": 271605,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/ArquiteturaBI.jpeg",
+      "href": null,
       "label": "Etapa 3 — t2_13764800_ArquiteturaBI.jpeg",
       "fileName": "ArquiteturaBI.jpeg",
       "kind": "Entrega da etapa",
       "size": 97870,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/grupo-petropolis-dw-bi/releases/download/v1.0.0/Grupo-Petropolis---Estrategias-de-Maximizacao-1-2.docx",
+      "href": null,
       "label": "Etapa 4 — t1_13878709_Grupo Petrópolis - Estratégias de Maximização-1.docx",
       "fileName": "Grupo-Petropolis---Estrategias-de-Maximizacao-1-2.docx",
       "kind": "Entrega da etapa",
       "size": 276524,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ],
   "eixo3-saude": [
     {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/Etapa-2-grupo-20h.docx",
-      "label": "Etapa 2 — t1_15044467_Etapa 2 grupo 20h.docx",
-      "fileName": "Etapa-2-grupo-20h.docx",
-      "kind": "Entrega da etapa",
-      "size": 58689,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/Etapa-5.docx",
-      "label": "Etapa 5 — t1_15485221_Etapa 5.docx",
-      "fileName": "Etapa-5.docx",
-      "kind": "Entrega da etapa",
-      "size": 1165157,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/Etapa-6.pdf",
-      "label": "Etapa 6 — t1_15588706_Etapa 6.pdf",
-      "fileName": "Etapa-6.pdf",
-      "kind": "Entrega da etapa",
-      "size": 689223,
-      "external": true
-    },
-    {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/Lagoa-Santa-Final.pbix",
-      "label": "Etapa 6 — t1_15588709_Lagoa Santa Final.pbix",
-      "fileName": "Lagoa-Santa-Final.pbix",
-      "kind": "Entrega da etapa",
-      "size": 38901774,
-      "external": true
-    },
-    {
       "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/Etapa7.pdf",
-      "label": "Etapa 7 — t1_15733549_Etapa7.pdf",
+      "label": "Etapa 7 — Documento executivo final (Etapa7.pdf)",
       "fileName": "Etapa7.pdf",
-      "kind": "Entrega da etapa",
+      "kind": "Entrega final — Documento executivo",
       "size": 1073278,
       "external": true
     },
     {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/ETAPA-1-Grupo-20H.docx",
+      "href": null,
+      "label": "Etapa 2 — t1_15044467_Etapa 2 grupo 20h.docx",
+      "fileName": "Etapa-2-grupo-20h.docx",
+      "kind": "Entrega da etapa",
+      "size": 58689,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 5 — t1_15485221_Etapa 5.docx",
+      "fileName": "Etapa-5.docx",
+      "kind": "Entrega da etapa",
+      "size": 1165157,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 6 — t1_15588706_Etapa 6.pdf",
+      "fileName": "Etapa-6.pdf",
+      "kind": "Entrega da etapa",
+      "size": 689223,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
+      "label": "Etapa 6 — Painel Power BI (versão anonimizada sob solicitação)",
+      "fileName": "Lagoa-Santa-Final.pbix",
+      "kind": "Entrega da etapa",
+      "size": 38901774,
+      "external": true,
+      "requestOnly": true
+    },
+    {
+      "href": null,
       "label": "Etapa 1 — t1_14935665_ETAPA 1, Grupo 20H.docx",
       "fileName": "ETAPA-1-Grupo-20H.docx",
       "kind": "Entrega da etapa",
       "size": 43615,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/Convite_para_parceria.pdf",
+      "href": null,
       "label": "Etapa 1 — t1_14935666_Convite_para_parceria.pdf",
       "fileName": "Convite_para_parceria.pdf",
       "kind": "Entrega da etapa",
       "size": 104891,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/Etapa4.docx",
+      "href": null,
       "label": "Etapa 4 — t1_15292535_Etapa4.docx",
       "fileName": "Etapa4.docx",
       "kind": "Entrega da etapa",
       "size": 543574,
-      "external": true
+      "external": true,
+      "requestOnly": true
     },
     {
-      "href": "https://github.com/camarajordan/upa-lagoa-santa-bi-saude/releases/download/v1.0.0/DBDesignerWeb-ProjetoSaude.txt",
+      "href": null,
       "label": "Etapa 4 — t1_15292536_DBDesignerWeb ProjetoSaude.txt",
       "fileName": "DBDesignerWeb-ProjetoSaude.txt",
       "kind": "Entrega da etapa",
       "size": 993,
-      "external": true
+      "external": true,
+      "requestOnly": true
     }
   ]
 };
