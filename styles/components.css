@@ -117,6 +117,7 @@
       display: flex;
       width: 100%;
       margin-top: clamp(18px, 2.4vw, 28px);
+      padding: 4px 0;
       overflow: hidden;
       font-size: clamp(13px, 1.05vw, 16px);
       font-weight: 400;
@@ -147,10 +148,16 @@
 
     .hero-marquee-mark {
       display: inline-block;
-      width: 0.92em;
-      height: 1.08em;
-      margin: 0 0.55em;
-      vertical-align: -0.16em;
+      width: 1.08em;
+      height: 1.55em;
+      margin: 0 0.65em;
+      vertical-align: -0.26em;
+      overflow: visible;
+      filter: url(#logoDebossPaper);
+    }
+
+    [data-theme="dark"] .hero-marquee-mark {
+      filter: url(#logoDebossDark);
     }
 
     @media (prefers-reduced-motion: reduce) {
