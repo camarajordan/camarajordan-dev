@@ -4,8 +4,8 @@ Portfólio profissional estático, modular e sem etapa de build. A versão `1.0.
 
 ## Links
 
-- **Produção (GitHub Pages):** [https://camarajordan.github.io/camarajordan-dev/](https://camarajordan.github.io/camarajordan-dev/)
-- **Painel interativo anonimizado (UPA Lagoa Santa):** [https://camarajordan.github.io/camarajordan-dev/demos/upa-lagoa-santa.html](https://camarajordan.github.io/camarajordan-dev/demos/upa-lagoa-santa.html)
+- **Produção (`camarajordan.dev`):** [https://camarajordan.dev/](https://camarajordan.dev/)
+- **Painel interativo anonimizado (UPA Lagoa Santa):** [https://camarajordan.dev/demos/upa-lagoa-santa.html](https://camarajordan.dev/demos/upa-lagoa-santa.html)
 
 ## Executar localmente
 
