@@ -38,7 +38,7 @@
 
     <!-- 3. Padronização SQL (bloco focal poroso) -->
     <rect x="24" y="162" width="154" height="50" fill="#242321" filter="url(#risoGrain)"/>
-    <rect x="24" y="162" width="154" height="50" fill="none" stroke="#4e6d8a" stroke-width="1.6"/>
+    <rect x="24" y="162" width="154" height="50" fill="none" stroke="#181715" stroke-width="1.4"/>
     <text x="101" y="183" text-anchor="middle" font-size="10" font-weight="600" fill="#f1ede4">Padronização SQL</text>
     <text x="101" y="199" text-anchor="middle" font-size="9" fill="rgba(241,237,228,0.84)">schema olistcsv</text>
 

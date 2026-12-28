@@ -63,7 +63,7 @@
 
     <!-- Cartão focal poroso com métricas reais MAPE 2024 -->
     <rect x="48" y="226" width="468" height="26" fill="#242321" filter="url(#risoGrain)"/>
-    <rect x="48" y="226" width="468" height="26" fill="none" stroke="#4e6d8a" stroke-width="1.4"/>
+    <rect x="48" y="226" width="468" height="26" fill="none" stroke="#181715" stroke-width="1.4"/>
     <text x="60" y="242.5" font-size="9.5" fill="#f1ede4" font-weight="500">
       MAPE 2024 (HistGradientBoosting): NE 1,86% / N 1,96% / SE-CO 1,98% / S 2,99%
     </text>

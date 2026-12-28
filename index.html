@@ -136,10 +136,10 @@
 
         <div class="editorial-spreads">
 
-          <!-- 001 — LARGURA TOTAL: DATA LAKE MEDALHÃO INTERATIVO -->
+          <!-- 001 — LARGURA TOTAL: SAÚDE (UPA LAGOA SANTA) INTERATIVO -->
           <article class="spread-full">
             <div class="plate">
-              <svg class="plate-svg" viewBox="0 0 880 174" role="img" aria-label="Diagrama técnico interativo da Arquitetura Medalhão na AWS: Fontes ONS/INMET/IBGE, Bronze, Silver, Gold e Consumo BI/ML">
+              <svg class="plate-svg" viewBox="0 0 880 174" role="img" aria-label="Arquitetura interativa de BI operacional da UPA de Lagoa Santa: Origem, ETL em Power Query M, Star Schema, Protocolo de Manchester e Painel Power BI">
                 <defs>
                   <filter id="svgDeboss" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
                     <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="blur" />
@@ -171,62 +171,62 @@
                 <line x1="502" y1="84" x2="532" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
                 <line x1="674" y1="84" x2="704" y2="84" stroke="currentColor" stroke-width="1" marker-end="url(#arr)" />
 
-                <!-- 01. FONTES -->
-                <g class="m-stage" data-stage="fontes" tabindex="0" role="button" aria-label="Inspecionar Fontes ONS, INMET e IBGE">
+                <!-- 01. ORIGEM -->
+                <g class="m-stage" data-stage="origem" tabindex="0" role="button" aria-label="Inspecionar Origem dos dados">
                   <rect class="m-box" x="14" y="34" width="144" height="100" />
                   <text class="m-sub" x="24" y="54" font-size="9.5">01</text>
-                  <text class="m-title" x="24" y="76" font-size="12.5" font-weight="600">Fontes</text>
-                  <text class="m-sub" x="24" y="96" font-size="10">ONS (S3 público)</text>
-                  <text class="m-sub" x="24" y="112" font-size="10">INMET (BigQuery), IBGE</text>
+                  <text class="m-title" x="24" y="76" font-size="12.5" font-weight="600">Origem</text>
+                  <text class="m-sub" x="24" y="96" font-size="10">SharePoint .xlsx</text>
+                  <text class="m-sub" x="24" y="112" font-size="10">Base 2024 (~81 mil)</text>
                 </g>
 
-                <!-- 02. BRONZE -->
-                <g class="m-stage" data-stage="bronze" tabindex="0" role="button" aria-label="Inspecionar Camada Bronze Raw">
+                <!-- 02. ETL (M) -->
+                <g class="m-stage" data-stage="etl" tabindex="0" role="button" aria-label="Inspecionar ETL em Power Query M">
                   <rect class="m-box" x="188" y="34" width="142" height="100" />
                   <text class="m-sub" x="198" y="54" font-size="9.5">02</text>
-                  <text class="m-title" x="198" y="76" font-size="12.5" font-weight="600">Bronze (Raw)</text>
-                  <text class="m-sub" x="198" y="96" font-size="10">Amazon S3</text>
-                  <text class="m-sub" x="198" y="112" font-size="10">9 anos imutáveis</text>
+                  <text class="m-title" x="198" y="76" font-size="12.5" font-weight="600">ETL (M)</text>
+                  <text class="m-sub" x="198" y="96" font-size="10">Power Query M</text>
+                  <text class="m-sub" x="198" y="112" font-size="10">Grão de diagnóstico</text>
                 </g>
 
-                <!-- 03. SILVER -->
-                <g class="m-stage is-active" data-stage="silver" tabindex="0" role="button" aria-label="Inspecionar Camada Silver Curated">
+                <!-- 03. STAR SCHEMA -->
+                <g class="m-stage is-active" data-stage="schema" tabindex="0" role="button" aria-label="Inspecionar Star Schema">
                   <rect class="m-box" x="360" y="34" width="142" height="100" />
                   <text class="m-sub" x="370" y="54" font-size="9.5">03</text>
-                  <text class="m-title" x="370" y="76" font-size="12.5" font-weight="600">Silver (Curated)</text>
-                  <text class="m-sub" x="370" y="96" font-size="10">AWS Glue PySpark</text>
-                  <text class="m-sub" x="370" y="112" font-size="10">Parquet Snappy</text>
+                  <text class="m-title" x="370" y="76" font-size="12.5" font-weight="600">Star Schema</text>
+                  <text class="m-sub" x="370" y="96" font-size="10">f_metricas + 6 dims</text>
+                  <text class="m-sub" x="370" y="112" font-size="10">Modelo dimensional</text>
                 </g>
 
-                <!-- 04. GOLD -->
-                <g class="m-stage" data-stage="gold" tabindex="0" role="button" aria-label="Inspecionar Camada Gold Analytics">
+                <!-- 04. MANCHESTER -->
+                <g class="m-stage" data-stage="manchester" tabindex="0" role="button" aria-label="Inspecionar Protocolo de Manchester">
                   <rect class="m-box" x="532" y="34" width="142" height="100" />
                   <text class="m-sub" x="542" y="54" font-size="9.5">04</text>
-                  <text class="m-title" x="542" y="76" font-size="12.5" font-weight="600">Gold (Analytics)</text>
-                  <text class="m-sub" x="542" y="96" font-size="10">Amazon Athena</text>
-                  <text class="m-sub" x="542" y="112" font-size="10">Constelação de Fatos</text>
+                  <text class="m-title" x="542" y="76" font-size="12.5" font-weight="600">Manchester</text>
+                  <text class="m-sub" x="542" y="96" font-size="10">Protocolo de risco</text>
+                  <text class="m-sub" x="542" y="112" font-size="10">Meta 90% no prazo</text>
                 </g>
 
-                <!-- 05. CONSUMO -->
-                <g class="m-stage" data-stage="consumo" tabindex="0" role="button" aria-label="Inspecionar Consumo BI e ML">
+                <!-- 05. PAINEL BI -->
+                <g class="m-stage" data-stage="painel" tabindex="0" role="button" aria-label="Inspecionar Painel Power BI">
                   <rect class="m-box" x="704" y="34" width="162" height="100" />
                   <text class="m-sub" x="714" y="54" font-size="9.5">05</text>
-                  <text class="m-title" x="714" y="76" font-size="12.5" font-weight="600">Consumo BI/ML</text>
-                  <text class="m-sub" x="714" y="96" font-size="10">Power BI</text>
-                  <text class="m-sub" x="714" y="112" font-size="10">Features ML (Eixo 5)</text>
+                  <text class="m-title" x="714" y="76" font-size="12.5" font-weight="600">Painel BI</text>
+                  <text class="m-sub" x="714" y="96" font-size="10">Power BI (2 páginas)</text>
+                  <text class="m-sub" x="714" y="112" font-size="10">Visão Geral e Espera</text>
                 </g>
 
                 <text x="14" y="160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.72">
-                  Fig. 01 — Arquitetura Medalhão em AWS (2016–2024). Clique em qualquer estágio para inspecionar a especificação técnica.
+                  Fig. 01 — Arquitetura de BI operacional da UPA de Lagoa Santa (base 2024). Clique em qualquer estágio para inspecionar.
                 </text>
               </svg>
 
-              <div class="medallion-controls" role="tablist" aria-label="Estágios do Data Lake">
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="fontes">01 Fontes</button>
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="bronze">02 Bronze (Raw)</button>
-                <button type="button" role="tab" aria-selected="true" tabindex="0" class="m-link is-active" data-stage="silver">03 Silver (Curated)</button>
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="gold">04 Gold (Analytics)</button>
-                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="consumo">05 Consumo BI/ML</button>
+              <div class="medallion-controls" role="tablist" aria-label="Estágios do BI da UPA de Lagoa Santa">
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="origem">01 Origem</button>
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="etl">02 ETL (M)</button>
+                <button type="button" role="tab" aria-selected="true" tabindex="0" class="m-link is-active" data-stage="schema">03 Star Schema</button>
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="manchester">04 Manchester</button>
+                <button type="button" role="tab" aria-selected="false" tabindex="-1" class="m-link" data-stage="painel">05 Painel BI</button>
               </div>
 
               <div id="medallionReadout" class="medallion-readout" aria-live="polite"></div>
@@ -234,131 +234,126 @@
 
             <div class="work-caption">
               <div class="work-caption-row">
-                <button type="button" class="work-title" data-open-case="energia-datalake">001 — Energia &amp; Clima — Data Lake Medalhão (AWS) + Estudo de Caso</button>
-                <span class="work-area">2026/1, Big Data &amp; AWS</span>
+                <button type="button" class="work-title" data-open-case="eixo3-saude">001 — Saúde — BI Operacional da UPA de Lagoa Santa</button>
+                <span class="work-area">2025/2, TI em Saúde</span>
               </div>
               <div class="work-meta">
-                <span>Python, BigQuery, AWS S3, Glue, Athena, Parquet</span>
-                <button type="button" data-open-case="energia-datalake">abrir estudo de caso →</button>
+                <span>Power BI, Power Query (M), DAX, Star Schema, SharePoint</span>
+                <button type="button" data-open-case="eixo3-saude">abrir estudo de caso →</button>
               </div>
             </div>
           </article>
 
           <!-- 002 & 003 — PROPORÇÃO ASSIMÉTRICA ~58% / 42% -->
           <div class="spread-58-42">
-            <!-- 002: MACHINE LEARNING -->
+            <!-- 002: DATA LAKE MEDALHÃO (AWS) -->
             <article>
-              <div class="plate plate-trigger" data-open-case="energia-ml" role="button" tabindex="0" aria-label="Abrir estudo de caso Energia e Clima Modelagem Preditiva">
-                <svg class="plate-svg" viewBox="0 0 540 264" role="img" aria-label="Gráfico de janela temporal Treino 2016–2023 e Teste 2024 do modelo HistGradientBoosting">
-                  <rect x="316" y="24" width="132" height="162" fill="var(--accent)" opacity="0.1" />
-                  <line x1="316" y1="24" x2="316" y2="186" stroke="var(--accent)" stroke-width="1" stroke-dasharray="4 3" />
-                  <text x="180" y="38" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.72">Treino (2016–2023)</text>
-                  <text x="382" y="38" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="var(--accent)">Teste temporal (2024)</text>
+              <div class="plate plate-trigger" data-open-case="energia-datalake" role="button" tabindex="0" aria-label="Abrir estudo de caso Energia e Clima Data Lake Medalhão AWS">
+                <svg class="plate-svg" viewBox="0 0 640 176" role="img" aria-label="Arquitetura Medalhão na AWS: Fontes, Bronze, Silver, Gold e Consumo BI/ML">
+                  <line x1="122" y1="78" x2="140" y2="78" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
+                  <line x1="248" y1="78" x2="266" y2="78" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
+                  <line x1="374" y1="78" x2="392" y2="78" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
+                  <line x1="500" y1="78" x2="518" y2="78" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
 
-                  <line x1="44" y1="24" x2="44" y2="186" stroke="currentColor" stroke-width="1" />
-                  <line x1="44" y1="186" x2="448" y2="186" stroke="currentColor" stroke-width="1" />
-                  <line x1="44" y1="64" x2="448" y2="64" stroke="currentColor" stroke-width="0.6" opacity="0.14" />
-                  <line x1="44" y1="106" x2="448" y2="106" stroke="currentColor" stroke-width="0.6" opacity="0.14" />
-                  <line x1="44" y1="148" x2="448" y2="148" stroke="currentColor" stroke-width="0.6" opacity="0.14" />
+                  <rect x="14" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
+                  <text x="22" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">01</text>
+                  <text x="22" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Fontes</text>
+                  <text x="22" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">ONS, INMET</text>
+                  <text x="22" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">e IBGE</text>
 
-                  <text x="36" y="67" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">alto</text>
-                  <text x="36" y="109" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">med</text>
-                  <text x="36" y="151" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">base</text>
+                  <rect x="140" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
+                  <text x="148" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">02</text>
+                  <text x="148" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Bronze (Raw)</text>
+                  <text x="148" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Amazon S3</text>
+                  <text x="148" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">9 anos brutos</text>
 
-                  <text x="44" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2016</text>
-                  <text x="134" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2018</text>
-                  <text x="224" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2020</text>
-                  <text x="304" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2023</text>
-                  <text x="424" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2024</text>
+                  <rect x="266" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <text x="274" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">03</text>
+                  <text x="274" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Silver</text>
+                  <text x="274" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">AWS Glue</text>
+                  <text x="274" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Parquet Snappy</text>
 
-                  <polyline fill="none" stroke="currentColor" stroke-width="1.6"
-                    points="44,148 74,132 104,140 134,116 164,126 194,102 224,118 254,96 284,106 316,86 346,70 378,78 412,58 448,66" />
-                  <polyline fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="4 3"
-                    points="316,86 346,74 378,81 412,62 448,69" />
+                  <rect x="392" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <text x="400" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">04</text>
+                  <text x="400" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Gold</text>
+                  <text x="400" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Athena SQL</text>
+                  <text x="400" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Constelação</text>
 
-                  <line x1="460" y1="60" x2="476" y2="60" stroke="currentColor" stroke-width="1.6" />
-                  <text x="481" y="63" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="currentColor">Real</text>
-                  <line x1="460" y1="78" x2="476" y2="78" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="4 3" />
-                  <text x="481" y="81" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.72">Previsto</text>
+                  <rect x="518" y="34" width="108" height="88" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
+                  <text x="526" y="52" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">05</text>
+                  <text x="526" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="currentColor">Consumo</text>
+                  <text x="526" y="88" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Power BI</text>
+                  <text x="526" y="102" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.72">Features ML</text>
 
-                  <text x="44" y="226" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.88">
-                    MAPE 2024 (HistGradientBoosting): NE 1,86% / N 1,96% / SE-CO 1,98% / S 2,99%
-                  </text>
-                  <text x="44" y="248" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.65">
-                    Fig. 02 — Previsão diária de carga elétrica nos 4 subsistemas SIN (teste temporal 2024).
+                  <text x="14" y="154" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.65">
+                    Fig. 02 — Arquitetura Medalhão na AWS (ONS, INMET e IBGE, 2016–2024).
                   </text>
                 </svg>
               </div>
 
               <div class="work-caption">
                 <div class="work-caption-row">
-                  <button type="button" class="work-title" data-open-case="energia-ml">002 — Energia &amp; Clima — Modelagem Preditiva (ML) + Estudo de Caso</button>
+                  <button type="button" class="work-title" data-open-case="energia-datalake">002 — Energia &amp; Clima — Data Lake Medalhão (AWS) + Estudo de Caso</button>
+                  <span class="work-area">2026/1, Big Data &amp; AWS</span>
+                </div>
+                <div class="work-meta">
+                  <span>Python, BigQuery, AWS S3, Glue, Athena, Parquet</span>
+                  <button type="button" data-open-case="energia-datalake">abrir estudo de caso →</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 003: MACHINE LEARNING -->
+            <article class="offset-down">
+              <div class="plate plate-trigger" data-open-case="energia-ml" role="button" tabindex="0" aria-label="Abrir estudo de caso Energia e Clima Modelagem Preditiva">
+                <svg class="plate-svg" viewBox="0 0 460 272" role="img" aria-label="Gráfico de janela temporal Treino 2016–2023 e Teste 2024 do modelo HistGradientBoosting">
+                  <rect x="272" y="24" width="112" height="162" fill="var(--accent)" opacity="0.1" />
+                  <line x1="272" y1="24" x2="272" y2="186" stroke="var(--accent)" stroke-width="1" stroke-dasharray="4 3" />
+                  <text x="156" y="38" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.72">Treino (2016–2023)</text>
+                  <text x="328" y="38" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="var(--accent)">Teste temporal (2024)</text>
+
+                  <line x1="40" y1="24" x2="40" y2="186" stroke="currentColor" stroke-width="1" />
+                  <line x1="40" y1="186" x2="384" y2="186" stroke="currentColor" stroke-width="1" />
+                  <line x1="40" y1="64" x2="384" y2="64" stroke="currentColor" stroke-width="0.6" opacity="0.14" />
+                  <line x1="40" y1="106" x2="384" y2="106" stroke="currentColor" stroke-width="0.6" opacity="0.14" />
+                  <line x1="40" y1="148" x2="384" y2="148" stroke="currentColor" stroke-width="0.6" opacity="0.14" />
+
+                  <text x="33" y="67" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">alto</text>
+                  <text x="33" y="109" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">med</text>
+                  <text x="33" y="151" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="currentColor" opacity="0.65">base</text>
+
+                  <text x="40" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2016</text>
+                  <text x="152" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2020</text>
+                  <text x="260" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2023</text>
+                  <text x="360" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.65">2024</text>
+
+                  <polyline fill="none" stroke="currentColor" stroke-width="1.6"
+                    points="40,148 66,132 92,140 118,116 144,126 170,102 196,118 222,96 248,106 272,86 298,70 326,78 354,58 384,66" />
+                  <polyline fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="4 3"
+                    points="272,86 298,74 326,81 354,62 384,69" />
+
+                  <line x1="396" y1="60" x2="410" y2="60" stroke="currentColor" stroke-width="1.6" />
+                  <text x="415" y="63" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="currentColor">Real</text>
+                  <line x1="396" y1="78" x2="410" y2="78" stroke="var(--accent)" stroke-width="1.6" stroke-dasharray="4 3" />
+                  <text x="415" y="81" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.72">Previsto</text>
+
+                  <text x="40" y="226" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.88">
+                    MAPE 2024: NE 1,86% / N 1,96% / SE-CO 1,98% / S 2,99%
+                  </text>
+                  <text x="40" y="248" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.65">
+                    Fig. 03 — Previsão diária de carga elétrica nos 4 subsistemas SIN (teste 2024).
+                  </text>
+                </svg>
+              </div>
+
+              <div class="work-caption">
+                <div class="work-caption-row">
+                  <button type="button" class="work-title" data-open-case="energia-ml">003 — Energia &amp; Clima — Modelagem Preditiva (ML) + Estudo de Caso</button>
                   <span class="work-area">2026/2, Machine Learning</span>
                 </div>
                 <div class="work-meta">
                   <span>Python, Séries Temporais, Validação Temporal</span>
                   <button type="button" data-open-case="energia-ml">abrir estudo de caso →</button>
-                </div>
-              </div>
-            </article>
-
-            <!-- 003: GRUPO PETRÓPOLIS — ESQUEMA CONSTELAÇÃO -->
-            <article class="offset-down">
-              <div class="plate plate-trigger" data-open-case="eixo3-bi" role="button" tabindex="0" aria-label="Abrir estudo de caso do Grupo Petrópolis">
-                <svg class="plate-svg" viewBox="0 0 420 264" role="img" aria-label="Diagrama esquema constelação do Grupo Petrópolis com FATO_NIELSEN e FATO_MONITOR">
-                  <line x1="210" y1="54" x2="148" y2="96" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-                  <line x1="210" y1="54" x2="272" y2="96" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-                  <line x1="108" y1="118" x2="128" y2="118" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-                  <line x1="108" y1="164" x2="146" y2="142" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-                  <line x1="108" y1="208" x2="160" y2="142" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-                  <line x1="210" y1="196" x2="168" y2="142" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-                  <line x1="312" y1="162" x2="272" y2="142" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-                  <line x1="312" y1="206" x2="282" y2="142" stroke="currentColor" stroke-width="0.9" opacity="0.58" />
-
-                  <rect x="148" y="18" width="124" height="36" fill="none" stroke="currentColor" stroke-width="0.9" />
-                  <text x="210" y="33" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="currentColor">DIM_PERIODO</text>
-                  <text x="210" y="46" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="currentColor" opacity="0.7">conformada (Mês-Ano)</text>
-
-                  <rect x="128" y="96" width="112" height="46" fill="none" stroke="var(--accent)" stroke-width="1.6" />
-                  <text x="184" y="116" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="currentColor">FATO_NIELSEN</text>
-                  <text x="184" y="131" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="currentColor" opacity="0.75">vendas e share</text>
-
-                  <rect x="256" y="96" width="112" height="46" fill="none" stroke="currentColor" stroke-width="1.2" />
-                  <text x="312" y="116" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="currentColor">FATO_MONITOR</text>
-                  <text x="312" y="131" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="currentColor" opacity="0.72">investimento mídia</text>
-
-                  <rect x="14" y="100" width="94" height="34" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
-                  <text x="61" y="120" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" font-weight="600" fill="currentColor">DIM_AREA</text>
-
-                  <rect x="14" y="146" width="94" height="34" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
-                  <text x="61" y="166" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" font-weight="600" fill="currentColor">DIM_PRODUTO</text>
-
-                  <rect x="14" y="192" width="94" height="34" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
-                  <text x="61" y="212" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" font-weight="600" fill="currentColor">DIM_CATEGORIA</text>
-
-                  <rect x="150" y="194" width="120" height="32" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
-                  <text x="210" y="213" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" font-weight="600" fill="currentColor">DIM_FABRICANTE</text>
-
-                  <rect x="312" y="156" width="94" height="30" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
-                  <text x="359" y="174" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" font-weight="600" fill="currentColor">DIM_CANAL</text>
-
-                  <rect x="312" y="194" width="94" height="32" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.82" />
-                  <text x="359" y="213" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" font-weight="600" fill="currentColor">DIM_INVESTIMENTO</text>
-
-                  <text x="14" y="248" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="currentColor" opacity="0.65">
-                    Fig. 03 — Esquema constelação do Grupo Petrópolis (Nielsen + Monitor).
-                  </text>
-                </svg>
-              </div>
-
-              <div class="work-caption">
-                <div class="work-caption-row">
-                  <button type="button" class="work-title" data-open-case="eixo3-bi">003 — Grupo Petrópolis — Business Intelligence</button>
-                  <span class="work-area">2025/1, BI &amp; Dashboards</span>
-                </div>
-                <div class="work-meta">
-                  <span>Power BI, Data Warehouse, Modelagem Dimensional</span>
-                  <button type="button" data-open-case="eixo3-bi">abrir estudo de caso →</button>
                 </div>
               </div>
             </article>
@@ -382,7 +377,7 @@
 
                   <line x1="97" y1="128" x2="97" y2="144" stroke="currentColor" stroke-width="0.9" marker-end="url(#arr)" />
 
-                  <rect x="20" y="146" width="154" height="50" fill="none" stroke="var(--accent)" stroke-width="1.6" />
+                  <rect x="20" y="146" width="154" height="50" fill="none" stroke="currentColor" stroke-width="1.4" />
                   <text x="97" y="167" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="currentColor">Padronização SQL</text>
                   <text x="97" y="183" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="currentColor" opacity="0.72">schema olistcsv</text>
 
@@ -455,8 +450,8 @@
                   <text x="28" y="180" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.78">PK id_funcionario</text>
                   <text x="28" y="193" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.65">cargo, salario</text>
 
-                  <rect x="152" y="104" width="110" height="68" fill="none" stroke="var(--accent)" stroke-width="1.6" />
-                  <line x1="152" y1="124" x2="262" y2="124" stroke="var(--accent)" stroke-width="0.8" opacity="0.65" />
+                  <rect x="152" y="104" width="110" height="68" fill="none" stroke="currentColor" stroke-width="1.4" />
+                  <line x1="152" y1="124" x2="262" y2="124" stroke="currentColor" stroke-width="0.8" opacity="0.45" />
                   <text x="207" y="117" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" fill="currentColor">VENDAS</text>
                   <text x="160" y="139" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.88">PK id_venda</text>
                   <text x="160" y="152" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.72">FK id_cliente</text>
@@ -474,7 +469,7 @@
                   <text x="438" y="140" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.78">PK id_produto</text>
                   <text x="438" y="153" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.65">preco, estoque</text>
 
-                  <rect x="308" y="26" width="212" height="36" fill="var(--accent)" opacity="0.1" stroke="var(--accent)" stroke-width="0.9" />
+                  <rect x="308" y="26" width="212" height="36" fill="var(--paper-tint)" stroke="currentColor" stroke-width="0.9" opacity="0.85" />
                   <text x="414" y="41" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="600" fill="currentColor">36 requisitos (Q1–Q36)</text>
                   <text x="414" y="54" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.8" fill="currentColor" opacity="0.78">8 tabelas MySQL + Pandas no Colab</text>
 

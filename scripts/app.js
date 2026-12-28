@@ -1497,43 +1497,38 @@
     const readout = document.getElementById('medallionReadout');
     if (!readout || !stages.length || !stageLinks.length) return;
 
-    let activeStage = 'silver';
-    const stageOrder = ['fontes', 'bronze', 'silver', 'gold', 'consumo'];
+    let activeStage = 'schema';
+    const stageOrder = ['origem', 'etl', 'schema', 'manchester', 'painel'];
     const stageSpecs = {
-      fontes: {
-        camada: '01 Fontes (ONS, INMET e IBGE)',
-        formato: 'Parquet e tabelas públicas',
-        particao: 'Extração anual via Arrow em memória',
-        servicos: 'Python, BigQuery, CloudShell',
-        qualidade: 'Validação de dicionários e schema na entrada'
+      origem: {
+        k1: 'Origem & Volume', v1: 'Relatórios Excel (SharePoint) — cerca de 81 mil atendimentos (2024)',
+        k2: 'Unidade', v2: 'UPA de Lagoa Santa (Hospital Lindouro Avelar)',
+        k3: 'Rotina', v3: 'Consolidação direta da pasta do setor de Informação',
+        k4: 'Recorte', v4: 'Ocupação de leitos em tempo real ficou fora desta versão'
       },
-      bronze: {
-        camada: '02 Bronze (Raw)',
-        formato: 'Parquet e CSV originais imutáveis',
-        particao: 'bronze/<fonte>/ano=YYYY/',
-        servicos: 'Amazon S3 (raw)',
-        qualidade: 'Preservação integral de 9 anos (2016 a 2024)'
+      etl: {
+        k1: 'Camada & Linguagem', v1: 'Power Query (M) — leitura automatizada do SharePoint',
+        k2: 'Granularidade', v2: 'Linha por atendimento e diagnóstico (CID)',
+        k3: 'Tratamento', v3: 'Tipagem, limpeza de colunas e unificação de planilhas',
+        k4: 'Ganho Operacional', v4: 'Elimina consolidação manual de arquivos .xlsx diários'
       },
-      silver: {
-        camada: '03 Silver (Curated)',
-        formato: 'Apache Parquet (Snappy)',
-        particao: 'year=YYYY/month=MM/',
-        servicos: 'AWS Glue (PySpark), Crawler',
-        qualidade: 'Lean Silver: UTC para America/Sao_Paulo e agregação diária'
+      schema: {
+        k1: 'Tabela Fato', v1: 'f_metricas (volume de atendimentos e tempos de espera)',
+        k2: 'Dimensões (6)', v2: 'd_classificacao, d_calendario, d_medicos, d_CID, d_paciente, d_atendimentos',
+        k3: 'Evolução', v3: 'Adaptado do rascunho de 5 dimensões (Etapa 4) às colunas reais',
+        k4: 'Objetivo', v4: 'Consultas rápidas no Power BI sem duplicidade'
       },
-      gold: {
-        camada: '04 Gold (Analytics)',
-        formato: 'Constelação de Fatos (Athena)',
-        particao: 'CTAS 2016 + backfill anual 2017–2024',
-        servicos: 'Amazon Athena, Glue Catalog',
-        qualidade: '3 dimensões, 4 fatos e 2 tabelas analíticas (1 a 5,6 s)'
+      manchester: {
+        k1: 'Protocolo', v1: 'Classificação de Risco de Manchester (cores e prioridades)',
+        k2: 'Metas Locais', v2: '7.500 atendimentos/mês e 90% dentro dos prazos',
+        k3: 'Picos de Demanda', v3: '200 a 230 atendimentos/dia (06h–09h e 18h–21h)',
+        k4: 'Espera Média', v4: '61 min na base consolidada de 2024'
       },
-      consumo: {
-        camada: '05 Consumo BI/ML',
-        formato: 'Modelo Power BI e features diárias',
-        particao: 'Leitura particionada na Gold',
-        servicos: 'Power BI, Python, scikit-learn',
-        qualidade: 'Painel integrado (Eixo 4) e previsão de carga (Eixo 5)'
+      painel: {
+        k1: 'Estrutura', v1: 'Power BI (2 páginas, 1280 x 720): Visão Geral e Média de Tempo',
+        k2: 'Especialidade Líder', v2: 'Clínica Médica (62,72% do volume anual)',
+        k3: 'Filtros', v3: 'Classificação de Risco, Especialidade, Médico e Período',
+        k4: 'Indicadores', v4: '81 mil/ano, 6,72 mil/mês, 110/dia e 61 min de espera média'
       }
     };
 
@@ -1547,10 +1542,10 @@
         link.tabIndex = selected ? 0 : -1;
       });
       readout.innerHTML =
-        `<div><strong>Camada &amp; Formato</strong>${spec.camada} — ${spec.formato}</div>` +
-        `<div><strong>Particionamento</strong>${spec.particao}</div>` +
-        `<div><strong>Serviços AWS</strong>${spec.servicos}</div>` +
-        `<div><strong>Regra de Qualidade</strong>${spec.qualidade}</div>`;
+        `<div><strong>${spec.k1}</strong>${spec.v1}</div>` +
+        `<div><strong>${spec.k2}</strong>${spec.v2}</div>` +
+        `<div><strong>${spec.k3}</strong>${spec.v3}</div>` +
+        `<div><strong>${spec.k4}</strong>${spec.v4}</div>`;
     }
 
     function selectStage(stage) {

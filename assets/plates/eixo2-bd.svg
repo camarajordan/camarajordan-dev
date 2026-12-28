@@ -63,7 +63,7 @@
 
     <!-- VENDAS (bloco focal poroso) -->
     <rect x="156" y="112" width="108" height="68" fill="#242321" filter="url(#risoGrain)"/>
-    <rect x="156" y="112" width="108" height="68" fill="none" stroke="#4e6d8a" stroke-width="1.6"/>
+    <rect x="156" y="112" width="108" height="68" fill="none" stroke="#181715" stroke-width="1.4"/>
     <line x1="156" y1="132" x2="264" y2="132" stroke="rgba(241,237,228,0.3)" stroke-width="0.7"/>
     <text x="210" y="125" text-anchor="middle" font-size="9" font-weight="600" fill="#f1ede4">VENDAS</text>
     <text x="164" y="147" font-size="7.8" fill="rgba(241,237,228,0.88)">PK id_venda</text>
@@ -85,7 +85,7 @@
     <text x="438" y="161" font-size="7.8" fill="#5c5850">preco, estoque</text>
 
     <!-- Nota requisitos -->
-    <rect x="308" y="34" width="210" height="36" fill="rgba(78,109,138,0.08)" stroke="#4e6d8a" stroke-width="0.9"/>
+    <rect x="308" y="34" width="210" height="36" fill="rgba(24,21,16,0.05)" stroke="#181715" stroke-width="0.9"/>
     <text x="413" y="49" text-anchor="middle" font-size="8.5" font-weight="600" fill="#181715">36 requisitos (Q1–Q36)</text>
     <text x="413" y="62" text-anchor="middle" font-size="7.8" fill="#4e4b45">8 tabelas MySQL + Pandas no Colab</text>
 
