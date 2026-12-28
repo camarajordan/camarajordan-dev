@@ -12,37 +12,37 @@
       "id": "olist",
       "repo": "camarajordan/olist-vendas-sql-bi",
       "branch": "main",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "eixo2-bd",
       "repo": "camarajordan/sgv-modelagem-relacional",
       "branch": "main",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "energia-datalake",
       "repo": "camarajordan/energia-clima-datalake-aws",
       "branch": "main",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "energia-ml",
       "repo": "camarajordan/energia-clima-ml-previsao",
       "branch": "main",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "eixo3-bi",
       "repo": "camarajordan/grupo-petropolis-dw-bi",
       "branch": "main",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "eixo3-saude",
       "repo": "camarajordan/upa-lagoa-santa-bi-saude",
       "branch": "main",
-      "enabled": false
+      "enabled": true
     }
   ]
 }
