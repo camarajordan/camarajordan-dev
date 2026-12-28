@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página não encontrada — Jordan Câmara</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <script>
+    try {
+      const saved = localStorage.getItem('color-scheme');
+      if (saved === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/base.css">
+  <style>
+    .not-found {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      text-align: center;
+    }
+    .not-found-card {
+      max-width: 520px;
+    }
+    .not-found-code {
+      font-size: clamp(3rem, 8vw, 5rem);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .not-found-text {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--ink-body);
+      margin: 0 0 24px;
+    }
+    .not-found-link {
+      display: inline-block;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      border-bottom: 1px solid var(--hairline-strong);
+      padding-bottom: 2px;
+    }
+    .not-found-link:hover,
+    .not-found-link:focus-visible {
+      border-bottom-color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <div class="not-found-card">
+      <p class="not-found-code">404</p>
+      <p class="not-found-text">Este endereço não existe ou foi movido. Volte ao índice principal para explorar os estudos de caso de Engenharia de Dados, TI em Saúde, BI e Cloud (AWS).</p>
+      <a class="not-found-link" href="./index.html">← Voltar para Jordan Câmara</a>
+    </div>
+  </main>
+</body>
+</html>

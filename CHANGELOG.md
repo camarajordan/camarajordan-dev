@@ -1,12 +1,18 @@
 # Changelog
 
-## [0.2.0] - 2026-12-25
+Todas as mudanças relevantes do portfólio `camarajordan.dev` são registradas aqui.
 
-- Adiciona estudos de caso por período e downloads individuais de entregas selecionadas.
-- Substitui diagramas ilustrativos da home por capturas, gráficos e diagramas extraídos dos trabalhos.
-- Atualiza a apresentação visual e documenta o sistema de design revisado.
+## [1.0.0] — 2026-12-28
 
-## [0.1.0] - 2026-12-24
+### Adicionado
+- Arquitetura híbrida **Single Source of Truth** (`projects.manifest.json`, `scripts/sync_projects.py`, `.github/workflows/sync-portfolio.yml`) conectada aos 7 repositórios verdade de projetos.
+- **Painel interativo web anonimizado da UPA de Lagoa Santa** (`demos/upa-lagoa-santa.html`, `scripts/upa-dashboard.js`, `styles/upa-dashboard.css`, `data/upa-lagoa-santa-cube.json` — `77,6 KB`, `0%` deriva, `172` médicos sintéticos, cross-filtering nas 2 páginas `Visão Geral` e `Média Tempo`).
+- Acabamento de produção e SEO: `assets/favicon.svg`, `assets/og-cover.png`, metadados Open Graph / Twitter Card, `robots.txt`, `sitemap.xml` e `404.html`.
 
-- Primeira versão modular do portfólio editorial em HTML, CSS e JavaScript sem etapa de build.
-- Inclui temas papel/escuro, textura procedural, baixo-relevo, diagrama Medalhão, catálogo pesquisável e folhas editoriais.
+### Alterado
+- Política de downloads: apenas a **entrega final (documento executivo)** fica disponível para download direto em cada estudo de caso; demais arquivos exibem solicitação direta via WhatsApp `(31) 97160-1204`.
+- Removida a pasta legada `downloads/` (reduzindo o repositório de ~255 MB para menos de 10 MB).
+- Reordenados os destaques: `001` agora é **Saúde — BI Operacional da UPA de Lagoa Santa** com prancha editorial em preto e branco.
+
+## [0.2.0] — 2026-12-25
+- Estudos de caso completos em formato de artigo contínuo, sem barra lateral fixa, com blocos de código reais e tema claro/escuro em papel prensado.
