@@ -18,6 +18,31 @@
   <meta name="twitter:title" content="Olist — Análise de Vendas com SQL e Power BI — Jordan Câmara">
   <meta name="twitter:description" content="Análise do conjunto público de e-commerce da Olist (2016 a 2018), com ingestão e padronização de oito bases CSV em MySQL na Azure e painel de duas páginas no Power BI.">
   <meta name="twitter:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Olist — Análise de Vendas com SQL e Power BI",
+  "description": "Análise do conjunto público de e-commerce da Olist (2016 a 2018), com ingestão e padronização de oito bases CSV em MySQL na Azure e painel de duas páginas no Power BI.",
+  "url": "https://camarajordan.dev/projetos/olist-vendas-bi/",
+  "inLanguage": "pt-BR",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "image": "https://camarajordan.dev/assets/og-cover.png",
+  "articleSection": "Dados & SQL",
+  "keywords": "SQL, MySQL na Azure, Power BI, CSV",
+  "codeRepository": "https://github.com/camarajordan/olist-vendas-sql-bi"
+}
+  </script>
   <script>
     try {
       const savedScheme = localStorage.getItem('color-scheme');
@@ -32,7 +57,7 @@
   </script>
   <link rel="stylesheet" href="../../styles/tokens.css">
   <link rel="stylesheet" href="../../styles/base.css">
-  <link rel="stylesheet" href="../../styles/components.css?v=20261228b">
+  <link rel="stylesheet" href="../../styles/components.css?v=20261229a">
 </head>
 <body id="topo">
   <a href="#projectPageRoot" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
@@ -57,14 +82,57 @@
         <span>Estudo de Caso / Dados &amp; SQL</span>
       </div>
       <div id="projectPageRoot" data-project-id="olist">
-        <div class="case-layout case-layout--article">
-          <article class="case-story">
-            <header class="case-intro">
-              <h1 class="sheet-title">Olist — Análise de Vendas com SQL e Power BI</h1>
-              <p class="case-summary">Análise do conjunto público de e-commerce da Olist (2016 a 2018), com ingestão e padronização de oito bases CSV em MySQL na Azure e painel de duas páginas no Power BI.</p>
-            </header>
-          </article>
-        </div>
+<div class="case-layout case-layout--article"><article class="case-story"><header class="case-intro"><h1 id="caseTitle" class="sheet-title">Olist — Análise de Vendas com SQL e Power BI</h1><div class="sheet-meta">Dados & SQL, 2024/1 (Concluído)</div><p class="case-credit">Projeto acadêmico desenvolvido em equipe; este estudo reúne artefatos coletivos.</p><p class="case-summary">Análise do conjunto público de e-commerce da Olist (2016 a 2018), com ingestão e padronização de oito bases CSV em MySQL na Azure e painel de duas páginas no Power BI.</p><p class="case-updated" style="font-size:12px;opacity:0.7;margin-top:8px;"><time datetime="2026-12-29">Atualizado em 29/12/2026</time></p></header><section class="case-section" id="sec-abertura" aria-labelledby="sec-abertura-heading"><div class="case-prose"><h2 id="sec-abertura-heading" class="case-section-title">1) Por que analisar vendas de um marketplace brasileiro?</h2><p class="case-summary">No Eixo 1 de Tecnologia em Banco de Dados na PUC Minas (2024/1), nossa equipe escolheu o conjunto público de e-commerce da Olist no Kaggle para montar uma aplicação completa de tratamento e visualização de dados. A plataforma conecta pequenos lojistas a grandes marketplaces no Brasil, e o recorte de 2016 a 2018 reúne pedidos, itens, pagamentos, logística e avaliações em um mesmo ecossistema.</p><p class="case-summary">Trabalhamos com oito dos nove arquivos CSV disponíveis sob licença CC BY-NC-SA 4.0, deixando de fora de propósito a tabela de tradução de categorias para o inglês. Também mantivemos o escopo em um panorama macro das vendas nacionais, sem aprofundar nichos específicos como cosméticos ou eletrônicos.</p></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/olist-dashboard-original.jpeg" alt="Captura original da página Análise Geral do Power BI entregue na Etapa 6, com filtro de categoria, volume mensal de compras, vendedores ativos, tempo médio de entrega, ticket médio, formas de pagamento e mapa por estado." loading="lazy"></div><figcaption>Visão geral da página Análise Geral entregue no Power BI (Etapa 6), reunindo volume mensal, vendedores, tempo de entrega, ticket médio, pagamentos e mapa por estado.</figcaption></figure></div></section><section class="case-section" id="sec-ingestao" aria-labelledby="sec-ingestao-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-ingestao-heading" class="case-section-title">2) Da nuvem no Azure MySQL à carga manual dos oito CSVs</h2><p class="case-summary">Como o trabalho era em grupo, um banco local impediria que todos acessassem e modificassem as tabelas ao mesmo tempo. Provisionamos um servidor Azure Database for MySQL 8.0 (tier B1ms, 1 vCore, 2 GiB de RAM e 20 GiB de armazenamento) e conectamos as estações da equipe pelo MySQL Workbench.</p><p class="case-summary">A primeira tentativa com o Table Data Import Wizard esbarrou em lentidão e vários erros de importação. Migramos então para scripts SQL manuais: criamos cada tabela com tipos ajustados ao conteúdo (como CHAR(32) para os identificadores de 32 caracteres em vez de VARCHAR(255)) e fizemos a carga com LOAD DATA LOCAL INFILE.</p><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/olist-arquitetura.png" alt="Diagrama original do projeto: dados do Kaggle seguem por SQL para o servidor Azure MySQL, passam por processamento SQL e são apresentados no Power BI." loading="lazy"></div><figcaption>Arquitetura documentada na entrega final: extração do Kaggle, carga e processamento via SQL no Azure MySQL e apresentação no Power BI.</figcaption></figure></div><p class="case-summary">Ao tentar declarar chaves estrangeiras durante a criação inicial, surgiram erros de referência a tabelas ainda não criadas; decidimos manter as chaves primárias na carga e deixar as chaves estrangeiras para uma etapa posterior.</p></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">query_captura_dados.sql (trechos)</div><pre><code><span class="tok-cmt">-- Definição manual de tipos e chaves primárias</span>
+<span class="tok-kw">CREATE TABLE</span> olist_orders_dataset (
+  order_id <span class="tok-fn">CHAR</span>(<span class="tok-num">32</span>) <span class="tok-kw">PRIMARY KEY</span>,
+  customer_id <span class="tok-fn">CHAR</span>(<span class="tok-num">32</span>),
+  order_status <span class="tok-fn">VARCHAR</span>(<span class="tok-num">255</span>),
+  order_purchase_timestamp <span class="tok-fn">TIMESTAMP</span>,
+  order_approved_at <span class="tok-fn">TIMESTAMP</span>,
+  order_delivered_carrier_date <span class="tok-fn">TIMESTAMP</span>,
+  order_delivered_customer_date <span class="tok-fn">TIMESTAMP</span>,
+  order_estimated_delivery_date <span class="tok-fn">TIMESTAMP</span>
+);
+
+<span class="tok-kw">CREATE TABLE</span> olist_order_items_dataset (
+  order_id <span class="tok-fn">CHAR</span>(<span class="tok-num">32</span>),
+  order_item_id <span class="tok-fn">INT</span>,
+  product_id <span class="tok-fn">CHAR</span>(<span class="tok-num">32</span>),
+  seller_id <span class="tok-fn">CHAR</span>(<span class="tok-num">32</span>),
+  shipping_limit_date <span class="tok-fn">TIMESTAMP</span>,
+  price <span class="tok-fn">DECIMAL</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>),
+  freight_value <span class="tok-fn">DECIMAL</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>),
+  <span class="tok-kw">PRIMARY KEY</span> (order_id, order_item_id)
+);
+
+<span class="tok-cmt">-- Carga direta do CSV no Azure MySQL</span>
+<span class="tok-kw">LOAD DATA LOCAL INFILE</span> <span class="tok-str">'/caminho/local/olist_orders_dataset.csv'</span>
+<span class="tok-kw">INTO TABLE</span> olist_orders_dataset
+<span class="tok-kw">FIELDS TERMINATED BY</span> <span class="tok-str">','</span>
+<span class="tok-kw">ENCLOSED BY</span> <span class="tok-str">'"'</span>
+<span class="tok-kw">LINES TERMINATED BY</span> <span class="tok-str">'\n'</span>
+<span class="tok-kw">IGNORE</span> <span class="tok-num">1</span> <span class="tok-kw">ROWS</span>;</code></pre><figcaption>Trechos do script SQL no repositório do projeto: definição manual de tipos e carga direta do CSV com LOAD DATA LOCAL INFILE.</figcaption></figure></div></div></section><section class="case-section" id="sec-padronizacao" aria-labelledby="sec-padronizacao-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-padronizacao-heading" class="case-section-title">3) Padronização das oito tabelas e tradução de colunas em SQL</h2><p class="case-summary">Como os arquivos publicados pela Olist no Kaggle já vieram organizados e normalizados em oito tabelas relacionadas, nossa etapa de limpeza e transformação concentrou-se em traduzir e padronizar os nomes de tabelas e colunas para português no schema olistcsv.</p><p class="case-summary">Executamos os comandos RENAME TABLE e ALTER TABLE ... RENAME COLUMN diretamente no Azure MySQL para transformar nomes como olist_orders_dataset e olist_order_payments_dataset em Pedidos, Pagamentos_Pedidos, Itens_Pedidos, Produtos, Clientes, Vendedores, Analises_Pedidos e Geolocalizacao.</p><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/olist-esquema-dados.png" alt="Esquema original das oito bases CSV do Kaggle com as chaves de relacionamento order_id, customer_id, product_id, seller_id e zip_code_prefix." loading="lazy"></div><figcaption>Figura 1 do relatório final: esquema original das oito bases do Kaggle e suas chaves de relacionamento (order_id, customer_id, product_id, seller_id e zip_code_prefix).</figcaption></figure></div></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">Query Alter Table.sql (trechos)</div><pre><code><span class="tok-kw">USE</span> olistcsv;
+
+<span class="tok-cmt">-- Ajustando nome da tabela de pedidos e suas colunas</span>
+<span class="tok-kw">RENAME TABLE</span> olist_orders_dataset <span class="tok-kw">TO</span> Pedidos;
+
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> order_id <span class="tok-kw">TO</span> ID_Pedido;
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> customer_id <span class="tok-kw">TO</span> ID_Cliente;
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> order_status <span class="tok-kw">TO</span> Status_Pedido;
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> order_purchase_timestamp <span class="tok-kw">TO</span> Data_Hora_de_Compra_Pedido;
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> order_approved_at <span class="tok-kw">TO</span> Data_Aprovacao_Pedido;
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> order_delivered_carrier_date <span class="tok-kw">TO</span> Data_Entrega_Transportadora;
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> order_delivered_customer_date <span class="tok-kw">TO</span> Data_Entrega_Cliente;
+<span class="tok-kw">ALTER TABLE</span> Pedidos <span class="tok-kw">RENAME COLUMN</span> order_estimated_delivery_date <span class="tok-kw">TO</span> Data_Estimada_de_Entrega_Pedido;
+
+<span class="tok-cmt">-- Ajustando nome da tabela de pagamentos e suas colunas</span>
+<span class="tok-kw">RENAME TABLE</span> olist_order_payments_dataset <span class="tok-kw">TO</span> Pagamentos_Pedidos;
+
+<span class="tok-kw">ALTER TABLE</span> Pagamentos_Pedidos <span class="tok-kw">RENAME COLUMN</span> order_id <span class="tok-kw">TO</span> ID_Pedido;
+<span class="tok-kw">ALTER TABLE</span> Pagamentos_Pedidos <span class="tok-kw">RENAME COLUMN</span> payment_sequential <span class="tok-kw">TO</span> Pagamento_Sequencial;
+<span class="tok-kw">ALTER TABLE</span> Pagamentos_Pedidos <span class="tok-kw">RENAME COLUMN</span> payment_type <span class="tok-kw">TO</span> Tipo_de_Pagamento;
+<span class="tok-kw">ALTER TABLE</span> Pagamentos_Pedidos <span class="tok-kw">RENAME COLUMN</span> payment_installments <span class="tok-kw">TO</span> Parcelamento_de_Pagamento;
+<span class="tok-kw">ALTER TABLE</span> Pagamentos_Pedidos <span class="tok-kw">RENAME COLUMN</span> payment_value <span class="tok-kw">TO</span> Valor_Pagamento;</code></pre><figcaption>Trecho do script de transformação executado no MySQL para padronizar nomes de tabelas e colunas em português antes da visualização.</figcaption></figure></div></div></section><section class="case-section" id="sec-painel" aria-labelledby="sec-painel-heading"><div class="case-prose"><h2 id="sec-painel-heading" class="case-section-title">4) Duas páginas no Power BI alimentadas por consultas SQL</h2><p class="case-summary">A visualização foi o primeiro contato da equipe com o Power BI. Após configurar a autenticação e instalar o MySQL Connector para acessar o servidor na Azure, optamos por gerar tabelas resumidas via consultas SQL (como QtdPedidos, QtdTipoPagamento, QtdVendedores, TempoMédioEntrega, TicketMédio, QtdStatus e Titulo_comentario_da_revisao) em vez de importar o banco bruto inteiro para o relatório.</p><p class="case-summary">O arquivo DashboardOlistcsv.pbix organiza o painel em duas páginas (1280 x 720) conectadas por um menu lateral e um filtro por categoria de produto no topo:</p><ul class="case-bullets"><li>Análise Geral: acompanha os meses com maior volume de compras, quantidade de vendedores ativos (3.095), tempo médio de entrega (17 dias), ticket médio, formas de pagamento (cartão de crédito, boleto, voucher e cartão de débito) e mapa de vendas por estado, com destaque para São Paulo, Minas Gerais e Paraná.</li><li>Feedback/Status: reúne a distribuição dos status de pedidos, o mapa regional e uma nuvem de palavras com os títulos das avaliações dos clientes, evidenciando termos recorrentes como recomendo, Ótimo, produto, bom e Excelente.</li></ul></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/olist-dashboard-feedback.jpeg" alt="Captura original da página Feedback/Status do Power BI entregue na Etapa 6, com gráfico de barras de status dos pedidos, mapa estadual e nuvem de palavras dos títulos das avaliações dos clientes." loading="lazy"></div><figcaption>Segunda página entregue no relatório final (Feedback/Status): barras de status de pedidos, mapa estadual e nuvem de palavras dos títulos de avaliação.</figcaption></figure></div></section><section class="case-section" id="sec-proximos-passos" aria-labelledby="sec-proximos-passos-heading"><div class="case-prose"><h2 id="sec-proximos-passos-heading" class="case-section-title">5) Próximos passos</h2><p class="case-summary">A entrega original de 2024/1 está preservada aqui como foi construída pela equipe. Na conclusão do relatório final, registramos caminhos naturais para evoluir o estudo:</p><ul class="case-bullets"><li>Desdobrar a visão macro em recortes micro por segmento, como cosméticos, vestuário e eletrônicos.</li><li>Consolidar o modelo relacional no MySQL com chaves estrangeiras e consultas analíticas mais elaboradas.</li><li>Publicar uma versão interativa do painel sobre os dados públicos da Olist via Publish to web (Microsoft 365 E5 Developer).</li></ul></div><p class="case-stack"><strong>Stack.</strong> SQL, MySQL na Azure, Power BI, CSV</p></section><div class="sheet-footer"><div><a href="https://github.com/camarajordan/olist-vendas-sql-bi" target="_blank" rel="noopener noreferrer">Repositório do projeto →</a></div><a href="../../index.html#projetos">← voltar aos projetos</a></div><nav class="project-pager" aria-label="Navegação entre estudos de caso"><div><a class="project-pager-link" href="../../projetos/energia-clima-ml/"><span class="project-pager-dir">← Projeto anterior</span><span class="project-pager-title">Energia &amp; Clima — Modelagem Preditiva (ML) + Estudo de Caso</span></a></div><a class="project-pager-home" href="../../index.html#projetos">Todos os projetos</a><div class="project-pager-next"><a class="project-pager-link" href="../../projetos/sgv-modelagem-relacional/"><span class="project-pager-dir">Próximo projeto →</span><span class="project-pager-title">Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)</span></a></div></nav></article></div>
       </div>
     </div>
   </main>
@@ -83,14 +151,14 @@
     </div>
   </footer>
 
-  <script defer src="../../scripts/paper.js?v=20261228b"></script>
-  <script defer src="../../scripts/theme.js?v=20261228b"></script>
-  <script defer src="../../scripts/project-downloads.js?v=20261228b"></script>
-  <script defer src="../../scripts/synced-projects.js?v=20261228b"></script>
-  <script defer src="../../scripts/projects-data.js?v=20261228b"></script>
-  <script defer src="../../scripts/case-renderer.js?v=20261228b"></script>
+  <script defer src="../../scripts/paper.js?v=20261229a"></script>
+  <script defer src="../../scripts/theme.js?v=20261229a"></script>
+  <script defer src="../../scripts/project-downloads.js?v=20261229a"></script>
+  <script defer src="../../scripts/synced-projects.js?v=20261229a"></script>
+  <script defer src="../../scripts/projects-data.js?v=20261229a"></script>
+  <script defer src="../../scripts/case-renderer.js?v=20261229a"></script>
   <!-- 100% privacy-first analytics -->
-  <script async data-hostname="camarajordan.dev" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async data-hostname="camarajordan.dev" data-detect-404="true" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <script async data-extensions="pdf,csv,docx,xlsx,pptx,zip,doc,xls,pbix" src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>

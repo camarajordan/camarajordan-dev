@@ -18,6 +18,31 @@
   <meta name="twitter:title" content="Combustíveis — ETL e Análise Comparativa de Preços (ANP) — Jordan Câmara">
   <meta name="twitter:description" content="Primeiro projeto real de ETL da graduação: pipeline em Python e PostgreSQL sobre dados públicos da ANP com painel comparativo no Power BI.">
   <meta name="twitter:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Combustíveis — ETL e Análise Comparativa de Preços (ANP)",
+  "description": "Primeiro projeto real de ETL da graduação: pipeline em Python e PostgreSQL sobre dados públicos da ANP com painel comparativo no Power BI.",
+  "url": "https://camarajordan.dev/projetos/combustiveis-anp/",
+  "inLanguage": "pt-BR",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "image": "https://camarajordan.dev/assets/og-cover.png",
+  "articleSection": "Dados & SQL",
+  "keywords": "Python, Pandas, PostgreSQL, SQLAlchemy, Power BI",
+  "codeRepository": "https://github.com/camarajordan/anp-combustiveis-etl"
+}
+  </script>
   <script>
     try {
       const savedScheme = localStorage.getItem('color-scheme');
@@ -32,7 +57,7 @@
   </script>
   <link rel="stylesheet" href="../../styles/tokens.css">
   <link rel="stylesheet" href="../../styles/base.css">
-  <link rel="stylesheet" href="../../styles/components.css?v=20261228b">
+  <link rel="stylesheet" href="../../styles/components.css?v=20261229a">
 </head>
 <body id="topo">
   <a href="#projectPageRoot" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
@@ -57,14 +82,18 @@
         <span>Estudo de Caso / Dados &amp; SQL</span>
       </div>
       <div id="projectPageRoot" data-project-id="combustiveis-anp">
-        <div class="case-layout case-layout--article">
-          <article class="case-story">
-            <header class="case-intro">
-              <h1 class="sheet-title">Combustíveis — ETL e Análise Comparativa de Preços (ANP)</h1>
-              <p class="case-summary">Primeiro projeto real de ETL da graduação: pipeline em Python e PostgreSQL sobre dados públicos da ANP com painel comparativo no Power BI.</p>
-            </header>
-          </article>
-        </div>
+<div class="case-layout case-layout--article"><article class="case-story"><header class="case-intro"><h1 id="caseTitle" class="sheet-title">Combustíveis — ETL e Análise Comparativa de Preços (ANP)</h1><div class="sheet-meta">Dados & SQL, 2023/1 (Concluído)</div><p class="case-credit">Projeto acadêmico desenvolvido em equipe; este estudo reúne artefatos coletivos.</p><p class="case-summary">Primeiro projeto real de ETL da graduação: pipeline em Python e PostgreSQL sobre dados públicos da ANP com painel comparativo no Power BI.</p><p class="case-updated" style="font-size:12px;opacity:0.7;margin-top:8px;"><time datetime="2026-12-29">Atualizado em 29/12/2026</time></p></header><section class="case-section" id="sec-abertura" aria-labelledby="sec-abertura-heading"><div class="case-prose"><h2 id="sec-abertura-heading" class="case-section-title">1) Por que preços de combustíveis?</h2><p class="case-summary">No primeiro semestre de Tecnologia em Banco de Dados na PUC Minas (2023/1), nossa equipe precisava construir a primeira aplicação real de tratamento de dados. Escolhemos a série histórica pública da ANP por ser um tema que todo mundo sente no bolso: quanto o preço na bomba muda entre regiões, estados e bandeiras?</p><p class="case-summary">Trabalhamos com quatro arquivos CSV da ANP referentes a 2018 e 2020 (janeiro e fevereiro de cada ano), deixando de fora a coluna Valor de Compra por concentrar cerca de 70% de valores nulos.</p></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/combustiveis-dashboard-original.png" alt="Captura original do painel Power BI entregue na Etapa 5: três cartões superiores (Valor de Venda 2018, Valor de Venda 2020 e Diferença), gráficos de colunas por região e estado e treemap por bandeira." loading="lazy"></div><figcaption>Visão geral do painel entregue na Etapa 5 (Power BI), reunindo os seis visuais montados pela equipe em 2023/1.</figcaption></figure></div></section><section class="case-section" id="sec-pipeline" aria-labelledby="sec-pipeline-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-pipeline-heading" class="case-section-title">2) Como levamos os CSVs da ANP até o PostgreSQL</h2><p class="case-summary">Baixamos os arquivos mensais da ANP no Portal de Dados Abertos (separados por ponto e vírgula, com 16 colunas originais) e desenhamos um fluxo em camadas no PostgreSQL: dados brutos na tabela SoR, base limpa na SoT e uma tabela final para leitura no Power BI.</p><p class="case-summary">Em Python com Pandas e SQLAlchemy, o script lia as credenciais de um config.yaml e criava o banco automaticamente via sqlalchemy_utils. Depois de concatenar os quatro períodos (2018-01, 2018-02, 2020-01 e 2020-02) em dados_combustiveis_sor, trocava vírgula por ponto, convertia para float32 e gravava sete colunas em dados_combustiveis_sot.</p><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/combustiveis-arquitetura-original.png" alt="Diagrama original da documentação da Etapa 5: base CSV da ANP, extração para desenvolvimento, carga SoR, agregação por estado, bandeira e produto, carga SoT e dashboard." loading="lazy"></div><figcaption>Arquitetura desenhada na documentação da Etapa 5. Na prática, usamos PostgreSQL local em vez de banco em nuvem.</figcaption></figure></div><p class="case-summary">Na etapa final do etapa-2/main.py, agrupamos os dados por região, estado, produto, bandeira e período para calcular o preço médio e preparamos a tabela dados_combustiveis_spec para exportação ao Power BI.</p></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">etapa-2/main.py (trecho final)</div><pre><code><span class="tok-cmt"># Agregação por região, estado, produto, bandeira e período</span>
+tabela_agregada = (
+    df.<span class="tok-fn">groupby</span>([
+        <span class="tok-str">"regiao"</span>, <span class="tok-str">"estado"</span>, <span class="tok-str">"produto"</span>,
+        <span class="tok-str">"bandeira"</span>, <span class="tok-str">"periodo"</span>
+    ])[<span class="tok-str">"valor de venda"</span>]
+    .<span class="tok-fn">mean</span>()
+    .<span class="tok-fn">reset_index</span>()
+)
+
+TB_SPEC = <span class="tok-str">"dados_combustiveis_spec"</span>
+df.<span class="tok-fn">to_sql</span>(TB_SPEC, con=engine, if_exists=<span class="tok-str">"replace"</span>, index=<span class="tok-kw">False</span>)</code></pre><figcaption>Trecho do pipeline Python entregue para carga da tabela dados_combustiveis_spec no PostgreSQL.</figcaption></figure></div></div></section><section class="case-section" id="sec-painel" aria-labelledby="sec-painel-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-painel-heading" class="case-section-title">3) Como organizamos o painel no Power BI</h2><p class="case-summary">Exportamos dados_combustiveis_spec do PostgreSQL em CSV e importamos o arquivo no Power BI. A página única (1280 × 720) foi pensada para responder três perguntas em sequência:</p><ul class="case-bullets"><li>Cartões de 2018, 2020 e Diferença: mostram o comparativo entre os dois anos logo no topo esquerdo.</li><li>Colunas agrupadas por região e por estado: comparam os dois períodos nas cinco regiões e nas 27 UFs.</li><li>Treemap por bandeira: distribui as 70 bandeiras da amostra, com destaque para bandeira branca, Petrobras Distribuidora, Ipiranga e Raízen.</li></ul><p class="case-summary">Na apresentação final da disciplina (Etapa 6), a equipe demonstrou esse arquivo ao vivo e registrou nos slides quedas de 20% no geral e 24% na gasolina, levantando a hipótese do lockdown. Toda a entrega original está preservada nos downloads ao final desta página.</p></div><div class="case-split-side"><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/combustiveis-zoom-cartoes.png" alt="Zoom nos três cartões superiores do dashboard original: Valor de Venda 2018, Valor de Venda 2020 e Diferença." loading="lazy"></div><figcaption>Cartões no topo do painel entregue na Etapa 5: Valor de Venda 2018, Valor de Venda 2020 e Diferença.</figcaption></figure></div></div></div></section><section class="case-section" id="sec-proximos-passos" aria-labelledby="sec-proximos-passos-heading"><div class="case-prose"><h2 id="sec-proximos-passos-heading" class="case-section-title">4) Próximos passos</h2><p class="case-summary">A entrega original de 2023/1 está preservada intacta aqui para documentar fielmente como o projeto foi construído. Na apresentação final (Etapa 6), a equipe mapeou a evolução natural da arquitetura:</p><ul class="case-bullets"><li>Substituir o PostgreSQL local pelo AWS Redshift para maior escalabilidade.</li><li>Executar o script Python no AWS Glue com orquestração via AWS Step Functions para automatizar coleta e tratamento.</li><li>Explorar a camada de visualização com Amazon QuickSight.</li><li>Ampliar a série histórica em uma futura versão para cobrir períodos completos.</li></ul></div><p class="case-stack"><strong>Stack.</strong> Python, Pandas, PostgreSQL, SQLAlchemy, Power BI</p></section><div class="sheet-footer"><div><a href="https://github.com/camarajordan/anp-combustiveis-etl" target="_blank" rel="noopener noreferrer">Repositório do projeto →</a></div><a href="../../index.html#projetos">← voltar aos projetos</a></div><nav class="project-pager" aria-label="Navegação entre estudos de caso"><div><a class="project-pager-link" href="../../projetos/sgv-modelagem-relacional/"><span class="project-pager-dir">← Projeto anterior</span><span class="project-pager-title">Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)</span></a></div><a class="project-pager-home" href="../../index.html#projetos">Todos os projetos</a><div class="project-pager-next"><a class="project-pager-link" href="../../projetos/grupo-petropolis-bi/"><span class="project-pager-dir">Próximo projeto →</span><span class="project-pager-title">Grupo Petrópolis — Data Warehouse &amp; Business Intelligence</span></a></div></nav></article></div>
       </div>
     </div>
   </main>
@@ -83,14 +112,14 @@
     </div>
   </footer>
 
-  <script defer src="../../scripts/paper.js?v=20261228b"></script>
-  <script defer src="../../scripts/theme.js?v=20261228b"></script>
-  <script defer src="../../scripts/project-downloads.js?v=20261228b"></script>
-  <script defer src="../../scripts/synced-projects.js?v=20261228b"></script>
-  <script defer src="../../scripts/projects-data.js?v=20261228b"></script>
-  <script defer src="../../scripts/case-renderer.js?v=20261228b"></script>
+  <script defer src="../../scripts/paper.js?v=20261229a"></script>
+  <script defer src="../../scripts/theme.js?v=20261229a"></script>
+  <script defer src="../../scripts/project-downloads.js?v=20261229a"></script>
+  <script defer src="../../scripts/synced-projects.js?v=20261229a"></script>
+  <script defer src="../../scripts/projects-data.js?v=20261229a"></script>
+  <script defer src="../../scripts/case-renderer.js?v=20261229a"></script>
   <!-- 100% privacy-first analytics -->
-  <script async data-hostname="camarajordan.dev" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async data-hostname="camarajordan.dev" data-detect-404="true" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <script async data-extensions="pdf,csv,docx,xlsx,pptx,zip,doc,xls,pbix" src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>

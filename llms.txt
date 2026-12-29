@@ -1,0 +1,18 @@
+# Jordan Câmara — camarajordan.dev
+
+> Portfólio profissional de Jordan Câmara (Engenharia de Dados, TI em Saúde, Business Intelligence, Cloud AWS e Machine Learning).
+
+## Páginas principais
+
+- [Portfólio principal](https://camarajordan.dev/): Visão geral, estudos de caso em destaque, formação acadêmica e currículo.
+- [Demo interativa UPA Lagoa Santa](https://camarajordan.dev/demos/upa-lagoa-santa.html): Painel operacional anonimizado (80.626 atendimentos em 2024, 60,97 min de espera média, 172 médicos sintéticos, k-anonimato >= 5 sob ISO/IEC 20889:2018 e LGPD).
+
+## Estudos de caso
+
+- [Saúde — BI Operacional da UPA de Lagoa Santa](https://camarajordan.dev/projetos/upa-lagoa-santa/): Modelagem dimensional, ETL em Power Query M, DAX, anonimização irreversível (ISO/IEC 20889:2018 e LGPD) e demonstração web interativa.
+- [Energia & Clima — Data Lake Medalhão (AWS)](https://camarajordan.dev/projetos/energia-clima-aws/): Arquitetura Bronze, Silver e Gold com Python, BigQuery, AWS S3, Glue, Athena e Parquet.
+- [Energia & Clima — Modelagem Preditiva (ML)](https://camarajordan.dev/projetos/energia-clima-ml/): Séries temporais e validação temporal em Python para previsão de demanda energética.
+- [Olist — Análise de Vendas com SQL e Power BI](https://camarajordan.dev/projetos/olist-vendas-bi/): Tratamento de dados, banco MySQL na Azure, consultas analíticas em SQL e painel em Power BI.
+- [Sistema de Gestão de Vendas — Modelagem Relacional](https://camarajordan.dev/projetos/sgv-modelagem-relacional/): Projeto lógico, físico e consultas SQL em MySQL para gestão comercial.
+- [Combustíveis ANP — ETL e Análise Comparativa de Preços](https://camarajordan.dev/projetos/combustiveis-anp/): Pipeline ETL e análise comparativa de preços de combustíveis com dados públicos da ANP.
+- [Grupo Petrópolis — Data Warehouse & Business Intelligence](https://camarajordan.dev/projetos/grupo-petropolis-bi/): Modelagem dimensional de Data Warehouse e indicadores de Business Intelligence.

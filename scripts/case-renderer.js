@@ -113,7 +113,7 @@
               `<p class="upa-embed-label">Demonstração interativa (Web)</p>` +
               `<p class="upa-embed-title">Painel operacional anonimizado (ISO/IEC 20889:2018)</p>` +
             `</div>` +
-            `<a class="upa-embed-fullscreen-link" href="${assetBase}demos/upa-lagoa-santa.html" target="_blank" rel="noopener noreferrer">Abrir em tela cheia ↗</a>` +
+            `<a class="upa-embed-fullscreen-link" href="${assetBase}demos/upa-lagoa-santa.html" target="_blank" rel="noopener noreferrer" data-simple-event="open_upa_fullscreen">Abrir em tela cheia ↗</a>` +
           `</div>` +
           `<p class="upa-embed-note">Versão web interativa alimentada pelo cubo agregado da base 100% anonimizada (zero registros de pacientes, 172 médicos sintéticos e 0% de deriva nos KPIs). O modelo Power BI original em Power Query M e DAX segue documentado acima e no repositório.</p>` +
           `<div id="upaInteractiveMount"></div>` +

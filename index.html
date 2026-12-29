@@ -6,6 +6,7 @@
   <title>Jordan Câmara — camarajordan.dev</title>
   <meta name="description" content="Portfólio de Jordan Câmara — Engenharia de Dados, TI em Saúde, BI &amp; Dashboards, Cloud &amp; AWS e Machine Learning.">
   <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://camarajordan.dev/">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -17,6 +18,41 @@
   <meta name="twitter:title" content="Jordan Câmara — camarajordan.dev">
   <meta name="twitter:description" content="Estudos de caso em Engenharia de Dados, TI em Saúde, BI, Cloud (AWS) e Machine Learning.">
   <meta name="twitter:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Jordan Câmara",
+        "url": "https://camarajordan.dev/",
+        "jobTitle": "Especialista em Dados, BI e TI em Saúde",
+        "sameAs": [
+          "https://github.com/camarajordan",
+          "https://linkedin.com/in/camarajordan"
+        ],
+        "knowsAbout": [
+          "Engenharia de Dados",
+          "Business Intelligence",
+          "Power BI",
+          "TI em Saúde",
+          "LGPD",
+          "ISO/IEC 20889:2018",
+          "AWS",
+          "SQL",
+          "Python",
+          "Machine Learning"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Jordan Câmara — Portfólio",
+        "url": "https://camarajordan.dev/",
+        "inLanguage": "pt-BR"
+      }
+    ]
+  }
+  </script>
   <script>
     try {
       const savedScheme = localStorage.getItem('color-scheme');
@@ -47,7 +83,7 @@
         <a href="#projetos">Projetos</a>
         <a href="#faculdade">Faculdade</a>
         <a href="#sobre">Sobre</a>
-        <button type="button" id="openResumeNav">Currículo</button>
+        <button type="button" id="openResumeNav" data-simple-event="open_resume" data-simple-event-source="nav">Currículo</button>
         <button type="button" id="themeToggleTop">( escuro )</button>
       </nav>
     </div>
@@ -127,7 +163,7 @@
           <a href="#projetos">Projetos</a>
           <a href="#faculdade">Faculdade</a>
           <a href="#sobre">Sobre</a>
-          <button type="button" id="openResumeHero">Currículo</button>
+          <button type="button" id="openResumeHero" data-simple-event="open_resume" data-simple-event-source="hero">Currículo</button>
           <button type="button" id="themeToggle">( escuro )</button>
         </nav>
 
@@ -346,12 +382,12 @@
 
             <div class="work-caption">
               <div class="work-caption-row">
-                <a class="work-title" href="./projetos/upa-lagoa-santa/">001 — Saúde — BI Operacional da UPA de Lagoa Santa</a>
+                <a class="work-title" href="./projetos/upa-lagoa-santa/" data-simple-event="open_project_card" data-simple-event-project="upa-lagoa-santa">001 — Saúde — BI Operacional da UPA de Lagoa Santa</a>
                 <span class="work-area">2025/2, TI em Saúde</span>
               </div>
               <div class="work-meta">
                 <span>Power BI, Power Query (M), DAX, Star Schema, SharePoint</span>
-                <a href="./projetos/upa-lagoa-santa/">abrir estudo de caso →</a>
+                <a href="./projetos/upa-lagoa-santa/" data-simple-event="open_project_card" data-simple-event-project="upa-lagoa-santa">abrir estudo de caso →</a>
               </div>
             </div>
           </article>
@@ -405,12 +441,12 @@
 
               <div class="work-caption">
                 <div class="work-caption-row">
-                  <a class="work-title" href="./projetos/energia-clima-aws/">002 — Energia &amp; Clima — Data Lake Medalhão (AWS) + Estudo de Caso</a>
+                  <a class="work-title" href="./projetos/energia-clima-aws/" data-simple-event="open_project_card" data-simple-event-project="energia-clima-aws">002 — Energia &amp; Clima — Data Lake Medalhão (AWS) + Estudo de Caso</a>
                   <span class="work-area">2026/1, Big Data &amp; AWS</span>
                 </div>
                 <div class="work-meta">
                   <span>Python, BigQuery, AWS S3, Glue, Athena, Parquet</span>
-                  <a href="./projetos/energia-clima-aws/">abrir estudo de caso →</a>
+                  <a href="./projetos/energia-clima-aws/" data-simple-event="open_project_card" data-simple-event-project="energia-clima-aws">abrir estudo de caso →</a>
                 </div>
               </div>
             </article>
@@ -460,12 +496,12 @@
 
               <div class="work-caption">
                 <div class="work-caption-row">
-                  <a class="work-title" href="./projetos/energia-clima-ml/">003 — Energia &amp; Clima — Modelagem Preditiva (ML) + Estudo de Caso</a>
+                  <a class="work-title" href="./projetos/energia-clima-ml/" data-simple-event="open_project_card" data-simple-event-project="energia-clima-ml">003 — Energia &amp; Clima — Modelagem Preditiva (ML) + Estudo de Caso</a>
                   <span class="work-area">2026/2, Machine Learning</span>
                 </div>
                 <div class="work-meta">
                   <span>Python, Séries Temporais, Validação Temporal</span>
-                  <a href="./projetos/energia-clima-ml/">abrir estudo de caso →</a>
+                  <a href="./projetos/energia-clima-ml/" data-simple-event="open_project_card" data-simple-event-project="energia-clima-ml">abrir estudo de caso →</a>
                 </div>
               </div>
             </article>
@@ -510,12 +546,12 @@
 
               <div class="work-caption">
                 <div class="work-caption-row">
-                  <a class="work-title" href="./projetos/olist-vendas-bi/">004 — Olist — Análise de Vendas e Power BI</a>
+                  <a class="work-title" href="./projetos/olist-vendas-bi/" data-simple-event="open_project_card" data-simple-event-project="olist-vendas-bi">004 — Olist — Análise de Vendas e Power BI</a>
                   <span class="work-area">2024/1, Dados &amp; SQL</span>
                 </div>
                 <div class="work-meta">
                   <span>MySQL na Azure, SQL, Power BI</span>
-                  <a href="./projetos/olist-vendas-bi/">abrir estudo de caso →</a>
+                  <a href="./projetos/olist-vendas-bi/" data-simple-event="open_project_card" data-simple-event-project="olist-vendas-bi">abrir estudo de caso →</a>
                 </div>
               </div>
             </article>
@@ -593,12 +629,12 @@
 
               <div class="work-caption">
                 <div class="work-caption-row">
-                  <a class="work-title" href="./projetos/sgv-modelagem-relacional/">005 — Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)</a>
+                  <a class="work-title" href="./projetos/sgv-modelagem-relacional/" data-simple-event="open_project_card" data-simple-event-project="sgv-modelagem-relacional">005 — Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)</a>
                   <span class="work-area">2024/2, Dados &amp; SQL</span>
                 </div>
                 <div class="work-meta">
                   <span>MySQL, SQL, Modelagem Relacional</span>
-                  <a href="./projetos/sgv-modelagem-relacional/">abrir estudo de caso →</a>
+                  <a href="./projetos/sgv-modelagem-relacional/" data-simple-event="open_project_card" data-simple-event-project="sgv-modelagem-relacional">abrir estudo de caso →</a>
                 </div>
               </div>
             </article>
@@ -769,7 +805,7 @@
               Meu trabalho prioriza clareza estrutural: transformar dados brutos e heterogêneos em pipelines auditáveis, modelos relacionais/dimensionais bem definidos e bases confiáveis para dashboards e modelos preditivos — sem complexidade gratuita.
             </p>
             <div style="margin-top: 20px; font-size: 13px;">
-              <button type="button" id="openResumeAbout">( ver currículo )</button>
+              <button type="button" id="openResumeAbout" data-simple-event="open_resume" data-simple-event-source="about">( ver currículo )</button>
             </div>
           </div>
 
@@ -834,7 +870,7 @@
       <div class="sheet-topbar no-print">
         <span>Currículo — camarajordan.dev</span>
         <div class="sheet-topbar-actions">
-          <button type="button" id="printResumeBtn">( imprimir / PDF )</button>
+          <button type="button" id="printResumeBtn" data-simple-event="print_resume">( imprimir / PDF )</button>
           <button type="button" id="closeResumeBtn">( fechar )</button>
         </div>
       </div>
@@ -899,10 +935,10 @@
   <script defer src="./scripts/project-downloads.js?v=20261228b"></script>
   <script defer src="./scripts/synced-projects.js?v=20261228b"></script>
   <script defer src="./scripts/projects-data.js?v=20261228b"></script>
-  <script defer src="./scripts/upa-dashboard.js?v=20261228d"></script>
+  <script defer src="./scripts/upa-dashboard.js?v=20261229a"></script>
   <script defer src="./scripts/app.js?v=20261228b"></script>
   <!-- 100% privacy-first analytics -->
-  <script async data-hostname="camarajordan.dev" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async data-hostname="camarajordan.dev" data-detect-404="true" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <script async data-extensions="pdf,csv,docx,xlsx,pptx,zip,doc,xls,pbix" src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>

@@ -18,6 +18,31 @@
   <meta name="twitter:title" content="Energia &amp; Clima — Data Lake Medalhão (AWS) + Estudo de Caso — Jordan Câmara">
   <meta name="twitter:description" content="Data Lake em Arquitetura Medalhão na AWS que integra nove anos de dados públicos do ONS, INMET e IBGE (2016 a 2024) em camadas Bronze, Silver e Gold até o painel no Power BI.">
   <meta name="twitter:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Energia & Clima — Data Lake Medalhão (AWS) + Estudo de Caso",
+  "description": "Data Lake em Arquitetura Medalhão na AWS que integra nove anos de dados públicos do ONS, INMET e IBGE (2016 a 2024) em camadas Bronze, Silver e Gold até o painel no Power BI.",
+  "url": "https://camarajordan.dev/projetos/energia-clima-aws/",
+  "inLanguage": "pt-BR",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "image": "https://camarajordan.dev/assets/og-cover.png",
+  "articleSection": "Big Data Analytics & AWS",
+  "keywords": "Python, BigQuery, PySpark, AWS S3, AWS Glue, Amazon Athena, Apache Parquet, Power BI",
+  "codeRepository": "https://github.com/camarajordan/energia-clima-datalake-aws"
+}
+  </script>
   <script>
     try {
       const savedScheme = localStorage.getItem('color-scheme');
@@ -32,7 +57,7 @@
   </script>
   <link rel="stylesheet" href="../../styles/tokens.css">
   <link rel="stylesheet" href="../../styles/base.css">
-  <link rel="stylesheet" href="../../styles/components.css?v=20261228b">
+  <link rel="stylesheet" href="../../styles/components.css?v=20261229a">
 </head>
 <body id="topo">
   <a href="#projectPageRoot" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
@@ -57,14 +82,60 @@
         <span>Estudo de Caso / Big Data Analytics &amp; AWS</span>
       </div>
       <div id="projectPageRoot" data-project-id="energia-datalake">
-        <div class="case-layout case-layout--article">
-          <article class="case-story">
-            <header class="case-intro">
-              <h1 class="sheet-title">Energia &amp; Clima — Data Lake Medalhão (AWS) + Estudo de Caso</h1>
-              <p class="case-summary">Data Lake em Arquitetura Medalhão na AWS que integra nove anos de dados públicos do ONS, INMET e IBGE (2016 a 2024) em camadas Bronze, Silver e Gold até o painel no Power BI.</p>
-            </header>
-          </article>
-        </div>
+<div class="case-layout case-layout--article"><article class="case-story"><header class="case-intro"><h1 id="caseTitle" class="sheet-title">Energia & Clima — Data Lake Medalhão (AWS) + Estudo de Caso</h1><div class="sheet-meta">Big Data Analytics & AWS, 2026/1 (Concluído)</div><p class="case-credit">Projeto acadêmico desenvolvido em equipe na PUC Minas (Eixo 4, 2026/1); este estudo reúne artefatos coletivos.</p><p class="case-summary">Data Lake em Arquitetura Medalhão na AWS que integra nove anos de dados públicos do ONS, INMET e IBGE (2016 a 2024) em camadas Bronze, Silver e Gold até o painel no Power BI.</p><p class="case-updated" style="font-size:12px;opacity:0.7;margin-top:8px;"><time datetime="2026-12-29">Atualizado em 29/12/2026</time></p></header><section class="case-section" id="sec-abertura" aria-labelledby="sec-abertura-heading"><div class="case-prose"><h2 id="sec-abertura-heading" class="case-section-title">1) Por que cruzar clima e operação elétrica na AWS?</h2><p class="case-summary">No quarto eixo de Tecnologia em Banco de Dados na PUC Minas (2026/1), nossa equipe precisava construir uma arquitetura de Big Data Analytics em nuvem usando dados públicos reais. Escolhemos o setor elétrico brasileiro e colocamos o Operador Nacional do Sistema Elétrico (ONS) como cliente fictício para responder a uma pergunta prática: como o desempenho dos reservatórios, as vazões e as variáveis climáticas influenciam a geração e a demanda de energia no país?</p><p class="case-summary">Embora o planejamento inicial citasse cinco anos (2020 a 2024), o pipeline consolidado integrou nove anos de séries públicas do ONS, INMET e IBGE (2016 a 2024). Coleta em tempo real e modelagem preditiva ficaram fora desta entrega; os modelos de previsão de carga entraram na etapa seguinte, no Eixo 5.</p></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/energia-clima-dashboard-bigdata.png" alt="Dashboard de análise integrada de energia e clima entregue na Etapa 5 com cartões de Carga Total (221,19 Mi), Temperatura Média (23,75) e Velocidade Média do Vento (1,95), filtros de data e Estado/Subsistema, série de carga e temperatura, aporte hídrico, balanço hídrico e tabela regional." loading="lazy"></div><figcaption>Visão geral do painel entregue na Etapa 5 (Etapa 5.pbix, página Geral), conectando as camadas do Data Lake AWS ao Power BI.</figcaption></figure></div></section><section class="case-section" id="sec-bronze-silver" aria-labelledby="sec-bronze-silver-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-bronze-silver-heading" class="case-section-title">2) Ingestão multi-cloud na Bronze e limpeza Lean Silver no AWS Glue</h2><p class="case-summary">Organizamos o bucket no Amazon S3 em camadas (bronze/, silver/ e gold/) e separamos uma pasta metadata/dicionarios/ para os dicionários oficiais das fontes. Na ingestão (bronze/ingestao.py), espelhamos cinco conjuntos Parquet do bucket público do ONS direto entre buckets S3 e trouxemos os diretórios municipais do IBGE e o inventário de estações meteorológicas.</p><p class="case-summary">Para os microdados horários do INMET, evitamos os cabeçalhos ruidosos dos CSVs originais consumindo a tabela tratada no Google BigQuery (basedosdados.br_inmet_bdmep.microdados). Como o AWS CloudShell tem apenas 1 GB de disco local e pouca RAM, o script lê cada ano via Apache Arrow em memória (to_arrow()), grava em io.BytesIO(), envia direto ao S3 e chama gc.collect() antes do próximo ciclo.</p><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/energia-clima-arquitetura-medalhao.png" alt="Diagrama original da Figura 1 do relatório: fontes ONS e INMET alimentando o AWS Glue, gravando nas camadas Bronze, Silver e Gold do Amazon S3, consultadas pelo Amazon Athena e exibidas no Power BI." loading="lazy"></div><figcaption>Arquitetura do pipeline desenhada no relatório final (Figura 1, pág. 8), unindo ONS e INMET até o consumo no Power BI.</figcaption></figure></div><p class="case-summary">Na camada Silver, o job PySpark silver/silver_glue.py adota o conceito Lean Silver: filtra só as colunas úteis, converte vírgula decimal para ponto, transforma TIME em STRING, ajusta UTC para America/Sao_Paulo e agrega os registros horários para diários em Parquet Snappy particionado por year e month. O job bronze_to_silver rodou em 2 minutos e 18 segundos (pico de 22% de CPU e 11% de memória), seguido pelo Crawler_Silver.</p></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">silver/silver_glue.py (trecho)</div><pre><code><span class="tok-cmt"># Constrói timestamp local a partir de data + hora (UTC)</span>
+data_col = F.<span class="tok-fn">to_date</span>(F.<span class="tok-fn">col</span>(<span class="tok-str">"data"</span>).<span class="tok-fn">cast</span>(<span class="tok-str">"string"</span>))
+hora_str = F.<span class="tok-fn">regexp_replace</span>(F.<span class="tok-fn">col</span>(<span class="tok-str">"hora"</span>).<span class="tok-fn">cast</span>(<span class="tok-str">"string"</span>), <span class="tok-str">r"\s*UTC\s*"</span>, <span class="tok-str">""</span>)
+hora_ts  = F.<span class="tok-fn">to_timestamp</span>(
+    F.<span class="tok-fn">concat_ws</span>(<span class="tok-str">" "</span>, F.<span class="tok-fn">date_format</span>(data_col, <span class="tok-str">"yyyy-MM-dd"</span>), hora_str),
+    <span class="tok-str">"yyyy-MM-dd HH:mm:ss"</span>,
+)
+
+df = (
+    df.<span class="tok-fn">withColumn</span>(<span class="tok-str">"event_timestamp_utc"</span>, hora_ts)
+      .<span class="tok-fn">withColumn</span>(<span class="tok-str">"event_timestamp_local"</span>, F.<span class="tok-fn">from_utc_timestamp</span>(<span class="tok-str">"event_timestamp_utc"</span>, TIMEZONE))
+      .<span class="tok-fn">withColumn</span>(<span class="tok-str">"event_date"</span>, F.<span class="tok-fn">to_date</span>(<span class="tok-str">"event_timestamp_local"</span>))
+)
+
+<span class="tok-cmt"># Agrega horário para diário por estação</span>
+df = (
+    df.<span class="tok-fn">filter</span>(F.<span class="tok-fn">col</span>(<span class="tok-str">"event_timestamp_local"</span>).<span class="tok-fn">isNotNull</span>())
+      .<span class="tok-fn">groupBy</span>(<span class="tok-str">"id_estacao"</span>, <span class="tok-str">"event_date"</span>)
+      .<span class="tok-fn">agg</span>(
+          F.<span class="tok-fn">sum</span>(<span class="tok-str">"precipitacao_total"</span>).<span class="tok-fn">alias</span>(<span class="tok-str">"precipitacao_total"</span>),
+          F.<span class="tok-fn">avg</span>(<span class="tok-str">"radiacao_global"</span>).<span class="tok-fn">alias</span>(<span class="tok-str">"radiacao_global"</span>),
+          F.<span class="tok-fn">avg</span>(<span class="tok-str">"temperatura_bulbo_hora"</span>).<span class="tok-fn">alias</span>(<span class="tok-str">"temperatura_media"</span>),
+          F.<span class="tok-fn">max</span>(<span class="tok-str">"temperatura_bulbo_hora"</span>).<span class="tok-fn">alias</span>(<span class="tok-str">"temperatura_maxima"</span>),
+          F.<span class="tok-fn">min</span>(<span class="tok-str">"temperatura_bulbo_hora"</span>).<span class="tok-fn">alias</span>(<span class="tok-str">"temperatura_minima"</span>),
+          F.<span class="tok-fn">avg</span>(<span class="tok-str">"vento_velocidade"</span>).<span class="tok-fn">alias</span>(<span class="tok-str">"vento_velocidade_media"</span>),
+      )
+      .<span class="tok-fn">withColumn</span>(<span class="tok-str">"timezone"</span>, F.<span class="tok-fn">lit</span>(TIMEZONE))
+)</code></pre><figcaption>Trecho de process_inmet_microdados em silver/silver_glue.py: conversão de UTC para America/Sao_Paulo e agregação diária antes da escrita em Parquet Snappy.</figcaption></figure></div></div></section><section class="case-section" id="sec-gold-athena" aria-labelledby="sec-gold-athena-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-gold-athena-heading" class="case-section-title">3) Constelação de fatos na Gold e backfill anual no Athena</h2><p class="case-summary">Na camada Gold (db_energia_clima_puc), modelamos uma Constelação de Fatos no Amazon Athena com três dimensões (gold_dim_tempo, gold_dim_localizacao e gold_dim_usina), quatro fatos operacionais e climáticos (gold_fato_clima, gold_fato_geracao, gold_fato_hidrologia e gold_fato_carga) e duas tabelas analíticas avançadas: gold_fato_eficiencia_hidro e gold_bridge_clima_geracao, que pivota geração eólica, solar, hidrelétrica e térmica por estado.</p><ul class="case-bullets"><li>Limite de 100 partições: como nove anos mensais somam 108 partições, o Athena recusa criar todas de uma só vez em um único CTAS.</li><li>Padrão Subquery Wrapper: o script gold/backfill_carga_historica.py cria cada tabela fato com CTAS filtrado em 2016 e depois executa INSERT INTO iterativos para cada ano de 2017 a 2024.</li><li>Leitura rápida: com Parquet Snappy particionado, as consultas sobre os nove anos rodaram entre 1,0 e 5,6 segundos no editor do Athena.</li></ul><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/energia-clima-athena-queries.png" alt="Captura do editor de consultas do Amazon Athena exibindo consultas SELECT e INSERT INTO na camada Gold concluídas entre 1,02 e 5,68 segundos." loading="lazy"></div><figcaption>Histórico de execuções no Amazon Athena (pág. 19 do relatório): SELECTs em torno de 1 segundo e INSERT INTOs anuais em cerca de 5 segundos.</figcaption></figure></div></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">gold/scripts/08_gold_fato_eficiencia_hidro.sql (trecho)</div><pre><code><span class="tok-kw">CREATE TABLE</span> db_energia_clima_puc.gold_fato_eficiencia_hidro
+<span class="tok-kw">WITH</span> (
+    format              = <span class="tok-str">'PARQUET'</span>,
+    parquet_compression = <span class="tok-str">'SNAPPY'</span>,
+    external_location   = <span class="tok-str">'s3://projeto-puc-energia-clima-2026-v2/gold/fato_eficiencia_hidro/'</span>,
+    partitioned_by      = <span class="tok-fn">ARRAY</span>[<span class="tok-str">'year'</span>, <span class="tok-str">'month'</span>]
+) <span class="tok-kw">AS</span>
+<span class="tok-kw">SELECT</span>
+    h.event_date,
+    h.nom_subsistema,
+    h.val_vazaoturbinada_total,
+    h.val_vazaoafluente_total,
+    h.val_vazaodefluente_total,
+    h.val_volumeutilcon_medio,
+    g.val_geracao_hidro_mwmed,
+    <span class="tok-cmt">-- Produtividade hídrica (MWmed por m³/s turbinado)</span>
+    <span class="tok-kw">CASE</span>
+        <span class="tok-kw">WHEN</span> h.val_vazaoturbinada_total &gt; <span class="tok-num">0</span>
+        <span class="tok-kw">THEN</span> g.val_geracao_hidro_mwmed / h.val_vazaoturbinada_total
+        <span class="tok-kw">ELSE NULL</span>
+    <span class="tok-kw">END AS</span> eficiencia_mwmed_por_m3s,
+    h.year,
+    h.month
+<span class="tok-kw">FROM</span> hidrologia_agregada h
+<span class="tok-kw">LEFT JOIN</span> geracao_hidro g
+    <span class="tok-kw">ON</span>  h.event_date     = g.event_date
+    <span class="tok-kw">AND</span> h.nom_subsistema = g.nom_subsistema;</code></pre><figcaption>CTAS da tabela gold_fato_eficiencia_hidro no Amazon Athena, calculando a eficiência hidrelétrica em Parquet Snappy particionado por ano e mês.</figcaption></figure></div></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/energia-clima-modelo-powerbi.png" alt="Modelo semântico Power BI com as dimensões gold_dim_tempo, gold_dim_localizacao e gold_dim_usina relacionadas aos fatos de clima, geração, hidrologia, eficiência hidrelétrica e carga." loading="lazy"></div><figcaption>Modelo semântico da camada Gold importado no Power BI (Figura 14 do relatório), preservando a Constelação de Fatos criada no Athena.</figcaption></figure></div></section><section class="case-section" id="sec-observabilidade-painel" aria-labelledby="sec-observabilidade-painel-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-observabilidade-painel-heading" class="case-section-title">4) Observabilidade, custos na nuvem e leitura no Power BI</h2><p class="case-summary">Acompanhamos o comportamento do Data Lake pelo Amazon CloudWatch. Ao final das cargas, o bucket S3 reunia cerca de 19.240 objetos (aproximadamente 11,06 GB) e o custo total do mês analisado foi de US$ 4,52. A maior parte da despesa ficou concentrada no AWS Glue e no CloudWatch durante a fase de desenvolvimento, enquanto S3 e Athena tiveram impacto marginal.</p><p class="case-summary">Com a Gold pronta, conectamos o Power BI via conector ODBC do Amazon Athena (AthenaPUC). O arquivo t1_17192419_Etapa 5.pbix traz uma capa (Principal) e o painel Geral em 1280 × 720 organizado em quatro leituras diretas:</p><ul class="case-bullets"><li>Cartões e filtros no topo: Carga Total (221,19 Mi), Temperatura Média (23,75 °C) e Velocidade Média do Vento (1,95 km/h), com segmentadores de período (01/02/2016 a 30/09/2024) e Estado/Subsistema.</li><li>Carga e temperatura ao longo do tempo: série anual mostrando crescimento gradual da demanda elétrica nos anos recentes com temperatura média relativamente estável.</li><li>Aporte e balanço hídrico: alta do aporte hídrico entre 2021 e 2023 (pico de 60 Mi em 2023) e saldo negativo expressivo no balanço hídrico em 2022 (-2838 Mil).</li><li>Tabela regional: comparação de radiação solar, vento e temperaturas mínima, média e máxima entre regiões, destacando o potencial fotovoltaico do Nordeste.</li></ul></div><div class="case-split-side"><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/energia-clima-finops-aws.png" alt="Painel de gerenciamento de custos da AWS (Figura 11) mostrando mês atual de US$ 4,52, previsão de US$ 4,54 e gráfico de barras empilhadas por serviço: Glue, S3, CloudWatch, Athena, Key Management Service e Outros." loading="lazy"></div><figcaption>Painel de custos da AWS registrado na entrega (Figura 11, pág. 20): US$ 4,52 no mês analisado, concentrados em Glue e CloudWatch.</figcaption></figure></div></div></div></section><section class="case-section" id="sec-proximos-passos" aria-labelledby="sec-proximos-passos-heading"><div class="case-prose"><h2 id="sec-proximos-passos-heading" class="case-section-title">5) Próximos passos</h2><p class="case-summary">A entrega original de 2026/1 está preservada aqui e a camada Gold construída neste projeto já serviu como base direta para a frente de Machine Learning do Eixo 5 (Energia & Clima: Modelagem Preditiva). Como desdobramentos naturais, mapeamos:</p><ul class="case-bullets"><li>Reaproveitar a camada Gold em novos modelos preditivos além da carga diária, incluindo geração hidrelétrica e reservatórios.</li><li>Automatizar a ingestão incremental para incorporar dados posteriores a 2024 sem reprocessar todo o histórico.</li><li>Publicar uma versão interativa do painel Power BI em ambiente dedicado de demonstração.</li></ul></div><p class="case-stack"><strong>Stack.</strong> Python, BigQuery, PySpark, AWS S3, AWS Glue, Amazon Athena, Apache Parquet, Power BI</p></section><div class="sheet-footer"><div><a href="https://github.com/camarajordan/energia-clima-datalake-aws" target="_blank" rel="noopener noreferrer">Repositório do projeto →</a></div><a href="../../index.html#projetos">← voltar aos projetos</a></div><nav class="project-pager" aria-label="Navegação entre estudos de caso"><div><a class="project-pager-link" href="../../projetos/upa-lagoa-santa/"><span class="project-pager-dir">← Projeto anterior</span><span class="project-pager-title">Saúde — BI Operacional da UPA de Lagoa Santa</span></a></div><a class="project-pager-home" href="../../index.html#projetos">Todos os projetos</a><div class="project-pager-next"><a class="project-pager-link" href="../../projetos/energia-clima-ml/"><span class="project-pager-dir">Próximo projeto →</span><span class="project-pager-title">Energia &amp; Clima — Modelagem Preditiva (ML) + Estudo de Caso</span></a></div></nav></article></div>
       </div>
     </div>
   </main>
@@ -83,14 +154,14 @@
     </div>
   </footer>
 
-  <script defer src="../../scripts/paper.js?v=20261228b"></script>
-  <script defer src="../../scripts/theme.js?v=20261228b"></script>
-  <script defer src="../../scripts/project-downloads.js?v=20261228b"></script>
-  <script defer src="../../scripts/synced-projects.js?v=20261228b"></script>
-  <script defer src="../../scripts/projects-data.js?v=20261228b"></script>
-  <script defer src="../../scripts/case-renderer.js?v=20261228b"></script>
+  <script defer src="../../scripts/paper.js?v=20261229a"></script>
+  <script defer src="../../scripts/theme.js?v=20261229a"></script>
+  <script defer src="../../scripts/project-downloads.js?v=20261229a"></script>
+  <script defer src="../../scripts/synced-projects.js?v=20261229a"></script>
+  <script defer src="../../scripts/projects-data.js?v=20261229a"></script>
+  <script defer src="../../scripts/case-renderer.js?v=20261229a"></script>
   <!-- 100% privacy-first analytics -->
-  <script async data-hostname="camarajordan.dev" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async data-hostname="camarajordan.dev" data-detect-404="true" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <script async data-extensions="pdf,csv,docx,xlsx,pptx,zip,doc,xls,pbix" src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>

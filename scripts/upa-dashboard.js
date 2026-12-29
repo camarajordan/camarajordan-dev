@@ -448,11 +448,11 @@
           </div>
 
           <nav class="upa-nav" role="tablist" aria-label="Páginas do painel">
-            <button type="button" role="tab" aria-selected="${state.page === 'geral'}" class="upa-nav-btn${state.page === 'geral' ? ' is-active' : ''}" data-upa-page="geral">
+            <button type="button" role="tab" aria-selected="${state.page === 'geral'}" class="upa-nav-btn${state.page === 'geral' ? ' is-active' : ''}" data-upa-page="geral" data-simple-event="switch_upa_tab" data-simple-event-tab="geral">
               ${iconVisaoGeralSvg()}
               <span>Visão Geral</span>
             </button>
-            <button type="button" role="tab" aria-selected="${state.page === 'tempo'}" class="upa-nav-btn${state.page === 'tempo' ? ' is-active' : ''}" data-upa-page="tempo">
+            <button type="button" role="tab" aria-selected="${state.page === 'tempo'}" class="upa-nav-btn${state.page === 'tempo' ? ' is-active' : ''}" data-upa-page="tempo" data-simple-event="switch_upa_tab" data-simple-event-tab="tempo">
               ${iconMediaTempoSvg()}
               <span>Média Tempo</span>
             </button>

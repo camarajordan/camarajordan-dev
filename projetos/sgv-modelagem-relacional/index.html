@@ -18,6 +18,31 @@
   <meta name="twitter:title" content="Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2) — Jordan Câmara">
   <meta name="twitter:description" content="Modelagem conceitual, lógica e física de um sistema de gestão de varejo em MySQL com oito tabelas, 36 requisitos funcionais, consultas SQL no DBeaver e espelhamento em Python no Google Colab.">
   <meta name="twitter:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)",
+  "description": "Modelagem conceitual, lógica e física de um sistema de gestão de varejo em MySQL com oito tabelas, 36 requisitos funcionais, consultas SQL no DBeaver e espelhamento em Python no Google Colab.",
+  "url": "https://camarajordan.dev/projetos/sgv-modelagem-relacional/",
+  "inLanguage": "pt-BR",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "image": "https://camarajordan.dev/assets/og-cover.png",
+  "articleSection": "Dados & SQL",
+  "keywords": "MySQL, SQL, DDL, DML, DBeaver, Google Colab, Python, Pandas, SQLAlchemy",
+  "codeRepository": "https://github.com/camarajordan/sgv-modelagem-relacional"
+}
+  </script>
   <script>
     try {
       const savedScheme = localStorage.getItem('color-scheme');
@@ -32,7 +57,7 @@
   </script>
   <link rel="stylesheet" href="../../styles/tokens.css">
   <link rel="stylesheet" href="../../styles/base.css">
-  <link rel="stylesheet" href="../../styles/components.css?v=20261228b">
+  <link rel="stylesheet" href="../../styles/components.css?v=20261229a">
 </head>
 <body id="topo">
   <a href="#projectPageRoot" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
@@ -57,14 +82,71 @@
         <span>Estudo de Caso / Dados &amp; SQL</span>
       </div>
       <div id="projectPageRoot" data-project-id="eixo2-bd">
-        <div class="case-layout case-layout--article">
-          <article class="case-story">
-            <header class="case-intro">
-              <h1 class="sheet-title">Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)</h1>
-              <p class="case-summary">Modelagem conceitual, lógica e física de um sistema de gestão de varejo em MySQL com oito tabelas, 36 requisitos funcionais, consultas SQL no DBeaver e espelhamento em Python no Google Colab.</p>
-            </header>
-          </article>
-        </div>
+<div class="case-layout case-layout--article"><article class="case-story"><header class="case-intro"><h1 id="caseTitle" class="sheet-title">Sistema de Gestão de Vendas — Modelagem Relacional (Eixo 2)</h1><div class="sheet-meta">Dados & SQL, 2024/2 (Concluído)</div><p class="case-credit">Projeto acadêmico desenvolvido em equipe; este estudo reúne artefatos coletivos.</p><p class="case-summary">Modelagem conceitual, lógica e física de um sistema de gestão de varejo em MySQL com oito tabelas, 36 requisitos funcionais, consultas SQL no DBeaver e espelhamento em Python no Google Colab.</p><p class="case-updated" style="font-size:12px;opacity:0.7;margin-top:8px;"><time datetime="2026-12-29">Atualizado em 29/12/2026</time></p></header><section class="case-section" id="sec-abertura" aria-labelledby="sec-abertura-heading"><div class="case-prose"><h2 id="sec-abertura-heading" class="case-section-title">1) Por que modelar um sistema de gestão de vendas do zero?</h2><p class="case-summary">No segundo eixo de Tecnologia em Banco de Dados na PUC Minas (2024/2), nossa equipe precisava projetar e implementar um banco de dados relacional do zero. Escolhemos o cenário de um pequeno comércio varejista de vestuário (SGV, Sistema de Gerência Varejista) para reunir em uma única base os cadastros que costumam ficar espalhados em planilhas: clientes, funcionários, produtos, vendas e recebíveis.</p><p class="case-summary">A proposta conceitual menciona compras de mercadorias e contas a pagar como parte da rotina de loja, mas o banco físico entregue concentra o escopo em vendas, itens vendidos, cadastros de apoio, modalidades de pagamento e contas a receber (oito tabelas MySQL populadas com dados sintéticos).</p></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/eixo2-modelo-relacional.jpg" alt="Diagrama do modelo de implementação relacional do SGV no DBeaver com as oito tabelas: ARECEBER, MODALIDADE, VENDAS, CLIENTES, LOCALIDADES, FUNCIONARIOS, ITENS_SAIDA e PRODUTOS." loading="lazy"></div><figcaption>Visão geral do modelo relacional entregue na Etapa 5 (DBeaver), reunindo as oito tabelas do schema bd_pmg_arrecad.</figcaption></figure></div></section><section class="case-section" id="sec-modelagem" aria-labelledby="sec-modelagem-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-modelagem-heading" class="case-section-title">2) Do minimundo e 36 requisitos às 8 tabelas no MySQL</h2><p class="case-summary">Partimos de um minimundo de varejo e mapeamos 36 requisitos funcionais (Q1 a Q36) divididos entre Operador, Gerente, RH e Diretoria. Cada consulta desejada ajudou a definir as oito entidades do diagrama conceitual e seus relacionamentos.</p><p class="case-summary">Na passagem para o MySQL (engine InnoDB), LOCALIDADES passou a atender tanto CLIENTES quanto FUNCIONARIOS por meio do CEP único. A tabela VENDAS centraliza data, valores bruto, desconto e líquido, e se conecta aos itens da compra e ao controle financeiro.</p><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/eixo2-modelo-conceitual.jpeg" alt="Diagrama Entidade Relacional (DER) conceitual do SGV com oito entidades: localidade, cliente, funcionário, venda, a receber, modalidade, itens de saída e produtos." loading="lazy"></div><figcaption>Figura 1 do relatório final: diagrama conceitual (DER) que serviu de base para o modelo lógico e os scripts DDL.</figcaption></figure></div><p class="case-summary">Nos relacionamentos de detalhe, ITENS_SAIDA e ARECEBER usam chaves estrangeiras com ON UPDATE CASCADE e ON DELETE CASCADE a partir de VENDAS.</p></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">CRIACAO_OBJETOS_SISTEMA_VENDAS.sql (trecho)</div><pre><code><span class="tok-cmt">-- bd_pmg_arrecad.ITENS_SAIDA definition</span>
+
+<span class="tok-kw">CREATE</span> <span class="tok-kw">TABLE</span> `ITENS_SAIDA` (
+  `ID_ITENS_SAIDA` <span class="tok-fn">int</span>(<span class="tok-num">11</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span> <span class="tok-kw">AUTO_INCREMENT</span>,
+  `ID_PRODUTO_FK` <span class="tok-fn">int</span>(<span class="tok-num">11</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `QUANTIDADE` <span class="tok-fn">int</span>(<span class="tok-num">11</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `DESCONTO` <span class="tok-fn">decimal</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `VALOR_UNITARIO` <span class="tok-fn">decimal</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `VALOR_TOTAL` <span class="tok-fn">decimal</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `ID_VENDA` <span class="tok-fn">int</span>(<span class="tok-num">11</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  <span class="tok-kw">PRIMARY</span> <span class="tok-kw">KEY</span> (`ID_ITENS_SAIDA`),
+  <span class="tok-kw">KEY</span> `ITENS_SAIDA_PRODUTOS_FK` (`ID_PRODUTO_FK`),
+  <span class="tok-kw">KEY</span> `ITENS_SAIDA_VENDAS_FK` (`ID_VENDA`),
+  <span class="tok-kw">CONSTRAINT</span> `ITENS_SAIDA_PRODUTOS_FK` <span class="tok-kw">FOREIGN</span> <span class="tok-kw">KEY</span> (`ID_PRODUTO_FK`) <span class="tok-kw">REFERENCES</span> `PRODUTOS` (`ID_PRODUTO`) <span class="tok-kw">ON</span> <span class="tok-kw">UPDATE</span> <span class="tok-kw">CASCADE</span>,
+  <span class="tok-kw">CONSTRAINT</span> `ITENS_SAIDA_VENDAS_FK` <span class="tok-kw">FOREIGN</span> <span class="tok-kw">KEY</span> (`ID_VENDA`) <span class="tok-kw">REFERENCES</span> `VENDAS` (`ID_VENDAS`) <span class="tok-kw">ON</span> <span class="tok-kw">DELETE</span> <span class="tok-kw">CASCADE</span> <span class="tok-kw">ON</span> <span class="tok-kw">UPDATE</span> <span class="tok-kw">CASCADE</span>
+) <span class="tok-kw">ENGINE</span>=InnoDB <span class="tok-kw">DEFAULT</span> <span class="tok-kw">CHARSET</span>=utf8;
+
+<span class="tok-cmt">-- bd_pmg_arrecad.VENDAS definition</span>
+
+<span class="tok-kw">CREATE</span> <span class="tok-kw">TABLE</span> `VENDAS` (
+  `ID_VENDAS` <span class="tok-fn">int</span>(<span class="tok-num">11</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span> <span class="tok-kw">AUTO_INCREMENT</span>,
+  `DATA_VENDA` <span class="tok-fn">date</span> <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `VALOR_BRUTO` <span class="tok-fn">decimal</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `VALOR_DESCONTO` <span class="tok-fn">decimal</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>) <span class="tok-kw">DEFAULT</span> <span class="tok-kw">NULL</span>,
+  `VALOR_LIQUIDO` <span class="tok-fn">decimal</span>(<span class="tok-num">10</span>,<span class="tok-num">2</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `ID_CLIENTE_FK` <span class="tok-fn">int</span>(<span class="tok-num">11</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  `ID_FUNCIONARIO_FK` <span class="tok-fn">int</span>(<span class="tok-num">11</span>) <span class="tok-kw">NOT</span> <span class="tok-kw">NULL</span>,
+  <span class="tok-kw">PRIMARY</span> <span class="tok-kw">KEY</span> (`ID_VENDAS`),
+  <span class="tok-kw">KEY</span> `VENDAS_CLIENTES_FK` (`ID_CLIENTE_FK`),
+  <span class="tok-kw">KEY</span> `VENDAS_FUNCIONARIOS_FK` (`ID_FUNCIONARIO_FK`),
+  <span class="tok-kw">CONSTRAINT</span> `VENDAS_CLIENTES_FK` <span class="tok-kw">FOREIGN</span> <span class="tok-kw">KEY</span> (`ID_CLIENTE_FK`) <span class="tok-kw">REFERENCES</span> `CLIENTES` (`ID_CLIENTE`) <span class="tok-kw">ON</span> <span class="tok-kw">UPDATE</span> <span class="tok-kw">CASCADE</span>,
+  <span class="tok-kw">CONSTRAINT</span> `VENDAS_FUNCIONARIOS_FK` <span class="tok-kw">FOREIGN</span> <span class="tok-kw">KEY</span> (`ID_FUNCIONARIO_FK`) <span class="tok-kw">REFERENCES</span> `FUNCIONARIOS` (`ID_FUNCIONARIO`) <span class="tok-kw">ON</span> <span class="tok-kw">UPDATE</span> <span class="tok-kw">CASCADE</span>
+) <span class="tok-kw">ENGINE</span>=InnoDB <span class="tok-kw">DEFAULT</span> <span class="tok-kw">CHARSET</span>=utf8;</code></pre><figcaption>Trecho do script DDL entregue na Etapa 4: ITENS_SAIDA e VENDAS com chaves primárias, estrangeiras e regras de cascata no MySQL.</figcaption></figure></div></div></section><section class="case-section" id="sec-consultas" aria-labelledby="sec-consultas-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-consultas-heading" class="case-section-title">3) Consultas SQL para acompanhar produtos, equipe e recebíveis</h2><p class="case-summary">Com o banco populado com dados sintéticos de loja de vestuário (camisas, bermuda, jaquetas, clientes e equipe fictícios), traduzimos os requisitos do relatório em consultas SQL executadas no DBeaver:</p><ul class="case-bullets"><li>Financeiro por modalidade: comparação entre valor vendido e valor recebido em Boleto, Cartão de Crédito e Dinheiro/Pix (Q9).</li><li>Catálogo e equipe: ranking de produtos mais vendidos (Q14), total de itens por vendedor (Q19) e faturamento bruto por atendente (Q20).</li><li>Rotina operacional e CRUD: subconsultas com IN para clientes por CEP e vendas a prazo, agregações de caixa e testes de INSERT, UPDATE e DELETE registrados com capturas Antes e Depois.</li></ul><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/eixo2-dbeaver-modalidade.png" alt="Captura original do DBeaver com a consulta de valores recebidos por modalidade e a grade de resultados: Boleto com 2.612 vendido e 0 recebido, Cartão de Crédito com 457 vendido e 457 recebido, e Dinheiro/Pix com 586 vendido e 586 recebido." loading="lazy"></div><figcaption>Execução registrada em Querys_Etapa4.pdf (DBeaver): totais vendido e recebido por modalidade de pagamento.</figcaption></figure></div></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">QUERYS_FUNCOES.sql (Q9 e Q14)</div><pre><code><span class="tok-cmt">-- Visualizar valores recebidos por modalidade</span>
+<span class="tok-kw">select</span> A.Nome <span class="tok-kw">as</span> <span class="tok-str">'Modalidade'</span>,
+<span class="tok-fn">SUM</span>(B.VALOR) <span class="tok-kw">as</span> <span class="tok-str">'Vendido'</span>,
+<span class="tok-fn">SUM</span>(B.VALOR_PAGO) <span class="tok-kw">as</span> <span class="tok-str">'Recebido'</span>
+<span class="tok-kw">from</span> MODALIDADE A <span class="tok-kw">inner</span> <span class="tok-kw">join</span> ARECEBER B <span class="tok-kw">on</span> (A.ID_MODALIDADE = B.ID_MODALIDADE)
+<span class="tok-kw">GROUP</span> <span class="tok-kw">by</span> A.NOME
+
+<span class="tok-cmt">-- Visualizar lista de produtos mais vendidos</span>
+<span class="tok-kw">SELECT</span> P.NOME_PRODUTO <span class="tok-kw">AS</span> Produto, <span class="tok-fn">SUM</span>(ISD.QUANTIDADE) <span class="tok-kw">AS</span> Total_Vendido
+<span class="tok-kw">FROM</span> ITENS_SAIDA ISD
+<span class="tok-kw">JOIN</span> PRODUTOS P <span class="tok-kw">ON</span> ISD.ID_PRODUTO_FK = P.ID_PRODUTO
+<span class="tok-kw">GROUP</span> <span class="tok-kw">BY</span> P.NOME_PRODUTO
+<span class="tok-kw">ORDER</span> <span class="tok-kw">BY</span> Total_Vendido <span class="tok-kw">DESC</span>;</code></pre><figcaption>Consultas SQL entregues na Etapa 4 para cruzar modalidades de pagamento com recebíveis e ranquear produtos por quantidade vendida.</figcaption></figure></div></div></section><section class="case-section" id="sec-colab" aria-labelledby="sec-colab-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-colab-heading" class="case-section-title">4) Levando o MySQL para Python e Pandas no Google Colab</h2><p class="case-summary">Na Etapa 5, conectamos o banco MySQL remoto (bd_pmg_arrecad) a um notebook no Google Colab usando SQLAlchemy e PyMySQL. O notebook descobria as oito tabelas pelo catálogo do banco e exportava cada uma para CSV com pd.read_sql.</p><p class="case-summary">A partir desses DataFrames, a equipe espelhou em Python as consultas de SELECT, JOIN, GROUP BY, subconsultas e operações de INSERT, UPDATE e DELETE feitas em SQL. Ao lado está a tradução da consulta de modalidades da seção anterior com pd.merge e groupby.</p></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">NOTEBOOK_IMPORTAR_NO_COLAB_GRUPO4.ipynb (trechos)</div><pre><code><span class="tok-cmt"># Importando as tabelas como arquivo CSV para o notebook</span>
+<span class="tok-kw">for</span> table_name <span class="tok-kw">in</span> table_names:
+    query = <span class="tok-str">f"SELECT * FROM {table_name}"</span>  <span class="tok-cmt"># Consulta SQL para selecionar todos os dados da tabela</span>
+    df = pd.<span class="tok-fn">read_sql</span>(query, engine)  <span class="tok-cmt"># Ler os dados para um DataFrame do pandas</span>
+    df.<span class="tok-fn">to_csv</span>(<span class="tok-str">f"{table_name}.csv"</span>, index=<span class="tok-kw">False</span>)  <span class="tok-cmt"># Salvar o DataFrame como um arquivo CSV</span>
+    <span class="tok-fn">print</span>(<span class="tok-str">f"Tabela '{table_name}' salva como '{table_name}.csv'"</span>)
+
+<span class="tok-cmt"># select A.Nome as 'Modalidade', SUM(B.VALOR) as 'Vendido', SUM(B.VALOR_PAGO) as 'Recebido'</span>
+<span class="tok-cmt"># from MODALIDADE A inner join ARECEBER B on (A.ID_MODALIDADE = B.ID_MODALIDADE)</span>
+<span class="tok-cmt"># GROUP by A.NOME</span>
+merged_data = pd.<span class="tok-fn">merge</span>(
+    modalidade,  <span class="tok-cmt"># DataFrame da tabela MODALIDADE</span>
+    aReceber,  <span class="tok-cmt"># DataFrame da tabela ARECEBER</span>
+    on=<span class="tok-str">"ID_MODALIDADE"</span>,  <span class="tok-cmt"># Coluna de ligação para o JOIN</span>
+    how=<span class="tok-str">"inner"</span>  <span class="tok-cmt"># Tipo de join (INNER JOIN)</span>
+)
+
+resultado = merged_data.<span class="tok-fn">groupby</span>(<span class="tok-str">"NOME"</span>).<span class="tok-fn">agg</span>(
+    Vendido=(<span class="tok-str">"VALOR"</span>, <span class="tok-str">"sum"</span>),  <span class="tok-cmt"># Soma dos valores da coluna VALOR</span>
+    Recebido=(<span class="tok-str">"VALOR_PAGO"</span>, <span class="tok-str">"sum"</span>)  <span class="tok-cmt"># Soma dos valores da coluna VALOR_PAGO</span>
+).<span class="tok-fn">reset_index</span>()</code></pre><figcaption>Trechos do notebook entregue na Etapa 5: extração das tabelas do MySQL para CSV e espelhamento da consulta Q9 em Pandas (credenciais de conexão omitidas na versão publicada).</figcaption></figure></div></div></section><section class="case-section" id="sec-proximos-passos" aria-labelledby="sec-proximos-passos-heading"><div class="case-prose"><h2 id="sec-proximos-passos-heading" class="case-section-title">5) Próximos passos</h2><p class="case-summary">A entrega original de 2024/2 está preservada aqui para documentar como o projeto foi construído. Na conclusão do relatório final, a equipe registrou que o trabalho abriu caminho para evoluções naturais:</p><ul class="case-bullets"><li>Expandir o modelo para cobrir compras de mercadorias, controle de estoque e contas a pagar, completando a visão inicial do SGV.</li><li>Adicionar regras de integridade, views analíticas e rotinas automatizadas diretamente no MySQL.</li><li>Conectar uma camada de BI sobre o banco relacional para acompanhar vendas, equipe e recebíveis fora do DBeaver.</li></ul></div><p class="case-stack"><strong>Stack.</strong> MySQL, SQL, DDL, DML, DBeaver, Google Colab, Python, Pandas, SQLAlchemy</p></section><div class="sheet-footer"><div><a href="https://github.com/camarajordan/sgv-modelagem-relacional" target="_blank" rel="noopener noreferrer">Repositório do projeto →</a></div><a href="../../index.html#projetos">← voltar aos projetos</a></div><nav class="project-pager" aria-label="Navegação entre estudos de caso"><div><a class="project-pager-link" href="../../projetos/olist-vendas-bi/"><span class="project-pager-dir">← Projeto anterior</span><span class="project-pager-title">Olist — Análise de Vendas com SQL e Power BI</span></a></div><a class="project-pager-home" href="../../index.html#projetos">Todos os projetos</a><div class="project-pager-next"><a class="project-pager-link" href="../../projetos/combustiveis-anp/"><span class="project-pager-dir">Próximo projeto →</span><span class="project-pager-title">Combustíveis — ETL e Análise Comparativa de Preços (ANP)</span></a></div></nav></article></div>
       </div>
     </div>
   </main>
@@ -83,14 +165,14 @@
     </div>
   </footer>
 
-  <script defer src="../../scripts/paper.js?v=20261228b"></script>
-  <script defer src="../../scripts/theme.js?v=20261228b"></script>
-  <script defer src="../../scripts/project-downloads.js?v=20261228b"></script>
-  <script defer src="../../scripts/synced-projects.js?v=20261228b"></script>
-  <script defer src="../../scripts/projects-data.js?v=20261228b"></script>
-  <script defer src="../../scripts/case-renderer.js?v=20261228b"></script>
+  <script defer src="../../scripts/paper.js?v=20261229a"></script>
+  <script defer src="../../scripts/theme.js?v=20261229a"></script>
+  <script defer src="../../scripts/project-downloads.js?v=20261229a"></script>
+  <script defer src="../../scripts/synced-projects.js?v=20261229a"></script>
+  <script defer src="../../scripts/projects-data.js?v=20261229a"></script>
+  <script defer src="../../scripts/case-renderer.js?v=20261229a"></script>
   <!-- 100% privacy-first analytics -->
-  <script async data-hostname="camarajordan.dev" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async data-hostname="camarajordan.dev" data-detect-404="true" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <script async data-extensions="pdf,csv,docx,xlsx,pptx,zip,doc,xls,pbix" src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>

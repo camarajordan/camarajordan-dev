@@ -18,6 +18,31 @@
   <meta name="twitter:title" content="Grupo Petrópolis — Data Warehouse &amp; Business Intelligence — Jordan Câmara">
   <meta name="twitter:description" content="Data Warehouse em esquema constelação e painel Power BI para cruzar vendas e participação de mercado (Nielsen) com investimentos em mídia (Monitor) do Grupo Petrópolis.">
   <meta name="twitter:image" content="https://camarajordan.dev/assets/og-cover.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Grupo Petrópolis — Data Warehouse & Business Intelligence",
+  "description": "Data Warehouse em esquema constelação e painel Power BI para cruzar vendas e participação de mercado (Nielsen) com investimentos em mídia (Monitor) do Grupo Petrópolis.",
+  "url": "https://camarajordan.dev/projetos/grupo-petropolis-bi/",
+  "inLanguage": "pt-BR",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jordan Câmara",
+    "url": "https://camarajordan.dev/"
+  },
+  "image": "https://camarajordan.dev/assets/og-cover.png",
+  "articleSection": "BI & Dashboards",
+  "keywords": "Power BI, DAX, Power Query, SQL Server, Python, Pandas, Modelagem Dimensional",
+  "codeRepository": "https://github.com/camarajordan/grupo-petropolis-dw-bi"
+}
+  </script>
   <script>
     try {
       const savedScheme = localStorage.getItem('color-scheme');
@@ -32,7 +57,7 @@
   </script>
   <link rel="stylesheet" href="../../styles/tokens.css">
   <link rel="stylesheet" href="../../styles/base.css">
-  <link rel="stylesheet" href="../../styles/components.css?v=20261228b">
+  <link rel="stylesheet" href="../../styles/components.css?v=20261229a">
 </head>
 <body id="topo">
   <a href="#projectPageRoot" class="skip-link visually-hidden">Pular para o conteúdo principal</a>
@@ -57,14 +82,32 @@
         <span>Estudo de Caso / BI &amp; Dashboards</span>
       </div>
       <div id="projectPageRoot" data-project-id="eixo3-bi">
-        <div class="case-layout case-layout--article">
-          <article class="case-story">
-            <header class="case-intro">
-              <h1 class="sheet-title">Grupo Petrópolis — Data Warehouse &amp; Business Intelligence</h1>
-              <p class="case-summary">Data Warehouse em esquema constelação e painel Power BI para cruzar vendas e participação de mercado (Nielsen) com investimentos em mídia (Monitor) do Grupo Petrópolis.</p>
-            </header>
-          </article>
-        </div>
+<div class="case-layout case-layout--article"><article class="case-story"><header class="case-intro"><h1 id="caseTitle" class="sheet-title">Grupo Petrópolis — Data Warehouse & Business Intelligence</h1><div class="sheet-meta">BI & Dashboards, 2025/1 (Concluído)</div><p class="case-credit">Projeto acadêmico desenvolvido em equipe; este estudo reúne artefatos coletivos.</p><p class="case-summary">Data Warehouse em esquema constelação e painel Power BI para cruzar vendas e participação de mercado (Nielsen) com investimentos em mídia (Monitor) do Grupo Petrópolis.</p><p class="case-updated" style="font-size:12px;opacity:0.7;margin-top:8px;"><time datetime="2026-12-29">Atualizado em 29/12/2026</time></p></header><section class="case-section" id="sec-abertura" aria-labelledby="sec-abertura-heading"><div class="case-prose"><h2 id="sec-abertura-heading" class="case-section-title">1) Por que cruzar vendas da Nielsen com investimentos em mídia?</h2><p class="case-summary">No terceiro eixo de Tecnologia em Banco de Dados na PUC Minas (2025/1), nossa equipe atuou em uma disciplina extensionista voltada ao Grupo Petrópolis, com foco nas equipes de inteligência de mercado, vendas, marketing e trade (especialmente na operação de Boituva, SP). A pergunta prática era direta: como reunir vendas, participação de mercado e investimentos publicitários em um só lugar para acompanhar o retorno das ações no setor cervejeiro?</p><p class="case-summary">O painel entregue trabalha sobre bases consolidadas do Discover (Nielsen), atualizadas até fevereiro de 2025, e do Monitor, atualizadas até janeiro de 2025, concentrando os comparativos principais em quatro fabricantes de referência (Ambev, Grupo Petrópolis, Heineken e Cervejaria Cidade Imperial). O escopo não inclui integração em tempo real via API nem custos internos de fábrica ou ERP.</p></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/petropolis-dashboard-vendas.png" alt="Página de Análise de Vendas e Participação de Mercado do Grupo Petrópolis no Power BI, com filtros por UF, família e segmento, indicadores totais, rosca de share e gráficos por fabricante, canal e ano." loading="lazy"></div><figcaption>Visão geral da página de Vendas e Participação de Mercado entregue no Power BI, com filtros por UF, família e segmento.</figcaption></figure></div></section><section class="case-section" id="sec-arquitetura-modelo" aria-labelledby="sec-arquitetura-modelo-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-arquitetura-modelo-heading" class="case-section-title">2) Da arquitetura de ETL ao esquema constelação</h2><p class="case-summary">Desenhamos a arquitetura em três camadas: coleta das bases Discover e Monitor (por exportação Excel/CSV ou automação Python), transformação em ETL com Pandas e tabelas auxiliares de DePara para padronizar nomes e o formato Mês-Ano antes da carga no SQL Server (dbProjetoBI), e camada analítica no Power BI com ajustes finais no Power Query.</p><p class="case-summary">Durante a construção, o modelo evoluiu de uma proposta inicial de estrela única (FATO_ROI) para um esquema constelação com duas tabelas fato (FATO_NIELSEN com 154.737 linhas e FATO_MONITOR com 44.231 linhas). Separar os dois fatos evita misturar granularidades diferentes (vendas por canal versus investimentos por meio e veículo), mantendo quatro dimensões conformadas em comum: DIM_AREA, DIM_FABRICANTE, DIM_PERIODO e DIM_PRODUTO.</p><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/petropolis-arquitetura.png" alt="Diagrama de arquitetura de BI entregue na Etapa 3 com três colunas: Coleta e Integração dos Dados, Transformação em ETL (Pandas, Power Query, SQL Server Data Mart Star Schema) e Visualização e Análise no Power BI." loading="lazy"></div><figcaption>Arquitetura de BI entregue na Etapa 3: coleta de dados, ETL com Pandas e Power Query, Data Mart no SQL Server e visualização no Power BI.</figcaption></figure></div><p class="case-summary">Na Etapa 5 também incluímos a dimensão DIM_AREA para separar adequadamente o estado (UF) do recorte regional da Nielsen (Area).</p></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">Power Query M (DIM_PERIODO em dbProjetoBI)</div><pre><code><span class="tok-kw">let</span>
+    Fonte = Sql.<span class="tok-fn">Database</span>(<span class="tok-str">"localhost\SQLEXPRESS"</span>, <span class="tok-str">"dbProjetoBI"</span>),
+    dbo_DIM_PERIODO = Fonte{[Schema=<span class="tok-str">"dbo"</span>,Item=<span class="tok-str">"DIM_PERIODO"</span>]}[Data],
+    #<span class="tok-str">"Texto em Maiúscula"</span> = Table.<span class="tok-fn">TransformColumns</span>(dbo_DIM_PERIODO,{{<span class="tok-str">"Mes"</span>, Text.Upper, <span class="tok-kw">type</span> text}}),
+    #<span class="tok-str">"Texto em Minúscula"</span> = Table.<span class="tok-fn">TransformColumns</span>(#<span class="tok-str">"Texto em Maiúscula"</span>,{{<span class="tok-str">"Mes"</span>, Text.Lower, <span class="tok-kw">type</span> text}}),
+    #<span class="tok-str">"Colunas Removidas"</span> = Table.<span class="tok-fn">RemoveColumns</span>(#<span class="tok-str">"Texto em Minúscula"</span>,{<span class="tok-str">"AnoMovel"</span>})
+<span class="tok-kw">in</span>
+    #<span class="tok-str">"Colunas Removidas"</span></code></pre><figcaption>Trecho real do Power Query M extraído do arquivo GrupoPetropolis_BI.pbix: conexão ao SQL Server local, padronização do mês em minúsculas e remoção da coluna AnoMovel.</figcaption></figure></div></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/petropolis-modelo-dimensional.png" alt="Diagrama do modelo dimensional constelação com as tabelas FATO_NIELSEN e FATO_MONITOR conectadas às dimensões DIM_PRODUTO, DIM_AREA, DIM_PERIODO, DIM_FABRICANTE, DIM_CANAL, DIM_CATEGORIA e DIM_INVESTIMENTO." loading="lazy"></div><figcaption>Modelo constelação com nove tabelas e onze relacionamentos M:1 ativos integrando os fatos Nielsen e Monitor.</figcaption></figure></div></section><section class="case-section" id="sec-vendas-investimentos" aria-labelledby="sec-vendas-investimentos-heading"><div class="case-prose"><h2 id="sec-vendas-investimentos-heading" class="case-section-title">3) Vendas, participação de mercado e distribuição de investimentos</h2><p class="case-summary">Organizamos o relatório Power BI em quatro páginas (Home, Vendas, Investimento e Desempenho de Marca), ligadas por uma barra superior de ícones. As duas primeiras páginas analíticas compartilham os filtros de UF, Família e Segmento para guiar a leitura do resultado comercial até a alocação de mídia:</p><ul class="case-bullets"><li>Página de Vendas: reúne totais em valor e volume (litros), equilíbrio entre share de valor e share de volume, ranking dos quatro fabricantes, volume por canal e evolução anual.</li><li>Página de Investimentos: destaca o total investido e o ranking entre Heineken, Ambev, Grupo Petrópolis e Cervejaria Cidade Imperial.</li><li>Recorte geográfico e de mídia: apresenta o mapa regional, a curva anual de investimentos e o ranking dos onze meios cadastrados (liderados por TV Aberta, Display Desktop, TV por Assinatura, Rádio e OOH).</li></ul></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/petropolis-dashboard-investimentos.png" alt="Página de Desempenho de Investimentos do Grupo Petrópolis no Power BI com filtros por UF, família e segmento, cartão de investimento total, ranking por fabricante, mapa regional, curva anual e gráfico de colunas por meio." loading="lazy"></div><figcaption>Página de Desempenho de Investimentos no Power BI: ranking por fabricante, mapa regional, curva anual e distribuição por meio.</figcaption></figure></div></section><section class="case-section" id="sec-marcas-dax" aria-labelledby="sec-marcas-dax-heading"><div class="case-split"><div class="case-split-main"><h2 id="sec-marcas-dax-heading" class="case-section-title">4) Desempenho de marca e medidas DAX no Power BI</h2><p class="case-summary">A terceira página (Desempenho de Marca) cruza as duas tabelas fato no nível de família de produto. Além dos filtros de UF, família e segmento, ela inclui seletores próprios de Fabricante e Período (jan/24 a jan/25) para comparar a variação recente de participação e o investimento por marca.</p><ul class="case-bullets"><li>Comparativo Dez/24 e Jan/25: dois rankings lado a lado mostram as Top 10 famílias pela medida shareMarca, calculada sobre o volume em litros.</li><li>Evolução e retorno: colunas empilhadas acompanham o investimento mensal por família, enquanto o gráfico combinado coloca vendas em valor (VendasValor) junto ao investimento (ValorInvestido).</li><li>Meio e veículo: o treemap final destaca os Top 20 veículos dentro de cada meio de comunicação.</li></ul></div><div class="case-split-side"><figure class="case-code-block"><div class="case-code-header">DAX (GrupoPetropolis_BI.pbix)</div><pre><code><span class="tok-cmt">-- Participação de volume por família de produto</span>
+shareMarca =
+<span class="tok-fn">DIVIDE</span>(
+    <span class="tok-fn">SUM</span>(FATO_NIELSEN[VendasLT]),
+    <span class="tok-fn">CALCULATE</span>(<span class="tok-fn">SUM</span>(FATO_NIELSEN[VendasLT]), <span class="tok-fn">ALL</span>(DIM_PRODUTO[Familia]))
+)
+
+<span class="tok-cmt">-- Rótulo dinâmico da última competência da base Nielsen</span>
+DataAtualizacaoNielsen =
+<span class="tok-kw">VAR</span> PeriodosNielsen =
+    <span class="tok-fn">CALCULATETABLE</span>(
+        <span class="tok-fn">VALUES</span>(DIM_PERIODO[ChavePeriodo]),
+        FATO_NIELSEN
+    )
+<span class="tok-kw">VAR</span> ChaveMax = <span class="tok-fn">MAXX</span>(PeriodosNielsen, DIM_PERIODO[ChavePeriodo])
+<span class="tok-kw">VAR</span> AnoMax = <span class="tok-fn">INT</span>(ChaveMax / <span class="tok-num">100</span>)
+<span class="tok-kw">VAR</span> MesMax = ChaveMax - (AnoMax * <span class="tok-num">100</span>)
+<span class="tok-kw">RETURN</span>
+<span class="tok-str">"Números Nielsen atualizados até: "</span> &amp; <span class="tok-fn">FORMAT</span>(<span class="tok-fn">DATE</span>(AnoMax, MesMax, <span class="tok-num">1</span>), <span class="tok-str">"mmm-yy"</span>)</code></pre><figcaption>Medidas DAX reais extraídas do modelo tabular do .pbix. As variantes shareMarca_Valor e DataAtualizacaoMonitor seguem a mesma lógica.</figcaption></figure></div></div><div class="case-gallery" aria-label="Evidências visuais do estudo"><figure class="case-figure"><div class="case-figure-image"><img src="../../assets/petropolis-dashboard-marcas.png" alt="Página de Análise de Desempenho de Marca no Power BI com filtros por UF, família, segmento e fabricante, dois gráficos de barras Top 10 (Dez/24 e Jan/25), colunas empilhadas de investimento por família, gráfico combinado de vendas versus investimento e treemap por meio e veículo." loading="lazy"></div><figcaption>Página de Análise de Desempenho de Marca: share Top 10 (Dez/24 vs. Jan/25), investimento mensal por família, retorno de vendas sobre investimento e treemap por meio e veículo.</figcaption></figure></div></section><section class="case-section" id="sec-proximos-passos" aria-labelledby="sec-proximos-passos-heading"><div class="case-prose"><h2 id="sec-proximos-passos-heading" class="case-section-title">5) Próximos passos</h2><p class="case-summary">A entrega original de 2025/1 está preservada aqui para documentar como o projeto foi construído. Na documentação executiva e na apresentação final, a equipe registrou os passos naturais de evolução:</p><ul class="case-bullets"><li>Automatizar a coleta recorrente da plataforma Discover (Nielsen) e da base Monitor em Python, reduzindo etapas manuais de exportação em Excel.</li><li>Publicar o modelo no Power BI Service com controle de acesso por papéis (RLS) para as equipes de marketing, marcas e trade.</li><li>Ampliar os indicadores temporais com médias móveis e acompanhamento contínuo de ROI por campanha e região.</li></ul></div><p class="case-stack"><strong>Stack.</strong> Power BI, DAX, Power Query, SQL Server, Python, Pandas, Modelagem Dimensional</p></section><div class="sheet-footer"><div><a href="https://github.com/camarajordan/grupo-petropolis-dw-bi" target="_blank" rel="noopener noreferrer">Repositório do projeto →</a></div><a href="../../index.html#projetos">← voltar aos projetos</a></div><nav class="project-pager" aria-label="Navegação entre estudos de caso"><div><a class="project-pager-link" href="../../projetos/combustiveis-anp/"><span class="project-pager-dir">← Projeto anterior</span><span class="project-pager-title">Combustíveis — ETL e Análise Comparativa de Preços (ANP)</span></a></div><a class="project-pager-home" href="../../index.html#projetos">Todos os projetos</a><div class="project-pager-next"></div></nav></article></div>
       </div>
     </div>
   </main>
@@ -83,14 +126,14 @@
     </div>
   </footer>
 
-  <script defer src="../../scripts/paper.js?v=20261228b"></script>
-  <script defer src="../../scripts/theme.js?v=20261228b"></script>
-  <script defer src="../../scripts/project-downloads.js?v=20261228b"></script>
-  <script defer src="../../scripts/synced-projects.js?v=20261228b"></script>
-  <script defer src="../../scripts/projects-data.js?v=20261228b"></script>
-  <script defer src="../../scripts/case-renderer.js?v=20261228b"></script>
+  <script defer src="../../scripts/paper.js?v=20261229a"></script>
+  <script defer src="../../scripts/theme.js?v=20261229a"></script>
+  <script defer src="../../scripts/project-downloads.js?v=20261229a"></script>
+  <script defer src="../../scripts/synced-projects.js?v=20261229a"></script>
+  <script defer src="../../scripts/projects-data.js?v=20261229a"></script>
+  <script defer src="../../scripts/case-renderer.js?v=20261229a"></script>
   <!-- 100% privacy-first analytics -->
-  <script async data-hostname="camarajordan.dev" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async data-hostname="camarajordan.dev" data-detect-404="true" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <script async data-extensions="pdf,csv,docx,xlsx,pptx,zip,doc,xls,pbix" src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UPA Lagoa Santa — Painel Interativo Anonimizado | Jordan Câmara</title>
   <meta name="description" content="Painel interativo operacional da UPA de Lagoa Santa (2024) sobre base 100% anonimizada conforme ISO/IEC 20889:2018 e LGPD.">
+  <link rel="canonical" href="https://camarajordan.dev/demos/upa-lagoa-santa.html">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
@@ -31,9 +32,12 @@
     </header>
 
     <div id="upaStandaloneMount"></div>
+    <section class="upa-static-summary" aria-label="Resumo metodológico do painel" style="margin-top:20px;font-size:13px;line-height:1.55;opacity:0.86;">
+      <p><strong>Resumo dos dados anonimizados (2024):</strong> 80.626 atendimentos anuais, tempo médio de espera de 60,97 minutos, 172 médicos substituídos por nomes sintéticos e k-anonimato mínimo igual a 5 nas combinações de perfil (ISO/IEC 20889:2018 e LGPD). Leia o <a href="../projetos/upa-lagoa-santa/">estudo de caso completo →</a></p>
+    </section>
   </main>
 
-  <script src="../scripts/upa-dashboard.js?v=20261228d"></script>
+  <script src="../scripts/upa-dashboard.js?v=20261229a"></script>
   <script>
     if (window.CamaraSite && typeof window.CamaraSite.mountUpaDashboard === 'function') {
       window.CamaraSite.mountUpaDashboard(document.getElementById('upaStandaloneMount'), {
@@ -43,7 +47,7 @@
     }
   </script>
   <!-- 100% privacy-first analytics -->
-  <script async data-hostname="camarajordan.dev" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <script async data-hostname="camarajordan.dev" data-detect-404="true" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <script async data-extensions="pdf,csv,docx,xlsx,pptx,zip,doc,xls,pbix" src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
 </body>
